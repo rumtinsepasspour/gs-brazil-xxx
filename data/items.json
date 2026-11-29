@@ -1,5 +1,113 @@
 [
  {
+  "id": "f77a3ce8d44b3ffa",
+  "stream": "core",
+  "url": "https://www1.wdr.de/nrw/koeln/drohnensichtung-flughafen-koeln-bonn-100.html",
+  "source": "www1.wdr.de",
+  "title_de": "Drohnensichtung in Köln/Bonn: Flugverkehr gestoppt - WDR",
+  "snippet_de": "Ein Schwachpunkt in der Drohnen-Regulierung liegt laut Atug in dem sogenannten \"KRITIS-Dachgesetz\". Das regelt den Schutz kritischer ...",
+  "published": "2026-11-29T01:28:20+00:00",
+  "first_seen": "2026-11-29T03:47:13+00:00",
+  "alerts": [
+   "KRITIS umbrella act"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a5efc8bb1ab65fd6",
+  "stream": "core",
+  "url": "https://noveledge.de/weiterbildung/kritis-dachgesetz/",
+  "source": "noveledge.de",
+  "title_de": "KRITIS-Dachgesetz: Kompaktseminar zur Regulatorik - noveledge",
+  "snippet_de": "Sie können das KRITIS-Dachgesetz vom BSI-Gesetz abgrenzen und erkennen, wo beide Regime dieselbe Anlage treffen. Methodik. Kompakter Online-Lehrgang ...",
+  "published": "2026-11-27T17:04:04+00:00",
+  "first_seen": "2026-11-29T03:47:13+00:00",
+  "alerts": [
+   "KRITIS umbrella act"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "086c9fd870ab3469",
+  "stream": "core",
+  "url": "https://wileyindustrynews.com/de/news/zvei-gibt-orientierung-zum-neuen-kritis-dachgesetz",
+  "source": "wileyindustrynews.com",
+  "title_de": "ZVEI gibt Orientierung zum neuen KRITIS-Dachgesetz",
+  "snippet_de": "Der ZVEI hat ein Merkblatt zum KRITIS-Dachgesetz veröffentlicht. Das seit 17. März 2026 geltende Gesetz soll den physischen Schutz kritischer ...",
+  "published": "2026-11-27T14:19:10+00:00",
+  "first_seen": "2026-11-29T03:47:13+00:00",
+  "alerts": [
+   "KRITIS umbrella act"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "06d911d4029db776",
+  "stream": "core",
+  "url": "https://cyberdatabase.unidir.org/entity/gj6o0l2wm58?page=37&file=1677002231844jb99s288fjr.pdf",
+  "source": "cyberdatabase.unidir.org",
+  "title_de": "Verordnung zur Bestimmung Kritischer Infrastrukturen nach dem BSI-Gesetz (BSI-Kritisverordnung",
+  "snippet_de": "Verordnung zur Bestimmung Kritischer Infrastrukturen nach dem BSI-Gesetz (BSI-Kritisverordnung - BSI-KritisV). Document. State. Germany. Type of ...",
+  "published": "2026-11-27T02:43:19+00:00",
+  "first_seen": "2026-11-29T03:47:13+00:00",
+  "alerts": [
+   "KRITIS umbrella act"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e1b522d8e053209a",
+  "stream": "core",
+  "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/panorama_nt/article6b0b96ff741a4ef94784bf7c/schweizer-stimmen-ueber-boellerverbot-ab.html",
+  "source": "welt.de",
+  "title_de": "Schweizer stimmen über Böllerverbot ab - WELT",
+  "snippet_de": "Darüber soll bei der Konferenz der Innenminister der Bundesländer vom 2. bis 4. Dezember in Hamburg diskutiert werden. Das Bundesinnenministerium ...",
+  "published": "2026-11-29T03:09:03+00:00",
+  "first_seen": "2026-11-29T03:47:13+00:00",
+  "alerts": [
+   "IMK"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "dfcee28adb7031b8",
+  "stream": "wider",
+  "url": "https://ng.headtopics.com/news/voter-expresses-concern-over-inec-s-preparedness-for-2027-90265174",
+  "source": "ng.headtopics.com",
+  "title_de": "Voter Expresses Concern Over INEC's Preparedness For 2027 Polls | Nigeria - Head Topics",
+  "snippet_de": "Oladipo, who said she arrived at the polling unit for the INEC mock accreditation exercise at 10:30 am, questioned the commission's preparedness ...",
+  "published": "2026-11-29T00:48:57+00:00",
+  "first_seen": "2026-11-29T03:47:13+00:00",
+  "alerts": [
+   "Preparedness (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "23b02c7064031420",
   "stream": "core",
   "url": "https://www.gemeindezeitung.de/fachthemen/tourismus-kultur-sicherheit/1-forum-zivile-verteidigung-adrian-rossmeissl-landesamt-fuer-sicherheit-in-der-informationstechnik-lsi-aufrechterhaltung-der/",
