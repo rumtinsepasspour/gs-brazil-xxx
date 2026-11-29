@@ -1,5 +1,1589 @@
 [
  {
+  "id": "23b02c7064031420",
+  "stream": "core",
+  "url": "https://www.gemeindezeitung.de/fachthemen/tourismus-kultur-sicherheit/1-forum-zivile-verteidigung-adrian-rossmeissl-landesamt-fuer-sicherheit-in-der-informationstechnik-lsi-aufrechterhaltung-der/",
+  "source": "gemeindezeitung.de",
+  "title_de": "Kommunale IT-Sicherheit: Schutz vor Cyberangriffen - Bayerische GemeindeZeitung",
+  "snippet_de": "... Staats- und Regierungsfunktionen. 1. Forum Zivile Verteidigung ... Staats- und Regierungsfunktionen. GZ Ausgabe GZ-23-2026 vom 3. Dezember ...",
+  "published": "2026-11-28T07:47:07+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Continuity of government"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "711774e590e46c72",
+  "stream": "core",
+  "url": "https://www.nau.ch/news/schweiz/schweizer-gemeinden-bunkern-not-diesel-dem-bund-fehlt-uberblick-67203383",
+  "source": "nau.ch",
+  "title_de": "Schweizer Gemeinden bunkern Not-Diesel – dem Bund fehlt Überblick - Nau.ch",
+  "snippet_de": "Eine flächendeckende Versorgung der Bevölkerung über diese Anlagen ist laut BWL nicht vorgesehen. Mehr zum Thema: StromausfallZivilschutzFeuerwehr ...",
+  "published": "2026-11-28T17:02:55+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Supply of the population"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5e2002c5c835e44f",
+  "stream": "core",
+  "url": "https://www.vietnam.vn/de/chu-tich-ubnd-tinh-chi-dao-khan-truong-trien-khai-cac-bien-phap-ung-pho-mua-lu-ngap-lut",
+  "source": "vietnam.vn",
+  "title_de": "Der Vorsitzende des Provinzvolkskomitees ordnete die sofortige Umsetzung von ... - Vietnam.vn",
+  "snippet_de": "... Versorgung der Bevölkerung des Dorfes Canh Tien mit Lebensmitteln, Gütern des täglichen Bedarfs und Unterstützung für den Fall einer Isolation ...",
+  "published": "2026-11-28T15:06:35+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Supply of the population"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "97ae97e3539ca0de",
+  "stream": "core",
+  "url": "https://www.tagesspiegel.de/internationales/wir-geben-unsere-erfahrungen-weiter-ukraine-berat-deutsche-bahn-bei-der-abwehr-von-drohnen-und-sabotageversuchen-16333182.html",
+  "source": "tagesspiegel.de",
+  "title_de": "„Wir geben unsere Erfahrungen weiter“: Ukraine berät Deutsche Bahn bei der Abwehr von ...",
+  "snippet_de": "... Verteidigung und Sicherheit weiter.“ Bei dem Austausch ... Vor allem für die Evakuierung bedrohter Zivilisten, für die Versorgung der Bevölkerung ...",
+  "published": "2026-11-28T14:58:52+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Supply of the population"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f6e03675aeba73b6",
+  "stream": "core",
+  "url": "https://www.schweizheute.ch/schweiz/bis-zu-15-milliarden-bund-plant-neue-spitaeler-fuer-kriegsfall-ld.4274738",
+  "source": "schweizheute.ch",
+  "title_de": "Bis zu 1,5 Milliarden: Bund plant neue Spitäler für Kriegsfall - Schweiz heute",
+  "snippet_de": "Der Bund will die medizinische Infrastruktur für Krieg, Katastrophen und andere Krisen neu aufstellen. Bis Ende Jahr soll ein nationaler ...",
+  "published": "2026-11-28T10:05:05+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Supply of the population"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "bc0e6b1592072843",
+  "stream": "core",
+  "url": "https://www.youtube.com/shorts/9NQ5z3-Zskg",
+  "source": "youtube.com",
+  "title_de": "27 de noviembre de 2026 - YouTube",
+  "snippet_de": "@JoseSulbaran-v7e. Subscribe. 27 de noviembre de 2026. Like. Share. Please sign in. This helps protect our community. Sign in. Skip video.",
+  "published": "2026-11-27T21:58:29+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Civil protection act"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "4d7bad76ed12e147",
+  "stream": "core",
+  "url": "https://ms-aktuell.de/welt/brand-heidelberg-tiefgarage-28-11-2026/",
+  "source": "ms-aktuell.de",
+  "title_de": "Brand unter Heidelberger Adventsmarkt: Feuerwehr rettet sieben Menschen - Münster Aktuell",
+  "snippet_de": "Das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe warnt grundsätzlich davor, bei einem Feuer durch bereits verrauchte Gebäudebereiche zu ...",
+  "published": "2026-11-28T18:16:08+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e998489df44bccc6",
+  "stream": "core",
+  "url": "https://www.op-online.de/region/main-kinzig-kreis/gemeinde-schoeneck-klaert-bevoelkerung-ueber-schutzmassnahmen-in-notlagen-auf-94611862.html",
+  "source": "op-online.de",
+  "title_de": "Gemeinde Schöneck klärt Bevölkerung über Schutzmaßnahmen in Notlagen auf",
+  "snippet_de": "Ob Extremwettersituation, Stromausfall oder eine andere Notlage – in jeder Situation ist ein Vorrat sinnvoll. Das Bundesamt für Bevölkerungsschutz und ...",
+  "published": "2026-11-28T15:17:37+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "efa441f117cf1395",
+  "stream": "core",
+  "url": "https://blaulichtmyk.de/wohnhausbrand-in-plaidt/",
+  "source": "blaulichtmyk.de",
+  "title_de": "Wohnhausbrand in Plaidt - Blaulicht MYK",
+  "snippet_de": "Weitere Hinweise zum vorbeugenden Brandschutz bietet das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe. Weitere Feuerwehrmeldungen aus ...",
+  "published": "2026-11-28T12:35:46+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a9f3558a850ea182",
+  "stream": "core",
+  "url": "https://www.tixio.de/1375929-fuer-elbe-von-hamburg-bis-cuxhaven-warnung-vor-boeen.html",
+  "source": "tixio.de",
+  "title_de": "Für Elbe von Hamburg bis Cuxhaven: Warnung vor Böen - tixio",
+  "snippet_de": "Das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe empfiehlt, bewegliche Gegenstände im Freien gegen Böen zu sichern. Dazu zählen ...",
+  "published": "2026-11-28T11:45:01+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "df799cf08edb384f",
+  "stream": "core",
+  "url": "https://www.hna.de/hessen/grossbrand-in-alsfeld-dach-stuerzt-ein-kripo-ermittelt-94612542.html",
+  "source": "hna.de",
+  "title_de": "Großbrand in Lagerhalle: Dach eingestürzt – Warnung vor „giftigem Brandrauch“ - HNA",
+  "snippet_de": "Dies führte zu enormer Hitze und starker Rauchentwicklung. Wegen des „giftigen Brandrauchs“ hat das Bundesamt für Bevölkerungsschutz und ...",
+  "published": "2026-11-28T11:26:55+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "92923badaa5cd69d",
+  "stream": "core",
+  "url": "https://ga.de/region/siebengebirge/bad-honnef/bad-honnef-buergermeister-philipp-herzog-im-interview_aid-158704423",
+  "source": "ga.de",
+  "title_de": "Bad Honnef: Bürgermeister Philipp Herzog im Interview - General-Anzeiger Bonn",
+  "snippet_de": "Klamme Kommunalfinanzen und schmerzhafte Einschnitte: Bad Honnef steht vor großen Herausforderungen. Im Interview spricht Bürgermeister Philipp ...",
+  "published": "2026-11-28T11:21:45+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f0300c8a4945ad49",
+  "stream": "core",
+  "url": "https://ch.jooble.org/jdp/-304632255711465758",
+  "source": "ch.jooble.org",
+  "title_de": "Responsabile Progetti Edili - Protezione delle Infrastrutture bei Bundesamt für ... - Jooble",
+  "snippet_de": "Il Bundesamt für Bevölkerungsschutz BABS cerca un ingegnere civile con comprovata esperienza nella conduzione di progetti edilizi nel settore ...",
+  "published": "2026-11-28T10:43:58+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "02894192c123952a",
+  "stream": "core",
+  "url": "https://www.badenertagblatt.ch/schweiz/bis-zu-15-milliarden-bund-plant-neue-spitaeler-fuer-kriegsfall-ld.4274738",
+  "source": "badenertagblatt.ch",
+  "title_de": "Bis zu 1,5 Milliarden: Bund plant neue Spitäler für Kriegsfall - Badener Tagblatt",
+  "snippet_de": "Der Bund will die medizinische Infrastruktur für Krieg, Katastrophen und andere Krisen neu aufstellen. Bis Ende Jahr soll ein nationaler ...",
+  "published": "2026-11-28T10:12:57+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "3f27e55ac62ec844",
+  "stream": "core",
+  "url": "https://www.youtube.com/shorts/Flt_dcBoD0Y",
+  "source": "youtube.com",
+  "title_de": "Langer Stromausfall: Was das Bundesamt für Bevölkerungsschutz rät - YouTube",
+  "snippet_de": "Langer Stromausfall: Was das Bundesamt für Bevölkerungsschutz rät ... This content isn't available. Skip video.",
+  "published": "2026-11-28T09:33:05+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5c91fc1c40c1d459",
+  "stream": "core",
+  "url": "https://www.agrar-presseportal.de/landwirtschaft/agrarpolitik/bundesminister-rainer-startet-update-der-ernaehrungsnotfallvorsorge-44041.html",
+  "source": "agrar-presseportal.de",
+  "title_de": "Bundesminister Rainer startet Update der Ernährungsnotfallvorsorge | agrar-presseportal.de",
+  "snippet_de": "Umgesetzt wird diese zusätzliche Vorsorge gemeinsam mit dem Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK), das dem Bundesministerium ...",
+  "published": "2026-11-28T08:44:05+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "add71f985aa09446",
+  "stream": "core",
+  "url": "https://fuerthaktuell.de/nachrichten-aus-der-stadt-fuerth/13922/wenn-der-strom-langer-ausfallt-so-bereiten-sich-furth-und-der-landkreis-vor/",
+  "source": "fuerthaktuell.de",
+  "title_de": "Wenn der Strom länger ausfällt: So bereiten sich Fürth und der Landkreis vor",
+  "snippet_de": "Das Bundesamt für Bevölkerungsschutz empfiehlt für Erwachsene mindestens 1,5 Liter zum Trinken und einen weiteren halben Liter Wasser zum Kochen pro ...",
+  "published": "2026-11-28T06:29:43+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "91b790485e006ea7",
+  "stream": "core",
+  "url": "https://www.vietnam.vn/de/canh-bao-he-luy-tu-lan-song-tich-tru-do-sinh-ton-qua-muc",
+  "source": "vietnam.vn",
+  "title_de": "Warnung vor den Folgen übermäßiger Bevorratung mit Überlebensvorräten. - Vietnam.vn",
+  "snippet_de": "Um Lebensmittelverschwendung zu minimieren, empfiehlt das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe, dass die Menschen nur die ...",
+  "published": "2026-11-28T02:49:32+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a09f3bfa27f930c6",
+  "stream": "core",
+  "url": "https://www.youtube.com/watch?v=_ImOoJ5E5fw",
+  "source": "youtube.com",
+  "title_de": "Bundesamt für Bevölkerungsschutz u. Katastrophenhilfe - Und Action! Verpflegungseinheit",
+  "snippet_de": "Bundesamt für Bevölkerungsschutz u. Katastrophenhilfe - Und Action! Verpflegungseinheit | BRK Freisi. @CitizenScienceRadio No likes 1 view 17 min ...",
+  "published": "2026-11-27T15:16:12+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "0bdd60dcb819bf36",
+  "stream": "wider",
+  "url": "https://open4business.com.ua/en/germanys-bundestag-approves-2027-budget-with-e12-billion-in-aid-for-ukraine/",
+  "source": "open4business.com.ua",
+  "title_de": "Germany's Bundestag Approves 2027 Budget with €12 Billion in Aid for Ukraine",
+  "snippet_de": "Germany has only borrowed more in 2021, during the coronavirus pandemic. BUDGET, BUNDESTAG, GERMANY, SUPPORT FOR UKRAINE. Share this: Facebook ...",
+  "published": "2026-11-28T21:07:48+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and pandemic (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "3ae6ddc07f92cd48",
+  "stream": "wider",
+  "url": "https://travellingforbusiness.co.uk/news/ryanair-germany-offer-aviation-tax/",
+  "source": "travellingforbusiness.co.uk",
+  "title_de": "Ryanair Germany offer: double traffic if aviation tax goes - Travelling for Business",
+  "snippet_de": "Ryanair has called Germany the worst-recovered aviation market in Europe since the pandemic, and says traffic is moving to countries such as ...",
+  "published": "2026-11-28T15:30:45+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and pandemic (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "af03a96a312b1d84",
+  "stream": "wider",
+  "url": "https://en.interfax.com.ua/news/general/1243866-amp.html",
+  "source": "en.interfax.com.ua",
+  "title_de": "German Bundestag approves 2027 budget with EUR 12 bln in aid for Ukraine – media",
+  "snippet_de": "Social Democratic Party of Germany (SPD) lawmaker Andreas Schwarz ... Germany borrowed more only in 2021, during the coronavirus pandemic.",
+  "published": "2026-11-28T10:41:38+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and pandemic (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "0e33d471af678cd9",
+  "stream": "wider",
+  "url": "https://newscord.org/watchdog/article/807ede9d-1f3e-4e6c-9eb7-3e02c4642d05",
+  "source": "newscord.org",
+  "title_de": "How UK migration figures compare to France, Spain and the rest of Europe - NewsCord",
+  "snippet_de": "The i Paper reports ONS net migration of 77000 in the year to June 2026, down from 204000, and sets out migration figures for Spain, France, Germany",
+  "published": "2026-11-28T04:16:41+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and pandemic (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "75709daa4f16270c",
+  "stream": "wider",
+  "url": "https://kurs.com.ua/en/novost/1490348-bundestag-shvaliv-bjudzhet-z-bagatomiljardnoju-pidtrimkoju-ukrayini",
+  "source": "kurs.com.ua",
+  "title_de": "Bundestag approves budget with multibillion-dollar support for Ukraine",
+  "snippet_de": "This is the second-largest figure in the history of the Federal Republic of Germany after the pandemic year of 2021, when new borrowing reached 215.4 ...",
+  "published": "2026-11-28T02:32:48+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and pandemic (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a4b87f79232213db",
+  "stream": "wider",
+  "url": "https://www.youtube.com/watch?v=uIlZeLC82ZM",
+  "source": "youtube.com",
+  "title_de": "Germany: Russia May Launch Nuclear Weapon Into Orbit Within Weeks! | GRAVITAS - YouTube",
+  "snippet_de": "Space Armageddon | Germany: Russia May Launch Nuclear Weapon Into Orbit Within Weeks! | GRAVITAS. @WION No likes No views 4 min ago. #russia. more.",
+  "published": "2026-11-28T13:05:25+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and nuclear weapon (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "819c1fa3c9ea5065",
+  "stream": "wider",
+  "url": "https://news.laodong.vn/the-gioi/lanh-dao-cuc-huu-duc-goi-y-kiev-nhuong-dat-de-xuat-dong-cua-voi-nguoi-ti-nan-ukraina-1807843.ldo",
+  "source": "news.laodong.vn",
+  "title_de": "German far-right leader suggests Kiev to cede land, proposes closure to Ukrainian refugees",
+  "snippet_de": "Co-chair of the Alternative for Germany (AfD) party Alice Weidel said that Ukraine must accept territorial concessions if it wants to achieve ...",
+  "published": "2026-11-28T08:56:50+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and nuclear weapon (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "b947d4bc19c64434",
+  "stream": "wider",
+  "url": "https://tvpworld.com/96747691/jozef-rotblat-polish-oppenheimer-who-quit-nuclear-bomb-and-won-peace-nobel",
+  "source": "tvpworld.com",
+  "title_de": "Secretly Polish: The 'Polish Oppenheimer' who fought to end nuclear weapons - TVP World",
+  "snippet_de": "Ultimate weapon. Determined to help defeat Nazi Germany, Rotblat spent the next several years researching the military applications of uranium. In ...",
+  "published": "2026-11-28T07:21:25+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and nuclear weapon (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "6c621996abd65b9d",
+  "stream": "wider",
+  "url": "https://en.interfax.com.ua/news/economic/1243747.html",
+  "source": "en.interfax.com.ua",
+  "title_de": "$400 mln partner-backed Food from Ukraine initiative delivers 343,000 tonnes to 20 countries",
+  "snippet_de": "... Germany, which will contribute EUR 2 million each. The Office of the ... food security. Egypt, India, Türkiye, and representatives of Middle ...",
+  "published": "2026-11-27T17:10:17+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and food security (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "89f79b9a0e20ee44",
+  "stream": "wider",
+  "url": "https://www.daily-sun.com/diplomacy/911798/bangladesh-germany-seek-deeper-economic-ties",
+  "source": "daily-sun.com",
+  "title_de": "Bangladesh, Germany seek deeper economic ties - Daily Sun",
+  "snippet_de": "The discussions covered women's empowerment, women's entrepreneurship, girls' education, climate change ... Bangladesh, Germany discuss strengthening ...",
+  "published": "2026-11-28T18:07:46+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c73d86be12d4170a",
+  "stream": "wider",
+  "url": "https://www.inkl.com/news/avalanche-season-begins-on-germanys-zugspitze-as-experts-urge-swift-rescues",
+  "source": "inkl.com",
+  "title_de": "Avalanche season begins on Germany's Zugspitze as experts urge swift rescues - inkl",
+  "snippet_de": "Most avalanche accidents in Germany, Austria and Switzerland occur in the Alps, particularly in high-altitude regions with heavy snowfall and popular ...",
+  "published": "2026-11-28T17:05:07+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "4e6766753bf06b21",
+  "stream": "wider",
+  "url": "https://www.impriindia.com/insights/policy-update/india-germanymigrationpartnership-2022/",
+  "source": "impriindia.com",
+  "title_de": "India–Germany Migration Partnership (2022): Strengthening Labour Mobility And Cooperation",
+  "snippet_de": "India has a young, trained workforce. Germany has a growing shortage of trained workers ... Climate Change · Urban Policy & Regional Studies · Health ...",
+  "published": "2026-11-28T13:07:53+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "48b10caf057605db",
+  "stream": "wider",
+  "url": "https://ground.news/article/minister-for-the-environment-schneider-pleads-for-the-restructuring-of-the-rhine",
+  "source": "ground.news",
+  "title_de": "After Low Levels in Summer: Environment Minister Wants to Rebuild Rhine - Ground News",
+  "snippet_de": "Spiegel broke the news in Hamburg, Germany 11 hours ago on Friday, November 27, 2026. ... Climate Change · Germany· 1 day ago. Water Shortage Has ...",
+  "published": "2026-11-28T11:46:24+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "dadafc2789089d39",
+  "stream": "wider",
+  "url": "https://www.dw.com/en/inside-gen-z-the-rebellion-of-a-generation/video-80084575",
+  "source": "dw.com",
+  "title_de": "Inside Gen Z — The Rebellion of a Generation - DW.com",
+  "snippet_de": "Thousands of young people in Germany protest the climate crisis, potential mandatory conscription and the state of the education system.",
+  "published": "2026-11-28T11:23:54+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "bcb6b98fe0ccf26e",
+  "stream": "wider",
+  "url": "https://www.tbsnews.net/foreign-policy/bangladesh-germany-seek-strengthen-economic-cooperation-expand-trade-and-investment",
+  "source": "tbsnews.net",
+  "title_de": "Bangladesh, Germany seek to strengthen economic cooperation, expand trade and investment ties",
+  "snippet_de": "State Minister Shama Obaed also sought Germany's support for the repatriation of Rohingyas to their homeland ... climate change, disaster management, ...",
+  "published": "2026-11-28T09:32:51+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "4d90ba64474011a0",
+  "stream": "wider",
+  "url": "https://www.indianewsnetwork.com/en/global-climate-pact-sees-major-commitments-nations-20261128",
+  "source": "indianewsnetwork.com",
+  "title_de": "Global Climate Pact Sees Major Commitments from Nations",
+  "snippet_de": "German Chancellor Olaf Scholz stated, \"Germany is committed to implementing sustainable solutions that address both climate change and energy security ...",
+  "published": "2026-11-28T07:22:57+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "037528c0ab7210d1",
+  "stream": "wider",
+  "url": "https://cedirates.com/news/steinmeier-urges-germany-not-to-overlook-africa-s-potential",
+  "source": "cedirates.com",
+  "title_de": "Steinmeier urges Germany not to overlook Africa's potential - CediRates",
+  "snippet_de": "On the final day of his trip, he was visiting the Crescent Island nature reserve on Lake Naivasha, which is threatened by climate change. ... Germany ...",
+  "published": "2026-11-28T05:07:01+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "16fb1522b859d759",
+  "stream": "wider",
+  "url": "https://today.thefinancialexpress.com.bd/trade-market/bangladesh-germany-eye-new-avenues-to-strengthen-economic-cooperation-1795798646",
+  "source": "today.thefinancialexpress.com.bd",
+  "title_de": "Bangladesh, Germany eye new avenues to strengthen economic cooperation",
+  "snippet_de": "Bangladesh and Germany have emphasised exploring new avenues for ... climate change, disaster management, and an AI- and technology-driven ...",
+  "published": "2026-11-27T21:20:26+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c22d043c6b1188ab",
+  "stream": "wider",
+  "url": "https://unn.ua/en/news/scientists-used-gta-v-to-model-the-consequences-of-climate-change",
+  "source": "unn.ua",
+  "title_de": "Scientists used GTA V to model the consequences of climate change | УНН",
+  "snippet_de": "Scientists used GTA V to model the consequences of climate change ... The study was conducted by Paul Norenberg of the University of Potsdam in Germany ...",
+  "published": "2026-11-27T12:07:15+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "3ae1786e2085e058",
+  "stream": "wider",
+  "url": "https://ground.news/article/when-ai-monitors-ai-new-study-reveals-gaps-in-common-safety-tests",
+  "source": "ground.news",
+  "title_de": "New Study Casts Doubt on How AI Companies Test the Safety Systems Meant to Keep Their ...",
+  "snippet_de": "the-decoder.de broke the news in Germany 5 hours ago on Saturday, November 28, 2026. ... Artificial Intelligence icon. Artificial Intelligence.",
+  "published": "2026-11-28T20:16:02+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and AI safety (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "6b050e3ba9a95a5d",
+  "stream": "wider",
+  "url": "https://www.globalsouthopportunities.com/2026/11/28/aim-3/",
+  "source": "globalsouthopportunities.com",
+  "title_de": "AIM Safety Fellowship 2027: Applications Open for AI Safety and Security Research ...",
+  "snippet_de": "Physical AI: Safety of Artificial Intelligence in the Physical World. As ... FULLY ...",
+  "published": "2026-11-28T11:51:05+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and AI safety (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e1a94ffd8615ba6a",
+  "stream": "wider",
+  "url": "https://www.vietnam.vn/en/duc-de-xuat-buoc-cac-nha-cung-cap-ai-tra-tien-ban-quyen",
+  "source": "vietnam.vn",
+  "title_de": "Germany proposes forcing AI providers to pay royalties. - Vietnam.vn",
+  "snippet_de": "Artificial intelligence: Harnessing synergistic ...",
+  "published": "2026-11-28T12:15:36+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and AI risk (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5d5493b77ad6fa09",
+  "stream": "wider",
+  "url": "https://dailybeirut.com/en/artificial-intelligence/germany-pushes-eu-ai-copyright-compensation-scheme/",
+  "source": "dailybeirut.com",
+  "title_de": "Germany Pushes EU for AI Copyright Compensation Scheme - Daily Beirut",
+  "snippet_de": "GermanyEuropean UnionArtificial IntelligenceCopyright LawAI Regulation ... risk prevention. For Vietnam, the legal basis for this shift exists in ...",
+  "published": "2026-11-28T09:33:02+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Germany and AI risk (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "17316796b350a60d",
+  "stream": "wider",
+  "url": "https://ng.headtopics.com/news/inec-mock-accreditation-ajanaku-raises-concerns-over-90262208",
+  "source": "ng.headtopics.com",
+  "title_de": "INEC Mock Accreditation: Ajanaku Raises Concerns Over Electoral Violence, Security Preparedness",
+  "snippet_de": "Armsfree Ajanaku, Executive Director of the Grassroot Centre for Rights and Civic Education, has called for improved security preparedness ahead ...",
+  "published": "2026-11-28T16:19:20+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Preparedness (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e07348c1fb730c50",
+  "stream": "wider",
+  "url": "https://www.sueddeutsche.de/politik/krisenvorsorge-landkreistag-fordert-unterstuetzung-bei-ziviler-verteidigung-dpa.urn-newsml-dpa-com-20090101-261128-930-64678",
+  "source": "sueddeutsche.de",
+  "title_de": "Krisenvorsorge - Landkreistag fordert Unterstützung bei ziviler Verteidigung - Politik - SZ.de",
+  "snippet_de": "KrisenvorsorgeLandkreistag fordert Unterstützung bei ziviler Verteidigung. 28. November 2026, 10:59 Uhr |. Lesezeit: 1 Min.",
+  "published": "2026-11-28T14:35:43+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Preparedness (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8bd881606fde0777",
+  "stream": "wider",
+  "url": "https://www.stern.de/gesellschaft/regional/hamburg-schleswig-holstein/krisenvorsorge--landkreistag-fordert-unterstuetzung-bei-ziviler-verteidigung-38620918.html",
+  "source": "stern.de",
+  "title_de": "Krisenvorsorge: Landkreistag fordert Unterstützung bei ziviler Verteidigung | STERN.de",
+  "snippet_de": "„Die Kreise sind bereit, ihren Teil zu übernehmen.“ dpa. Landkreistag · Krisenvorsorge · Schleswig · Verteidigung ...",
+  "published": "2026-11-28T14:32:43+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Preparedness (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "3fb6580330088816",
+  "stream": "wider",
+  "url": "https://www.schwaebische-post.de/ostalb/ostalbkreis/fachtagung-fuer-schweinehalter-in-aalen-oberalfingen-94606819.html",
+  "source": "schwaebische-post.de",
+  "title_de": "Schweinehalter im Ostalbkreis: Fachtagung informiert über neue Förderungen",
+  "snippet_de": "Fachtagung für Schweinehalter in Aalen-Oberalfingen findet am 2. Dezember von 10 bis etwa 15 Uhr mit Themen zu Tiergesundheit, Biosicherheit und ...",
+  "published": "2026-11-28T16:11:57+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Biosecurity (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "6fc666eb4d427fae",
+  "stream": "wider",
+  "url": "https://www.ndr.de/nachrichten/info/epg/ard-klima-update,sendung-5173214.html",
+  "source": "ndr.de",
+  "title_de": "ARD Klima Update | ndr.de",
+  "snippet_de": "Im ARD Klima Update bekommt ihr Recherchen zum Klimawandel aus Deutschland und der Welt, neue Einblicke und innovative Lösungen, mit fundierten ...",
+  "published": "2026-11-28T23:35:59+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "eafbb724d4cb30de",
+  "stream": "wider",
+  "url": "https://apollo-news.net/ungemtliches-gefhl-erzeugen-klimaforscher-will-klimawandel-in-gta-6-integrieren/",
+  "source": "apollo-news.net",
+  "title_de": "„Ungemütliches Gefühl erzeugen“: Klimaforscher will Klimawandel in GTA 6 integrieren",
+  "snippet_de": "... Klimawandel zu konfrontieren. Spieler könnten beispielsweise feststellen, dass der Ort, an dem sie zuvor ihr Auto geparkt haben, plötzlich ...",
+  "published": "2026-11-28T21:50:19+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f845c0b7952cfd9d",
+  "stream": "wider",
+  "url": "https://www.heute.at/s/schnee-chaos-in-wien-wo-ist-jetzt-der-klimawandel-120288675",
+  "source": "heute.at",
+  "title_de": "Meteorologe klärt auf – Schnee-Chaos in Wien: Wo ist jetzt der Klimawandel? - Heute.at",
+  "snippet_de": "Klimawandel: Trotz Schnee-Chaos in Wien bestätigt Meteorologe Marcus Wadsak den globalen Erwärmungstrend und erklärt Wetter-Phänomene.",
+  "published": "2026-11-28T18:17:58+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "47c3e8cbf51412bc",
+  "stream": "wider",
+  "url": "https://www.swr.de/swrkultur/wissen/umweltnews/taranteln-auf-dem-vormarsch-der-klimawandel-veraendert-unsere-spinnenwelt-100.html",
+  "source": "swr.de",
+  "title_de": "Taranteln auf dem Vormarsch –Der Klimawandel verändert unsere Spinnenwelt - SWR",
+  "snippet_de": "... -Schwemme liegt - und ob sie etwas mit dem Klimawandel zu tun hat.",
+  "published": "2026-11-28T17:34:32+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "9044e064d04ef839",
+  "stream": "wider",
+  "url": "https://www.tagesspiegel.de/wissen/afrikas-kustenstadte-in-gefahr-der-meeresspiegel-steigt-das-land-sinkt-16334707.html",
+  "source": "tagesspiegel.de",
+  "title_de": "Afrikas Küstenstädte in Gefahr: Der Meeresspiegel steigt, das Land sinkt - Tagesspiegel",
+  "snippet_de": "Die bedrohte Landfläche erhöhte sich um geschätzt rund 15 Prozent gegenüber anderen Berechnungen. Mehr über Klimawandel und sinkende Städte.",
+  "published": "2026-11-28T17:31:08+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "7705e2bfa91697f1",
+  "stream": "wider",
+  "url": "https://www.hurriyet.de/news/wirtschaft-finanzen/winterurlaub-in-gefahr-warum-der-klimawandel-den-tourismus-existenziell-trifft-133744209",
+  "source": "hurriyet.de",
+  "title_de": "Winterurlaub in Gefahr: Warum der Klimawandel den Tourismus existenziell trifft",
+  "snippet_de": "Der Klimawandel stellt nach Einschätzung des türkischen Hotelverbands TÜROB eine direkte Belastung für Tourismusziele dar. TÜROB-Vorsitzende ...",
+  "published": "2026-11-28T17:03:14+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "6b5f69ee19f397bf",
+  "stream": "wider",
+  "url": "https://www.ndr.de/nachrichten/niedersachsen/osnabrueck_emsland/zombie-rueben-und-ki-gegen-trockenstress-auf-dem-acker,zombierueben-100.html",
+  "source": "ndr.de",
+  "title_de": "\"Zombie-Rüben\" und KI: Gegen Trockenstress auf dem Acker | ndr.de",
+  "snippet_de": "Immer heißer, immer trockener: Klimawandel und Wassermangel setzen die Landwirtschaft unter Druck. In Osnabrück sucht ein Forscherteam nach ...",
+  "published": "2026-11-28T15:41:51+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "be8c58e32d17acd5",
+  "stream": "wider",
+  "url": "https://klimareporter.de/deutschland/der-wald-hilft-sich-selbst",
+  "source": "klimareporter.de",
+  "title_de": "Der Wald hilft sich selbst - klimareporter°",
+  "snippet_de": "Waldsterben 2.0, diesmal nicht wie in den 1980er Jahren durch Schwefel in der Luft und versauerte Böden, sondern durch den Klimawandel. Was soll ...",
+  "published": "2026-11-28T15:26:41+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "3458939a196cfca2",
+  "stream": "wider",
+  "url": "https://www.griechenland.net/nachrichten/chronik/38926-interview-mit-eu-abgeordnetem-sakis-arnaoutoglou-%C3%BCber-den-klimawandel-in-griechenland",
+  "source": "griechenland.net",
+  "title_de": "Interview mit EU-Abgeordnetem Sakis Arnaoutoglou über den Klimawandel in Griechenland",
+  "snippet_de": "Interview mit EU-Abgeordnetem Sakis Arnaoutoglou über den Klimawandel in Griechenland · Samstag, 28. November 2026 10:00 · geschrieben von Redaktion.",
+  "published": "2026-11-28T14:04:49+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5d4e10a4382231a9",
+  "stream": "wider",
+  "url": "https://www.dw.com/de/warum-bauern-in-kerala-auf-alte-gew%C3%BCrze-setzen/video-80018791",
+  "source": "dw.com",
+  "title_de": "Warum Bauern in Kerala auf alte Gewürze setzen - DW.com",
+  "snippet_de": "In Zeiten von Klimawandel und wachsendem wirtschaftlichem Druck wird ... Kokosblütennektar schafft neue Chancen für Bauern im vom Klimawandel bedrohten ...",
+  "published": "2026-11-28T13:40:04+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "7fa374542cd96a83",
+  "stream": "wider",
+  "url": "https://www.rechtsdepesche.de/nachhaltigkeit-mehrweg-op-textilien/",
+  "source": "rechtsdepesche.de",
+  "title_de": "Nachhaltigkeit im Krankenhaus: Mehrweg-OP-Textilien können Umweltbelastung deutlich reduzieren",
+  "snippet_de": "In zwölf der insgesamt 18 untersuchten Kategorien – darunter Klimawandel, Versauerungspotenzial, Energieverbrauch und Abfallaufkommen – fiel die ...",
+  "published": "2026-11-28T12:17:42+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "24a6563c8d87e23e",
+  "stream": "wider",
+  "url": "https://www.vietnam.vn/de/kien-tao-do-thi-thich-ung-voi-bien-doi-khi-hau",
+  "source": "vietnam.vn",
+  "title_de": "Stadtentwicklung, die sich dem Klimawandel anpasst. - Vietnam.vn",
+  "snippet_de": "Klimawandel und extreme Wetterereignisse stellen neue Anforderungen an Stadtplanung, Bauwesen und Entwicklungsmanagement.",
+  "published": "2026-11-28T11:17:23+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "b5e35b4d737f5b36",
+  "stream": "wider",
+  "url": "https://www.myheimat.de/nordrhein-westfalen/c-natur/klimawandel-hitzewellen-und-jetzt-kaeltewelle-wie-geht-das-zusammen_a3653617",
+  "source": "myheimat.de",
+  "title_de": "Klimawandel: Hitzewellen und jetzt Kältewelle – wie geht das zusammen? - myHeimat",
+  "snippet_de": "Sie widersprechen dem Klimawandel keineswegs. Wie lange solche Wetterlagen andauern, lässt sich nur begrenzt vorhersagen. Es ist durchaus möglich, ...",
+  "published": "2026-11-28T10:51:40+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a592f2e3c21692ae",
+  "stream": "wider",
+  "url": "https://web.de/magazine/wirtschaft/videos/videos/schneider-rhein-klimawandel-anpassen-42992954",
+  "source": "web.de",
+  "title_de": "Güterverkehr: Umweltminister Schneider will Rhein umbauen - Video | WEB.DE",
+  "snippet_de": "Um den Güterverkehr zu sichern, plant Bundesumweltminister Carsten Schneider, den Rhein umzubauen – ausgerichtet am Klimawandel.",
+  "published": "2026-11-28T10:18:30+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "2e5d6acd7e4f650f",
+  "stream": "wider",
+  "url": "https://www.tagesschau.de/inland/regional/rheinlandpfalz/swr-grosse-aufforstungsaktion-100-000-neue-baeume-fuer-den-westerwald-100.html",
+  "source": "tagesschau.de",
+  "title_de": "Rheinland-Pfalz: Große Aufforstungsaktion: 100.000 neue Bäume für den Westerwald",
+  "snippet_de": "Westerwald leidet auch unter Klimawandel. Als Björn Flick vor vier Jahren die Idee hatte, 500 Bäume zu pflanzen, hätte er sich nie träumen lassen, was ...",
+  "published": "2026-11-28T10:12:10+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "6c21375d60d92cfb",
+  "stream": "wider",
+  "url": "https://www.swr.de/swraktuell/rheinland-pfalz/koblenz/ehrenamtliche-pflanzen-hunderttausendsten-baum-im-westerwald-waeller-helfen-100.html",
+  "source": "swr.de",
+  "title_de": "Große Aufforstungsaktion: 100.000 neue Bäume für den Westerwald - SWR",
+  "snippet_de": "Verein hatte viele Unterstützer bei den Pflanzaktionen · Westerwald leidet auch unter Klimawandel · Verantwortung für gemeinsamen Lebensraum.",
+  "published": "2026-11-28T10:01:05+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f2d4b6ec1230ea54",
+  "stream": "wider",
+  "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-klingbeil-einkommensteuer-haushalt-rente-mit-63-umweltschutz-kiima-li.3473361",
+  "source": "sueddeutsche.de",
+  "title_de": "Liveblog zur Bundesregierung: Umweltminister will Umbau am Rhein - Politik - SZ.de",
+  "snippet_de": "LiveBundespolitikKlimawandel: Umweltminister plädiert für Umbau am Rhein. 28. November 2026, 2:35 Uhr |. Kommentare.",
+  "published": "2026-11-28T07:48:25+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f6401c0c6e76ffc8",
+  "stream": "wider",
+  "url": "https://www.vietnam.vn/de/ca-mau-tao-sinh-ke-ben-vung-lan-toa-trach-nhiem-bao-ve-rung",
+  "source": "vietnam.vn",
+  "title_de": "Ca Mau schafft nachhaltige Lebensgrundlagen und verbreitet Verantwortung für den Waldschutz.",
+  "snippet_de": "... Klimawandel gestärkt und die Beteiligung der Gemeinde am Schutz der Mangrovenwälder gefördert hat.",
+  "published": "2026-11-28T07:06:31+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "da408bbf1c44fe9e",
+  "stream": "wider",
+  "url": "https://www.investmentweek.com/michael-c-jakob-der-rationale-investor-versicherer-zeigen-was-klimarisiko-wirklich-kostet/",
+  "source": "investmentweek.com",
+  "title_de": "Michael C. Jakob: Was Klimarisiken wirklich kosten - InvestmentWeek",
+  "snippet_de": "Beim Klimawandel erleben wir diesen Moment zunehmend auf dem Versicherungsmarkt. Ein Hausbesitzer in Kalifornien findet keine bezahlbare ...",
+  "published": "2026-11-28T07:04:05+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "23706e28f72bcd4e",
+  "stream": "wider",
+  "url": "https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk1170",
+  "source": "parlament.gv.at",
+  "title_de": "Landwirtschaftsausschuss berät über Wildschäden und Waldfonds (PK1170/27.11.2026)",
+  "snippet_de": "Für die rechtzeitige Verjüngung, die Wiederherstellung geschädigter Wälder und die Anpassung an den Klimawandel seien weitere Anstrengungen nötig, ...",
+  "published": "2026-11-28T04:48:25+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "dea7e5b0b0a29b18",
+  "stream": "wider",
+  "url": "https://www.indexbox.io/de/blog/shipping-coalition-urges-imo-member-states-to-align-on-global-mid-term-measures-at-mepc-85/",
+  "source": "indexbox.io",
+  "title_de": "Reederei-Allianz drängt die IMO vor dem MEPC 85 auf einen globalen Rahmen - IndexBox",
+  "snippet_de": "Die Erklärung verweist auf einen angespannten globalen Kontext mit verstärkten Sorgen um Energiesicherheit, Ernährungssicherheit und die Bezahlbarkeit ...",
+  "published": "2026-11-28T04:47:02+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Food security (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "093c33776ea76322",
+  "stream": "wider",
+  "url": "https://www.spiegel.de/ausland/russland-ukraine-krieg-russland-will-gar-nicht-ueber-die-ukraine-verhandeln-sondern-ueber-die-europaeische-sicherheitsordnung-a-125c335f-0380-478a-a9bf-7e57504655fe",
+  "source": "spiegel.de",
+  "title_de": "Russland-Ukraine-Krieg: »Russland will gar nicht über die Ukraine verhandeln, sondern ... - Spiegel",
+  "snippet_de": "... der Bedrohung durch eine russische Atomwaffe im All hält. Hören Sie hier die Folge: Dieses Audio ist derzeit nicht verfügbar. Podcast Cover. Anhören.",
+  "published": "2026-11-28T17:42:16+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Nuclear weapon (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "996b21234fbc5b16",
+  "stream": "wider",
+  "url": "https://www.suedkurier.de/baden-wuerttemberg/werner-husemann-das-leben-eines-obdachlosen-am-bodensee-16-115350649",
+  "source": "suedkurier.de",
+  "title_de": "Werner Husemann wieder aufgetaucht: Wo ist der Obdachlose vom Bodensee jetzt?",
+  "snippet_de": "Werner Husemann im Corona-Jahr 2020. Dass in der Welt eine Pandemie um sich greift, bekam der Obdachlose ...",
+  "published": "2026-11-28T19:20:06+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "b73fef15218b4093",
+  "stream": "wider",
+  "url": "https://www.vietnam.vn/nl/kol-dang-hoa-tai-tuong-dai-giot-nuoc-rung-rung-ve-su-kien-cuong-va-dong-long",
+  "source": "vietnam.vn",
+  "title_de": "Invloedrijke personen legden bloemen neer bij het Waterdruppelmonument, ontroerd tot ...",
+  "snippet_de": "Nadat ze dierbaren hadden verloren aan COVID-19, ambulances hadden bestuurd en essentiële goederen hadden vervoerd tijdens de pandemie, ...",
+  "published": "2026-11-28T18:32:57+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "2c1ff329cf51ed00",
+  "stream": "wider",
+  "url": "https://www.rapporteur.com/de/news/die-masern-impfquoten-in-europa-sind-nach-wie-vor-unzureichend-warnt-die-who/",
+  "source": "rapporteur.com",
+  "title_de": "Die Masern-Impfquoten in Europa sind nach wie vor unzureichend, warnt die WHO",
+  "snippet_de": "Störungen der Impfprogramme während der Pandemie „begünstigen weiterhin die Übertragung von Masern in vielen Bereichen“. „Diese Immunitätslücken ...",
+  "published": "2026-11-28T18:00:29+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "7bb3c09e45488eff",
+  "stream": "wider",
+  "url": "https://www.revistacariere.ro/noutati/numarul-ofertelor-de-munca-din-zona-euro-a-scazut-cu-peste-10-intr-un-an",
+  "source": "revistacariere.ro",
+  "title_de": "Numărul ofertelor de muncă din zona euro a scăzut cu peste 10% într-un an",
+  "snippet_de": "În Spania, numărul anunțurilor de angajare pentru specialiștii în terapie este de peste trei ori mai mare decât înainte de pandemie, iar cel al ...",
+  "published": "2026-11-28T17:28:19+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f2ee7c7dc27a57c5",
+  "stream": "wider",
+  "url": "https://www.vietnam.vn/cs/kol-dang-hoa-tai-tuong-dai-giot-nuoc-rung-rung-ve-su-kien-cuong-va-dong-long",
+  "source": "vietnam.vn",
+  "title_de": "Vojáci KOL položili květiny k památníku Kapka vody, dojati k slzám projevenou odolností a jednotou.",
+  "snippet_de": "Poté, co kvůli COVID-19 ztratili své blízké, řídili sanitky a přepravovali základní zásoby v srdci pandemie, se tito tvůrci obsahu podělili o ...",
+  "published": "2026-11-28T17:04:52+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8b5556534cd7e7d4",
+  "stream": "wider",
+  "url": "https://www.albapesurse.ro/elvetienii-detecteaza-virusuri-in-canalizare/28/11/2026/129587/",
+  "source": "albapesurse.ro",
+  "title_de": "- Elvețienii Detectează Virusuri în Canalizare - Ziarul albapesurse",
+  "snippet_de": "Scopul este de a detecta din timp agenții patogeni care ar putea provoca o nouă pandemie. Sistemele de canalizare sunt transformate într-un ...",
+  "published": "2026-11-28T16:01:22+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "889dd3cb0a5422d3",
+  "stream": "wider",
+  "url": "https://agensalute.it/2026/11/28/one-health-prevenzione-pandemie-izs-teramo-protagonista-etiopia-5a-conferenza-internazionale-salute-pubblica-africa/",
+  "source": "agensalute.it",
+  "title_de": "One Health e prevenzione delle pandemie: IZS di Teramo protagonista in Etiopia alla 5ª ...",
+  "snippet_de": "... pandemie in piena ottica One Health”. Leggi anche. 28/11/26 07:08. Giornata Mondiale contro AIDS. A Salerno infettivologi ospedalieri e universitari ...",
+  "published": "2026-11-28T15:11:20+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "bd456c5dea105a01",
+  "stream": "wider",
+  "url": "https://www.blesk.cz/galerie/zpravy-domaci/1343920/covid-zase-radi-omikron-ma-nove-subvarianty-epidemiolog-madar-radi-jak-se-chranit?foto=9",
+  "source": "blesk.cz",
+  "title_de": "Covid zase řádí, omikron má nové subvarianty. Epidemiolog Maďar radí, jak se chránit",
+  "snippet_de": "Pandemie koronaviru (ilustrační foto)",
+  "published": "2026-11-28T14:43:04+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "7391fe11a3f7de49",
+  "stream": "wider",
+  "url": "https://www.iltrafiletto.it/notizie/one-health-e-prevenzione-delle-pandemie-l-izs-di-teramo-protagonista-in-etiopia-alla-5a-conferenza-internazionale-sulla-salute-pubblica-in-africa/9-22421.html",
+  "source": "iltrafiletto.it",
+  "title_de": "One Health e prevenzione delle pandemie: l'IZS di Teramo protagonista in Etiopia alla 5ª ...",
+  "snippet_de": "\"La preparazione alle pandemie è una capacità collettiva che deve essere continuamente rafforzata\". Redazione· 28 novembre 2026, 15:19.",
+  "published": "2026-11-28T14:27:37+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c3df9fcc4ecf11e8",
+  "stream": "wider",
+  "url": "https://www.sfin.ro/organizatia-caritabila-veteranului/",
+  "source": "sfin.ro",
+  "title_de": "Caritate britanică cere desființarea organizației",
+  "snippet_de": "Organizația caritabilă legată de veteranul britanic care a strâns milioane în pandemie a depus cererea pentru desființare.",
+  "published": "2026-11-28T13:35:08+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "bde9ded84aeaaf36",
+  "stream": "wider",
+  "url": "https://www.headliner.nl/artikelen/deelname-wandelen-stijgt-wereldwijd-veroorzaakt-meer-oproepen-zoek-reddingsacties-279225",
+  "source": "headliner.nl",
+  "title_de": "Deelname aan wandelen stijgt wereldwijd en veroorzaakt meer oproepen voor zoek",
+  "snippet_de": "Deelnamecijfers tonen aanhoudende groei na de pandemie. Enquêtes bevestigen dat de gewoonte is gebleven. De British Mountaineering Council ...",
+  "published": "2026-11-28T13:20:13+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c3c9b97a8ef7a1be",
+  "stream": "wider",
+  "url": "https://ostdeutscheallgemeine.com/article/polizistin-vom-14-jaehrigen-10609442",
+  "source": "ostdeutscheallgemeine.com",
+  "title_de": "Die Akte Andy enthüllt: 14-jähriger Quarantäne-Verweigerer von Polizei in psychiatrische ...",
+  "snippet_de": "Der Corona-Untersuchungsausschuss in Sachsen beleuchtet die Geschehnisse der Pandemie kritisch, produziert aber weniger Antworten, als er Fragen ...",
+  "published": "2026-11-28T13:16:19+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "91ab9dc1facc3b0a",
+  "stream": "wider",
+  "url": "https://de.euronews.com/2026/11/28/schweizer-forscher-nutzen-abwasseranalyse-um-nachste-pandemie-fruh-zu-erkennen",
+  "source": "de.euronews.com",
+  "title_de": "Schweizer Forscher nutzen Abwasseranalyse, um nächste Pandemie früh zu erkennen",
+  "snippet_de": "Damit erfassen sie 22 Prozent der Bevölkerung. Während der COVID-19-Pandemie waren es rund 100 Anlagen. Related. Flugzeug-Abwasser hilft, die nächste ...",
+  "published": "2026-11-28T13:04:36+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "d2506a2a6866384e",
+  "stream": "wider",
+  "url": "https://www.br.de/nachrichten/meldung/berufseinstieg-faellt-vielen-jugendlichen-offenbar-schwer%2C30082bc9e",
+  "source": "br.de",
+  "title_de": "Berufseinstieg fällt vielen Jugendlichen offenbar schwer | BR24",
+  "snippet_de": "Hinzu kämen psychische Belastungen, die seit der Corona-Pandemie anhielten. Auch Künstliche Intelligenz trage zur Verunsicherung bei. So würden ...",
+  "published": "2026-11-28T12:38:33+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8ace1b20b4f2dc86",
+  "stream": "wider",
+  "url": "https://www.tag24.de/anzeige/aok-plus-thueringen-krebsvorsorge-frueherkennung-vorsorgekompass-test-set-zuhause-3552289-amp",
+  "source": "tag24.de",
+  "title_de": "Deshalb gehen immer mehr Menschen in Thüringen zu diesem Vorsorge-Termin - TAG24",
+  "snippet_de": "Laut AOK PLUS nahmen 2025 so viele Menschen wie seit der Corona-Pandemie nicht mehr an der Früherkennung teil, teils sogar mehr als 2019. Digitale ...",
+  "published": "2026-11-28T10:46:33+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f0967439989324bf",
+  "stream": "wider",
+  "url": "https://www.indexbox.io/de/blog/swiss-researchers-expand-wastewater-surveillance-to-detect-broader-viral-threats/",
+  "source": "indexbox.io",
+  "title_de": "Schweizer Abwasserüberwachung erfasst künftig breitere virale Gefahren - IndexBox",
+  "snippet_de": "... Pandemie waren es rund 100 Anlagen. Die Daten dienen dazu, Krankenhäuser über zu erwartende Krankheitsanstiege zu informieren, damit sie ...",
+  "published": "2026-11-28T10:36:02+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "baf3e922ca2fb7c5",
+  "stream": "wider",
+  "url": "https://www.mediafax.ro/stiinta-sanatate/de-la-covid-19-la-urmatoarea-pandemie-oamenii-de-stiinta-cauta-indicii-in-canalizare-23851128",
+  "source": "mediafax.ro",
+  "title_de": "De la COVID-19 la următoarea pandemie. Oamenii de știință caută indicii în canalizare",
+  "snippet_de": "Cercetătorii caută indicii despre următoarea pandemie în apele uzate, printr-o metodă de identificare a virusurilor.",
+  "published": "2026-11-28T08:15:41+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c19f2764c97549a2",
+  "stream": "wider",
+  "url": "https://www.vkz.de/detailansicht/artikel/ausgleich-fuer-zurueckgezahlte-soforthilfen-371087/",
+  "source": "vkz.de",
+  "title_de": "Ausgleich für zurückgezahlte Corona-Soforthilfen und Löschung offener Forderungen ist möglich",
+  "snippet_de": "Ab Dezember können Unternehmer ihren Antrag auf Ausgleich für zurückgezahlte Soforthilfen bei der L-Bank stellen. Dabei müssen bestimmte Fristen ...",
+  "published": "2026-11-28T04:23:10+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a3b6522fedb0d175",
+  "stream": "wider",
+  "url": "https://www.aerzteblatt.de/epaper/pandemie-impfstoff-vorbereitung-laeuft-auf-hochtouren-8f298294-ffb9-4e26-bfea-f7a6c2956988",
+  "source": "aerzteblatt.de",
+  "title_de": "Pandemie-Impfstoff: Vorbereitung läuft auf Hochtouren - Aerzteblatt.de",
+  "snippet_de": "Pandemie-Impfstoff: Vorbereitung läuft auf Hochtouren ... Liebe Leserinnen und Leser,. dieser Beitrag ist für Sie nicht sichtbar.",
+  "published": "2026-11-28T02:26:51+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "cc5bf92b81bb16e6",
+  "stream": "wider",
+  "url": "https://www.blesk.cz/galerie/radce-zdravi/1010378/nejhorsi-je-odmenovat-deti-jidlem-varuje-obezitolog-a-kolik-jsme-pribrali-behem-pandemie",
+  "source": "blesk.cz",
+  "title_de": "Nejhorší je odměňovat děti jídlem, varuje obezitolog! A kolik jsme přibrali během pandemie?",
+  "snippet_de": "A kolik jsme přibrali během pandemie? MUDr. Martin Matoulek | archív Blesku. Doc ...",
+  "published": "2026-11-28T01:50:07+00:00",
+  "first_seen": "2026-11-29T02:24:08+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "8bfc09dd4f591dde",
   "stream": "wider",
   "url": "https://www.20min.ch/story/bis-zu-680-000-franken-top-lohn-aussichten-wie-bekomme-ich-einen-job-bei-anthropic-103674322",
