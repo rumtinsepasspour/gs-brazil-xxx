@@ -1,5 +1,23 @@
 [
  {
+  "id": "c26e894a44c444b4",
+  "stream": "wider",
+  "url": "https://www.digitaltoday.co.kr/en/view/132349/us-issued-top-level-warning-to-russia-not-to-use-nuclear-weapons-scholz-says",
+  "source": "digitaltoday.co.kr",
+  "title_de": "U.S. issued top-level warning to Russia not to use nuclear weapons, Scholz says",
+  "snippet_de": "Olaf Scholz (올라프 숄츠), Germany's former chancellor, said the U.S. administration seriously feared during the Ukraine war that Russia could use ...",
+  "published": "2026-11-30T01:49:59+00:00",
+  "first_seen": "2026-11-30T04:17:53+00:00",
+  "alerts": [
+   "Germany and nuclear weapon (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "10f3cadd120c1541",
   "stream": "core",
   "url": "https://www.stellenanzeigen.de/job/sachbearbeiter-fuer-die-zivile-alarmplanung-m-w-d-birkenfeld-jim-457969/",
