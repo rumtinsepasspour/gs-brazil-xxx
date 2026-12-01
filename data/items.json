@@ -1,5 +1,293 @@
 [
  {
+  "id": "e982eacad5f6b18a",
+  "stream": "wider",
+  "url": "https://tradersunion.com/news/institutions/show/4485304-germany-funds-wto-farm-standards/",
+  "source": "tradersunion.com",
+  "title_de": "Germany contributes EUR 150,000 to WTO-backed farm trade standards facility",
+  "snippet_de": "Trade and food security implications. Germany's contribution reflects a shared focus between the STDF partnership and BMLEH on food safety, ...",
+  "published": "2026-12-01T10:25:50+00:00",
+  "first_seen": "2026-12-01T11:54:19+00:00",
+  "alerts": [
+   "Germany and food security (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f86599a78e94003a",
+  "stream": "wider",
+  "url": "https://von.gov.ng/germany-to-fund-medical-treatment-for-gaza-children/",
+  "source": "von.gov.ng",
+  "title_de": "Germany to Fund Medical Treatment for Gaza Children - Voice of Nigeria",
+  "snippet_de": "Germany will provide €4 million to help evacuate sick and injured ... NiMet Backs AI Weather Services to Boost Food Security - Voice of ...",
+  "published": "2026-12-01T10:00:52+00:00",
+  "first_seen": "2026-12-01T11:54:19+00:00",
+  "alerts": [
+   "Germany and food security (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8a3ff277cf130d97",
+  "stream": "wider",
+  "url": "https://www.wto.org/english/news_e/pres26_e/pr999_569_e.htm",
+  "source": "wto.org",
+  "title_de": "Germany contributes EUR 150000 to promote safe agricultural trade in developing countries",
+  "snippet_de": "... food security. WTO Director-General Ngozi Okonjo-Iweala said: \"We thank Germany for its continued support for the STDF. For farmers and small ...",
+  "published": "2026-12-01T09:11:49+00:00",
+  "first_seen": "2026-12-01T11:54:19+00:00",
+  "alerts": [
+   "Germany and food security (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "263a2639dd222e35",
+  "stream": "wider",
+  "url": "https://www.devdiscourse.com/article/business/4014363-eib-backs-suedlink-with-up-to-1-billion-to-bring-wind-power-to-southern-germany?amp",
+  "source": "devdiscourse.com",
+  "title_de": "EIB Backs SuedLink With Up to €1 Billion to Bring Wind Power to Southern Germany",
+  "snippet_de": "... Germany on Devdiscourse ... Predicting Harvests from Space: How AI Could Transform Food Security Across Asia and the Pacific.",
+  "published": "2026-12-01T06:46:38+00:00",
+  "first_seen": "2026-12-01T11:54:19+00:00",
+  "alerts": [
+   "Germany and food security (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "0a60e886dcb60bef",
+  "stream": "wider",
+  "url": "https://www.dw.com/en/tofu-food-of-champions-or-soy-boys-why-this-humble-bean-curd-is-creating-controversy/video-80081238",
+  "source": "dw.com",
+  "title_de": "Tofu: Food of champions or soy boys? - DW.com",
+  "snippet_de": "... Germany to take neutral position on China. ... Related topics. Global Us – The Globalization ProgramUrban farmingGlobal food securityVegetarianism ...",
+  "published": "2026-11-30T18:43:40+00:00",
+  "first_seen": "2026-12-01T11:54:19+00:00",
+  "alerts": [
+   "Germany and food security (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5066843ad3a85072",
+  "stream": "wider",
+  "url": "https://www.cleanenergywire.org/news/preview-2027-gas-remain-central-germanys-energy-mix-affordability-supply-security-grounds-analyst",
+  "source": "cleanenergywire.org",
+  "title_de": "Preview 2027: Gas to remain central to Germany's energy mix on affordability, supply ...",
+  "snippet_de": "... climate change effects, what is in store for gas/hydrogen in 2027? How could Germany and Europe prepare? Photo: ICIS. Andreas Schröder: As global ...",
+  "published": "2026-12-01T10:48:05+00:00",
+  "first_seen": "2026-12-01T11:54:19+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "bb1e54874658687c",
+  "stream": "wider",
+  "url": "https://table.media/en/climate/professional-briefing/449-deal-on-renewable-energy-sources-act-new-constitutional-complaint-implications-of-spains-election",
+  "source": "table.media",
+  "title_de": "Deal on Renewable Energy Sources Act + New constitutional complaint + Implications of ...",
+  "snippet_de": "EEG and Grid Package: Germany's governing parties reach a compromise, but divisions persist within the CDU/CSU · BUND: New constitutional complaint ...",
+  "published": "2026-12-01T04:48:11+00:00",
+  "first_seen": "2026-12-01T11:54:19+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "9d5151acee23dd27",
+  "stream": "wider",
+  "url": "https://table.media/en/climate/feature/climate-litigation-new-constitutional-complaint-in-germany-challenges-ccs-as-a-fossil-fuel-dead-end",
+  "source": "table.media",
+  "title_de": "New constitutional complaint in Germany challenges CCS as a 'fossil fuel dead end'",
+  "snippet_de": "Friends of the Earth Germany (BUND) has filed a constitutional complaint against three key energy laws introduced by the CDU/CSU-SPD coalition ...",
+  "published": "2026-12-01T04:27:41+00:00",
+  "first_seen": "2026-12-01T11:54:19+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "727fd64a03f9a6d4",
+  "stream": "wider",
+  "url": "https://www.t-online.de/digital/aktuelles/id_101553212/supermond-heiligabend-2026-dann-ist-der-vollmond-ueber-deutschland-zu-sehen.html",
+  "source": "t-online.de",
+  "title_de": "Supermond Heiligabend 2026: Dann ist der Vollmond über Deutschland zu sehen",
+  "snippet_de": "KI-Sicherheit: Musk befeuert Gerüchte um geknackte Verschlüsselung · Mehr zum Thema. Cyberangriff: Kundendaten von dm und Rossmann gehackt. Auf den ...",
+  "published": "2026-12-01T11:26:10+00:00",
+  "first_seen": "2026-12-01T11:54:19+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1ae2cb7d97b0c574",
+  "stream": "wider",
+  "url": "https://www.t-online.de/digital/aktuelles/id_101554632/google-suchverlauf-behalten-ki-training-ablehnen-so-geht-es-bald.html",
+  "source": "t-online.de",
+  "title_de": "Google-Suchverlauf behalten, KI-Training ablehnen – so geht es bald - T-Online",
+  "snippet_de": "KI-Sicherheit: Musk befeuert Gerüchte um geknackte Verschlüsselung · Mehr zum Thema. Cyberangriff: Kundendaten von dm und Rossmann gehackt. Zudem ...",
+  "published": "2026-12-01T11:26:03+00:00",
+  "first_seen": "2026-12-01T11:54:19+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "ab579def2b141059",
+  "stream": "wider",
+  "url": "https://www.t-online.de/digital/aktuelles/id_101554636/dm-und-rossmann-cyberangriff-auf-dienstleister-betrifft-kundendaten.html",
+  "source": "t-online.de",
+  "title_de": "Cyberangriff Kundendaten von dm und Rossmann gehackt - T-Online",
+  "snippet_de": "KI-Sicherheit: Musk befeuert Gerüchte um geknackte Verschlüsselung · Mehr zum Thema. Datenleck im Onlineshop: Unbekannte greifen Kundendaten von ...",
+  "published": "2026-12-01T11:26:01+00:00",
+  "first_seen": "2026-12-01T11:54:19+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "078d9c362c0796d8",
+  "stream": "wider",
+  "url": "https://aktiencheck.de/artikel/elastic-aktie-ki-agenten-fuer-hochsicherheit",
+  "source": "aktiencheck.de",
+  "title_de": "Elastic Aktie: KI-Agenten für Hochsicherheit - AktienCheck.de",
+  "snippet_de": "Die Auszeichnung ergänzt frühere AWS-Spezialisierungen für agentische KI und KI-Sicherheit. Sri Desikan, Vice President Product Management ...",
+  "published": "2026-12-01T10:47:04+00:00",
+  "first_seen": "2026-12-01T11:54:19+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "2e0a004e591d0f56",
+  "stream": "wider",
+  "url": "https://www.computerbild.de/artikel/Tipps-Software-Anti-Spionage-Tools-Die-besten-Privacy-Utilitys-fuer-Windows-gratis-9cff6e5-8771276.html",
+  "source": "computerbild.de",
+  "title_de": "Anti-Spionage-Tools: Die besten Privacy-Utilitys für Windows gratis - Computer Bild",
+  "snippet_de": "Verschlüsselung und KI-Sicherheit. 7-Zip. 7-Zip. Das bewährte 7-Zip macht das Thema \"Verschlüsselung\" einfach zugänglich. Foto: COMPUTER BILD. Optisch ...",
+  "published": "2026-12-01T09:33:18+00:00",
+  "first_seen": "2026-12-01T11:54:19+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a894a9a2fc4fef9c",
+  "stream": "wider",
+  "url": "https://medizin-transparent.at/impfung-dna/",
+  "source": "medizin-transparent.at",
+  "title_de": "Impfung: Spiel mit der Angst vor veränderter DNA - Medizin transparent",
+  "snippet_de": "Seit der COVID-19 Pandemie kursiert beispielsweise die Falschinformation, dass mRNA-Impfstoffe gegen das Coronavirus SARS-CoV-2 unsere DNA verändern ...",
+  "published": "2026-12-01T09:55:07+00:00",
+  "first_seen": "2026-12-01T11:54:19+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f65c0390063fbf3d",
+  "stream": "wider",
+  "url": "https://www.nivel.nl/nl/publicatie/ervaren-gezondheid-van-mensen-met-een-chronische-aandoening-voor-tijdens-en-na-de-covid",
+  "source": "nivel.nl",
+  "title_de": "het effect van de COVID-19-maatregelen en verzachtende factoren. | Nivel",
+  "snippet_de": "Het geeft inzicht in hoe mensen met een chronische ziekte hun gezondheid voor, tijdens en na de COVID-19-pandemie hebben ervaren; en in hoeverre deze ...",
+  "published": "2026-12-01T09:35:16+00:00",
+  "first_seen": "2026-12-01T11:54:19+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "97c5a8c8f3ebac7e",
+  "stream": "wider",
+  "url": "https://www.aol.de/articles/zahlt-schmerzensgeld-impfsch%C3%A4den-corona-impfung-050431000.html",
+  "source": "aol.de",
+  "title_de": "Wer zahlt Schmerzensgeld bei Impfschäden durch Corona-Impfung? BGH hat entschieden",
+  "snippet_de": "... Pandemie sei das der Bund gewesen. Auch in mehreren anderen Fällen, in den Patienten wegen ihrer Ansicht nach entstandenen Impfschäden geklagt ...",
+  "published": "2026-12-01T05:28:10+00:00",
+  "first_seen": "2026-12-01T11:54:19+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "9be351610ff763b7",
   "stream": "core",
   "url": "https://www.energie-und-management.de/nachrichten/alle/detail/kritis-dachgesetz-%E2%80%93-was-betreiber-jetzt-tun-koennen-387083",
