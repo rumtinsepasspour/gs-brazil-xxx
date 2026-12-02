@@ -1,5 +1,275 @@
 [
  {
+  "id": "706c30d097b1955c",
+  "stream": "core",
+  "url": "https://www.ln-online.de/lokales/luebeck/hochbunker-luebeck-bundesamt-soll-schutzraum-bedarf-pruefen-3M3JHX3Z65CA5LTMECQIUSHBFE.html",
+  "source": "ln-online.de",
+  "title_de": "Hochbunker Lübeck: Bundesamt soll Schutzraum-Bedarf prüfen",
+  "snippet_de": "Sie hat das Bundesamt für Bevölkerungsschutz eingeschaltet und fordert eine Prüfung, ob das Gebäude angesichts der Sicherheitslage wieder als ...",
+  "published": "2026-12-02T17:07:48+00:00",
+  "first_seen": "2026-12-02T18:17:04+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "ab3420f3b1d4abe5",
+  "stream": "core",
+  "url": "https://insideparadeplatz.ch/2026/12/02/15-mrd-fuer-kriegsspitaeler-aus-angst-vor-russland/",
+  "source": "insideparadeplatz.ch",
+  "title_de": "1,5 Mrd. für Kriegsspitäler – aus Angst vor Russland - Inside Paradeplatz",
+  "snippet_de": "Das Bundesamt für Bevölkerungsschutz prüft ein Netzwerk aus zwölf zentralen Spitälern und jeweils vier Satelliten. Im empfohlenen Modell sollen 35 ...",
+  "published": "2026-12-02T17:06:29+00:00",
+  "first_seen": "2026-12-02T18:17:04+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "41776a4782e67c34",
+  "stream": "wider",
+  "url": "https://bulletin.co.za/south-africa-and-germany-mark-30-years-of-scientific-cooperation-with-renewed-commitments-sound/",
+  "source": "bulletin.co.za",
+  "title_de": "South Africa and Germany mark 30 years of scientific cooperation with renewed ... - Bulletin",
+  "snippet_de": "South Africa and Germany mark 30 years of scientific cooperation with renewed commitments [SOUND] ... food security over the next three years: ENG ...",
+  "published": "2026-12-02T17:14:22+00:00",
+  "first_seen": "2026-12-02T18:17:04+00:00",
+  "alerts": [
+   "Germany and food security (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8c8b0c24742de826",
+  "stream": "wider",
+  "url": "https://citizen.digital/article/kenya-germany-partnership-boosts-grassroots-climate-security-and-early-warning-systems-n363054",
+  "source": "citizen.digital",
+  "title_de": "Kenya-Germany partnership boosts grassroots climate security and early warning systems",
+  "snippet_de": "Kenya-Germany partnership boosts grassroots climate security and early warning systems ... \"Climate change is no longer a distant diplomatic debate. It ...",
+  "published": "2026-12-02T17:39:33+00:00",
+  "first_seen": "2026-12-02T18:17:04+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "75841c9893d41387",
+  "stream": "wider",
+  "url": "https://www.schaeffler.de/en/news_media/press_releases/press_releases_detail.jsp?id=88228290",
+  "source": "schaeffler.de",
+  "title_de": "CDP awards Schaeffler an “A” for climate change and an “A-” for water security | Press Releases",
+  "snippet_de": "Schaeffler Germany. EN, DE. Contact Schaeffler International Corporate ... CDP awards Schaeffler an “A” for climate change and an “A-” for water ...",
+  "published": "2026-12-02T17:10:17+00:00",
+  "first_seen": "2026-12-02T18:17:04+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "2ee6e7177fb3c68b",
+  "stream": "wider",
+  "url": "https://www.museumfuernaturkunde.berlin/en/museum/services/press/press-release/default-9b7487ef3622286f2df96bf9716732c7/",
+  "source": "museumfuernaturkunde.berlin",
+  "title_de": "Already in Germany, or still on their way? - Museum für Naturkunde Berlin",
+  "snippet_de": "If their ranges change – for example, due to climate change or human ... It remains to be seen whether the steppe whiskered bat will become permanently ...",
+  "published": "2026-12-02T16:21:48+00:00",
+  "first_seen": "2026-12-02T18:17:04+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "edd800b61e22b838",
+  "stream": "wider",
+  "url": "https://www.creaf.cat/en/articles/germany-looks-barcelona-ways-adapt-urban-trees-drought",
+  "source": "creaf.cat",
+  "title_de": "Germany looks to Barcelona for ways to adapt urban trees to drought - CREAF",
+  "snippet_de": "Germany looks to Barcelona for ways to adapt urban trees to drought ... climate change. The German public broadcaster ARD has spent four days ...",
+  "published": "2026-12-02T16:06:46+00:00",
+  "first_seen": "2026-12-02T18:17:04+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "6ce7fb02f19176b9",
+  "stream": "wider",
+  "url": "https://nachrichten.idw-online.de/2026/12/02/already-in-germany-or-still-on-their-way",
+  "source": "nachrichten.idw-online.de",
+  "title_de": "Already in Germany, or still on their way? - idw",
+  "snippet_de": "If their ranges change – for example, due to climate change or human interference with nature – species that were previously separated may come into ...",
+  "published": "2026-12-02T13:57:45+00:00",
+  "first_seen": "2026-12-02T18:17:04+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "efbc6e1704dc1c98",
+  "stream": "wider",
+  "url": "https://www.ava1.de/de/news/news/gefluegelpest-oesterreich-verschaerft-ab-heute-die-schutzmassnahmen--auch-hobbyhaltungen-betroffen/",
+  "source": "ava1.de",
+  "title_de": "Geflügelpest: Österreich verschärft ab heute die Schutzmaßnahmen",
+  "snippet_de": "Tierwohl, Tiergesundheit und konsequente Biosicherheit dürfen nicht gegeneinander ausgespielt werden. Sie gehören untrennbar zusammen. Die aktuellen ...",
+  "published": "2026-12-02T08:23:17+00:00",
+  "first_seen": "2026-12-02T18:17:04+00:00",
+  "alerts": [
+   "Biosecurity (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "d1aa859944257277",
+  "stream": "wider",
+  "url": "https://www.bayern.de/digitalminister-im-landtag-bayern-setzt-auf-ki-innovation-sicherheit-und-digitale-souveraenitaet-minister-mehring-bayerns-wohlstand-von-morgen-entscheidet-sich-an-den-schluesselte/",
+  "source": "bayern.de",
+  "title_de": "Bayern setzt auf KI-Innovation, Sicherheit und digitale Souveränität Minister Mehring ...",
+  "snippet_de": "Konkrete Maßnahmen für mehr KI-Sicherheit. Parallel zum Ausbau des KI-Standorts hat Mehring nach einem hochrangig besetzten KI-Sicherheitsgipfel im ...",
+  "published": "2026-12-02T17:29:45+00:00",
+  "first_seen": "2026-12-02T18:17:04+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "4fc53fa37bc18bea",
+  "stream": "wider",
+  "url": "https://www.allgaeuer-zeitung.de/weiler/allgaeuer-bergwaldoffensive-endet-nach-18-jahren-so-macht-scheidegg-seinen-wald-fit-fuer-den-klimawandel-115815212",
+  "source": "allgaeuer-zeitung.de",
+  "title_de": "Allgäuer Bergwaldoffensive endet nach 18 Jahren: So macht Scheidegg seinen Wald fit für ...",
+  "snippet_de": "... Klimawandel. Allgäuer Bergwaldoffensive. Dieses wichtige Projekt denkt in Generationen: Scheidegg macht seinen Wald fit für den Klimawandel. Nach 18 ...",
+  "published": "2026-12-02T17:30:04+00:00",
+  "first_seen": "2026-12-02T18:17:04+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "36f86cc1146d7216",
+  "stream": "wider",
+  "url": "https://www.scinexx.de/news/geowissen/klimawandel-macht-rekord-el-nino-sechsmal-so-wahrscheinlich/",
+  "source": "scinexx.de",
+  "title_de": "Klimawandel macht Rekord-El-Niño sechsmal so wahrscheinlich - Scinexx",
+  "snippet_de": "Klimawandel macht Rekord-El-Niño sechsmal so wahrscheinlich. Die Prognosen sehen eine 80-prozentige Chance, den Rekord von 1982/83 zu übertreffen. 2 ...",
+  "published": "2026-12-02T16:57:27+00:00",
+  "first_seen": "2026-12-02T18:17:04+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "48b24bb5572cf84e",
+  "stream": "wider",
+  "url": "https://www.rki.de/DE/Aktuelles/Neuigkeiten-und-Presse/Meldungen-PM/Meldungen/2026-12-02_JoHM-COVID-19-Social-measures.html",
+  "source": "rki.de",
+  "title_de": "COVID-19 Lessons Learned zu Public Health and Social Measures im Journal of Health Monitoring",
+  "snippet_de": "Das Robert Koch-Institut hat seine Erfahrungen aus der COVID-19-Pandemie ausgewertet, wissenschaftlich fundiert reflektiert und dazu eine ...",
+  "published": "2026-12-02T14:11:05+00:00",
+  "first_seen": "2026-12-02T18:17:04+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c8e306258e554c47",
+  "stream": "wider",
+  "url": "https://www.nwzonline.de/lokales/emden/emden-bsw-ratsherr-stellt-74-fragen-zu-corona-massnahmen-der-stadt-2Q6MFLTGUBADTJURW34DY5BTYQ.html",
+  "source": "nwzonline.de",
+  "title_de": "Emden: BSW-Ratsherr stellt 74 Fragen zu Corona-Maßnahmen der Stadt - NWZ",
+  "snippet_de": "BSW-Mann fordert Antworten auf über 70 Fragen zum Umgang der Stadt mit der Pandemie zwischen 2020 und 2023. Er spricht von notwendiger ...",
+  "published": "2026-12-02T08:50:53+00:00",
+  "first_seen": "2026-12-02T18:17:04+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "99dd9f5c9c6437cd",
+  "stream": "wider",
+  "url": "https://www.tv.nu/program/virenjagd-im-regenwald-wie-lasst-sich-eine-nachste-pandemie-verhindern",
+  "source": "tv.nu",
+  "title_de": "Virenjagd im Regenwald – Wie lässt sich eine nächste Pandemie verhindern? | TV.nu",
+  "snippet_de": "Se var Virenjagd im Regenwald – Wie lässt sich eine nächste Pandemie verhindern? går på tv. Handling: Mpox, Ebola, Marburg – Krankheiten, ...",
+  "published": "2026-12-02T07:13:42+00:00",
+  "first_seen": "2026-12-02T18:17:04+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "d23c7c7545a2a489",
   "stream": "core",
   "url": "https://defence-network.com/integrierte-sicherheit-operative-notwendigkeit/",
