@@ -1,5 +1,221 @@
 [
  {
+  "id": "299c0eda159dc5ac",
+  "stream": "core",
+  "url": "https://www.tga-fachplaner.de/meldungen/kritische-infrastruktur-zvei-merkblatt-zum-kritis-dachgesetz",
+  "source": "tga-fachplaner.de",
+  "title_de": "Kritische Infrastruktur - ZVEI-Merkblatt zum KRITIS-Dachgesetz - TGA-Fachplaner",
+  "snippet_de": "Der ZVEI stellt ein Merkblatt zum KRITIS-Dachgesetz bereit. Es soll Betreibern Orientierung geben, solange Rechtsverordnungen den ...",
+  "published": "2026-12-03T16:01:18+00:00",
+  "first_seen": "2026-12-03T22:09:11+00:00",
+  "alerts": [
+   "KRITIS umbrella act"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "d267528fa325065b",
+  "stream": "core",
+  "url": "https://www.radiohagen.de/artikel/ehsh-erste-hilfe-mit-selbstschutzinhalten-teil-1-2823254",
+  "source": "radiohagen.de",
+  "title_de": "EHSH - Erste Hilfe mit Selbstschutzinhalten Teil 1 - Radio Hagen",
+  "snippet_de": "Und deswegen die EHSH-Kurze beim ASB, finanziert vom Bundesamt für Bevölkerungsschutz und Katastrophenhilfe kann jede und jeder gratis teilnehmen.",
+  "published": "2026-12-03T20:59:45+00:00",
+  "first_seen": "2026-12-03T22:09:11+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "d751c4213f034869",
+  "stream": "wider",
+  "url": "https://www.facebook.com/deutschewellenews/videos/germany-is-preparing-for-a-possible-war-in-space-with-plans-to-expand-its-milita/1481397947437132/",
+  "source": "facebook.com",
+  "title_de": "Germany is preparing for a possible war in space, with plans to expand its military ... - Facebook",
+  "snippet_de": "For satellite fleets, France leads continental Europe with 104 satellites, ahead of Italy (80) and Germany (65), but the United Kingdom has Europe's ...",
+  "published": "2026-12-03T21:05:16+00:00",
+  "first_seen": "2026-12-03T22:09:11+00:00",
+  "alerts": [
+   "Germany and nuclear weapon (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "54cd7c7f585a5be0",
+  "stream": "wider",
+  "url": "https://www.enerdata.net/publications/daily-energy-news/totalenergies-expands-germany-acquisition-enerparc-assets.html",
+  "source": "enerdata.net",
+  "title_de": "TotalEnergies expands in Germany with acquisition of Enerparc assets | Enerdata",
+  "snippet_de": "... Germany (TotalEnergies press release, 02 ... Quantified simulation and analysis of pledges for climate change negotiations.",
+  "published": "2026-12-03T20:48:35+00:00",
+  "first_seen": "2026-12-03T22:09:11+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "25cffb158ec2ddac",
+  "stream": "wider",
+  "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-new-york-schluss-ki-sicherheit-praegt-nasdaq-dow-im-minus-16101437",
+  "source": "finanzen.net",
+  "title_de": "ROUNDUP/Aktien New York Schluss: KI-Sicherheit prägt Nasdaq - Dow im Minus",
+  "snippet_de": "ROUNDUP/Aktien New York Schluss: KI-Sicherheit prägt Nasdaq - Dow im Minus. 03.12.26 22:31 Uhr. Link kopiert. Werbung. Werte in diesem Artikel.",
+  "published": "2026-12-03T21:35:01+00:00",
+  "first_seen": "2026-12-03T22:09:11+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "6b370c369615df67",
+  "stream": "wider",
+  "url": "https://ch.marketscreener.com/boerse-nachrichten/senator-tillis-fordert-vorladung-von-handelsminister-lutnick-vor-der-anhoerung-am-17-dezember-ce7851dddf88f22c",
+  "source": "ch.marketscreener.com",
+  "title_de": "Senator Tillis fordert Vorladung von Handelsminister Lutnick vor der Anhörung am 17. Dezember",
+  "snippet_de": "Neueste Aktienanalysen · Aktien New York Schluss: KI-Sicherheit prägt Nasdaq - Dow im Minus.",
+  "published": "2026-12-03T21:31:40+00:00",
+  "first_seen": "2026-12-03T22:09:11+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "22bd127334a386a5",
+  "stream": "wider",
+  "url": "https://b2b-cyber-security.de/rsa-nicht-knackbar-theoretische-anthropic-arbeit-wird-zu-knack-geruecht/",
+  "source": "b2b-cyber-security.de",
+  "title_de": "RSA nicht knackbar: Theoretische Anthropic-Arbeit wird zu Knack-Gerücht",
+  "snippet_de": "Datensicherheit und KI-Sicherheit mit einem agentenbasiertem System. Einzelne Security-Tools wurden entwickelt, um entweder das Verhalten von KI ...",
+  "published": "2026-12-03T19:41:42+00:00",
+  "first_seen": "2026-12-03T22:09:11+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "41ee50682804e825",
+  "stream": "wider",
+  "url": "https://www.ihk.de/lippe-detmold/hauptnavigation/beraten-und-informieren/innovation-und-digitalisierung/aktuelles2/ki-taskforce-ki-nation-2030-7258292",
+  "source": "ihk.de",
+  "title_de": "KI-Taskforce: Deutschland als KI-Nation 2030 - IHK Lippe zu Detmold",
+  "snippet_de": "KI-Sicherheit, Sichere, robuste und überprüfbare Systeme; wirksame Abwehr KI-gestützter Bedrohungen. AI Safety and Security Institute (AISI) ...",
+  "published": "2026-12-03T18:08:16+00:00",
+  "first_seen": "2026-12-03T22:09:11+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a3df57312475a590",
+  "stream": "wider",
+  "url": "https://www.aktien.news/anthropic-bremst-ki-training-sicherheitskurs-oder-schutzmauer",
+  "source": "aktien.news",
+  "title_de": "Anthropic bremst KI-Training: Sicherheitskurs oder Schutzmauer? - Aktien.news",
+  "snippet_de": "... Ki-Sicherheit. Mehr aus Digital & Tech. Der KI-Wandel: Kann KI wirklich gute Fragen stellen?3. Dezember 2026; Anthropic entdeckt theoretischen ...",
+  "published": "2026-12-03T15:35:14+00:00",
+  "first_seen": "2026-12-03T22:09:11+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "fde1be041bfa2a93",
+  "stream": "wider",
+  "url": "https://www.thecoinrepublic.com/de/2026/12/03/vitalik-buterin-fordert-antworten-zu-kryptografischen-bedrohungen/",
+  "source": "thecoinrepublic.com",
+  "title_de": "Vitalik Buterin fordert Antworten zu kryptografischen Bedrohungen - The Coin Republic",
+  "snippet_de": "Die Ethereum Foundation hat im Rahmen ihrer Bemühungen um die Protokollsicherheit zudem die Forschung im Bereich Post-Quantum- und Post-KI-Sicherheit ...",
+  "published": "2026-12-03T14:59:20+00:00",
+  "first_seen": "2026-12-03T22:09:11+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "0bf4f4254e733a27",
+  "stream": "wider",
+  "url": "https://taz.de/Ausschreibung-fuer-neue-Gaskraftwerke/!6235657/",
+  "source": "taz.de",
+  "title_de": "Ausschreibung für neue Gaskraftwerke: Mit dem Kesselwagen in die Energiewende | taz.de",
+  "snippet_de": "... Klimawandel; Ausschreibung für neue Gaskraftwerke: Mit dem Kesselwagen in die Energiewende. 8903358 6235657. Ausschreibung für neue Gaskraftwerke ...",
+  "published": "2026-12-03T19:10:47+00:00",
+  "first_seen": "2026-12-03T22:09:11+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "47b26b1fdc96fa13",
+  "stream": "wider",
+  "url": "https://www.westfalen-blatt.de/owl/kreis-herford/herford/herfords-juengster-niedergelassener-hausarzt-ist-gerade-einmal-29-jahre-3735525",
+  "source": "westfalen-blatt.de",
+  "title_de": "Herfords jüngster niedergelassener Hausarzt ist gerade einmal 29 Jahre - Westfalen-Blatt",
+  "snippet_de": "Während der Pandemie managte er als Student die Corona-Testzentren in der Region. Jetzt steht er kurz davor, Herfords jüngster Praxischef zu ...",
+  "published": "2026-12-03T16:01:43+00:00",
+  "first_seen": "2026-12-03T22:09:11+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "8c04f6287e19c7a1",
   "stream": "core",
   "url": "https://kritisberatung.com/resilienzplan/",
