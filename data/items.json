@@ -1,5 +1,23 @@
 [
  {
+  "id": "1fdf9621d8f77002",
+  "stream": "wider",
+  "url": "https://www.sueddeutsche.de/wissen/klimawandel-hitzesommer-fuehrt-nicht-zu-anderem-verhalten-dpa.urn-newsml-dpa-com-20090101-261206-930-103030",
+  "source": "sueddeutsche.de",
+  "title_de": "Klimawandel - Hitzesommer führt nicht zu anderem Verhalten - Wissen - SZ.de",
+  "snippet_de": "„Die Bereitschaft, selbst etwas gegen den Klimawandel zu tun, ist dadurch aber nicht gestiegen.“ Große Hitze werde erst dann zu einem Anlass für mehr ...",
+  "published": "2026-12-06T03:54:32+00:00",
+  "first_seen": "2026-12-06T03:59:41+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "bca748c258556834",
   "stream": "core",
   "url": "https://www.heise.de/news/Innenminister-beschliessen-Drohnenabwehrstrategie-und-fordern-Tech-Souveraenitaet-11550766.html",
@@ -16541,24 +16559,6 @@
   "first_seen": "2026-11-29T03:47:13+00:00",
   "alerts": [
    "IMK"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "dfcee28adb7031b8",
-  "stream": "wider",
-  "url": "https://ng.headtopics.com/news/voter-expresses-concern-over-inec-s-preparedness-for-2027-90265174",
-  "source": "ng.headtopics.com",
-  "title_de": "Voter Expresses Concern Over INEC's Preparedness For 2027 Polls | Nigeria - Head Topics",
-  "snippet_de": "Oladipo, who said she arrived at the polling unit for the INEC mock accreditation exercise at 10:30 am, questioned the commission's preparedness ...",
-  "published": "2026-11-29T00:48:57+00:00",
-  "first_seen": "2026-11-29T03:47:13+00:00",
-  "alerts": [
-   "Preparedness (German)"
   ],
   "headline_en": null,
   "summary_en": null,
