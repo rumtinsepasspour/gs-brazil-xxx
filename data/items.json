@@ -1,5 +1,185 @@
 [
  {
+  "id": "c2fd5870c100d1c4",
+  "stream": "core",
+  "url": "https://edutiek.lexmea.de/en/gesetz/bsi-kritisv/11",
+  "source": "edutiek.lexmea.de",
+  "title_de": "§ 11 BSI-KritisV - Evaluierung | LexMea",
+  "snippet_de": "... kritisv/11. icon. LexMea. edutiek.lexmea.de. Dein personalisierbares Online-Gesetzbuch. Install LexMea as an app to make it even easier to access your ...",
+  "published": "2026-12-06T19:56:32+00:00",
+  "first_seen": "2026-12-07T04:19:32+00:00",
+  "alerts": [
+   "KRITIS umbrella act"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "7e77153c686e9e29",
+  "stream": "core",
+  "url": "https://www.facebook.com/100003741250567/posts/bild-%D1%80%D0%B0%D0%B7%D0%BA%D1%80%D0%B8-operationsplan-deutschland-%D0%BD%D0%B0-%D0%B1%D1%83%D0%BD%D0%B4%D0%B5%D1%81%D0%B2%D0%B5%D1%80%D0%B0-%D1%82%D0%B0%D0%B5%D0%BD-%D0%BF%D0%BB%D0%B0%D0%BD-%D0%BE%D1%82-2023-%D0%B3-%D0%B4%D0%B0-%D0%BF%D1%80%D0%B5%D0%B2/4285081231626543/",
+  "source": "facebook.com",
+  "title_de": "BILD разкри \"Operationsplan Deutschland\" на Бундесвера – таен план от 2023 г. да ... - Facebook",
+  "snippet_de": "BILD разкри \"Operationsplan Deutschland\" на Бундесвера – таен план от 2023 г. да превърне Германия в логистична сила за силите на НАТО, ...",
+  "published": "2026-12-07T00:20:56+00:00",
+  "first_seen": "2026-12-07T04:19:32+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c33fca51b06466ed",
+  "stream": "core",
+  "url": "https://x.com/de_rt_com/status/2129641720996602049/photo/1",
+  "source": "x.com",
+  "title_de": "RT DE on X: \"Operationsplan Deutschland: Bundeswehr bereitet Feuerwehren auf Ernstfall ...",
+  "snippet_de": "Operationsplan Deutschland: Bundeswehr bereitet Feuerwehren auf Ernstfall vor https://t.co/dZS2ug2wWl.",
+  "published": "2026-12-06T22:34:56+00:00",
+  "first_seen": "2026-12-07T04:19:32+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "334f27c744dcdbf1",
+  "stream": "core",
+  "url": "https://www.reddit.com/r/Tagesschau/comments/1ye6pnh/operationsplan_deutschland_wenn_panzer_%C3%BCber_die/",
+  "source": "reddit.com",
+  "title_de": "r/Tagesschau - \"Operationsplan Deutschland\": Wenn Panzer über die Autobahn rollen",
+  "snippet_de": "\"Operationsplan Deutschland\": Wenn Panzer über die Autobahn rollen ... Eine Eskalation an der NATO-Ostflanke würde einen massiven Truppenaufmarsch durch ...",
+  "published": "2026-12-06T16:56:40+00:00",
+  "first_seen": "2026-12-07T04:19:32+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c551d0c9fcba84ee",
+  "stream": "core",
+  "url": "https://www.instagram.com/p/DgmwoSsCKeM/",
+  "source": "instagram.com",
+  "title_de": "Bundeswehr erklärt Operationsplan Deutschland In einem Tagungshotel im ... - Instagram",
+  "snippet_de": "Oberstleutnant Gilles Seifert vom Landeskommando Niedersachsen stellte den „Operationsplan Deutschland“ vor. Danach wäre innerhalb von zehn Tagen mit ...",
+  "published": "2026-12-06T12:51:14+00:00",
+  "first_seen": "2026-12-07T04:19:32+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "04f44c3b636092af",
+  "stream": "core",
+  "url": "https://x.com/Taykra/status/2129292197690494986",
+  "source": "x.com",
+  "title_de": "Bettina Punkt on X: \"\"Operationsplan Deutschland\" der Bundeswehr über den \"Aufmarsch ...",
+  "snippet_de": "\"Operationsplan Deutschland\" der Bundeswehr über den \"Aufmarsch\": Über Häfen, Flughäfen und Autobahnen geht es dann für Mensch und Material ...",
+  "published": "2026-12-06T04:38:40+00:00",
+  "first_seen": "2026-12-07T04:19:32+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a76b4bfd13b47d36",
+  "stream": "wider",
+  "url": "https://eu.36kr.com/de/p/4101482588718085",
+  "source": "eu.36kr.com",
+  "title_de": "Spitzen-Ingenieur kündigt überraschend und kritisiert A scharf für Doppelmoral - 36氪",
+  "snippet_de": "Frühe Kernmitarbeiter von Anthropic verlassen das Unternehmen und zweifeln an dessen ursprünglichem Engagement für KI-Sicherheit – Aktuelle ...",
+  "published": "2026-12-07T02:51:36+00:00",
+  "first_seen": "2026-12-07T04:19:32+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "6cd7a2a4ec7245b2",
+  "stream": "wider",
+  "url": "https://www.canalplus.com/pl/dokumenty/das-eiszeit-ratsel-warum-starben-die-riesentiere-aus/h/18707519_70177/streszczenie-obsada/",
+  "source": "canalplus.com",
+  "title_de": "Streszczenie i Obsada Das Eiszeit-Rätsel - Warum starben die Riesentiere aus? Nauka i technika",
+  "snippet_de": "Am Ende der letzten Eiszeit starben die meisten großen Tiere aus. Die Doku geht der Frage nach, ob nur der damalige Klimawandel dafür verantwortlich ...",
+  "published": "2026-12-06T18:45:32+00:00",
+  "first_seen": "2026-12-07T04:19:32+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c339cb53277190ef",
+  "stream": "wider",
+  "url": "https://www.fr.de/panorama/neue-studie-zeigt-problematischer-wandel-im-alltag-junger-menschen-breitet-sich-aus-94622846.html",
+  "source": "fr.de",
+  "title_de": "Neue Studie zeigt: Problematischer Wandel im Alltag junger Menschen breitet sich aus",
+  "snippet_de": "Das geschieht zwischen digitaler Kindheit, Pandemie und immer weniger Orten, an denen echte Begegnungen entstehen. Experte erklärt, warum junge ...",
+  "published": "2026-12-07T03:53:17+00:00",
+  "first_seen": "2026-12-07T04:19:32+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e5017a132cd92891",
+  "stream": "wider",
+  "url": "https://www.e15.cz/galerie/investicni-newsletter/339560/nejhorsi-tyden-od-pandemie-nasdaq-v-medvedim-trhu-huang-zpet-v-nvidii?foto=1",
+  "source": "e15.cz",
+  "title_de": "GALERIE: Nejhorší týden od pandemie. Nasdaq v medvědím trhu, Huang zpět v Nvidii - E15",
+  "snippet_de": "Nejhorší týden od pandemie. Nasdaq v medvědím trhu, Huang zpět v… 1/1. Přehled fotografií. Zavřít. Šéf firmy Nvidia ...",
+  "published": "2026-12-07T02:17:45+00:00",
+  "first_seen": "2026-12-07T04:19:32+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "bbe6f52780d3f022",
   "stream": "core",
   "url": "https://www.wz-net.de/hamburg/bf-nied-fuss-innenministerin-sieht-private-abwehrdrohnen-kri-id317115.html",
@@ -16388,24 +16568,6 @@
   "notified": false
  },
  {
-  "id": "c26e894a44c444b4",
-  "stream": "wider",
-  "url": "https://www.digitaltoday.co.kr/en/view/132349/us-issued-top-level-warning-to-russia-not-to-use-nuclear-weapons-scholz-says",
-  "source": "digitaltoday.co.kr",
-  "title_de": "U.S. issued top-level warning to Russia not to use nuclear weapons, Scholz says",
-  "snippet_de": "Olaf Scholz (올라프 숄츠), Germany's former chancellor, said the U.S. administration seriously feared during the Ukraine war that Russia could use ...",
-  "published": "2026-11-30T01:49:59+00:00",
-  "first_seen": "2026-11-30T04:17:53+00:00",
-  "alerts": [
-   "Germany and nuclear weapon (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
   "id": "10f3cadd120c1541",
   "stream": "core",
   "url": "https://www.stellenanzeigen.de/job/sachbearbeiter-fuer-die-zivile-alarmplanung-m-w-d-birkenfeld-jim-457969/",
@@ -16884,1320 +17046,6 @@
   "first_seen": "2026-11-30T02:49:26+00:00",
   "alerts": [
    "Bundesamt für Bevölkerungsschutz"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "5c0d64157e47dd06",
-  "stream": "wider",
-  "url": "https://www.kyivpost.com/post/91529",
-  "source": "kyivpost.com",
-  "title_de": "Germany's Bundestag Approves 2027 Budget With Nearly €12B for Ukraine - Kyiv Post",
-  "snippet_de": "Germany's Bundestag has approved a federal budget for 2027 ... pandemic. EU financing talks and Kyiv's 2027 needs. The Bundestag's vote ...",
-  "published": "2026-11-29T10:38:32+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Germany and pandemic (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "57706ede63b55834",
-  "stream": "wider",
-  "url": "https://english.nv.ua/business/germany-s-2027-budget-includes-nearly-12-billion-in-support-for-ukraine-50663477.html",
-  "source": "english.nv.ua",
-  "title_de": "Germany approves €11.6 billion in Ukraine aid as Bundestag passes 2027 budget",
-  "snippet_de": "Germany approves €11.6 billion in Ukraine aid as Bundestag passes ... The country borrowed more only in 2021, during the coronavirus pandemic.",
-  "published": "2026-11-29T08:49:17+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Germany and pandemic (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "283d35398d7e8891",
-  "stream": "wider",
-  "url": "https://en.interfax.com.ua/news/general/1243866.html",
-  "source": "en.interfax.com.ua",
-  "title_de": "German Bundestag approves 2027 budget with EUR 12 bln in aid for Ukraine – media",
-  "snippet_de": "Germany borrowed more only in 2021, during the coronavirus pandemic. ... #GERMANY. 24.11.2026 · 10:01 Ukraine, Germany set up joint production of ...",
-  "published": "2026-11-28T10:41:37+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Germany and pandemic (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "678d94e0835fc21c",
-  "stream": "wider",
-  "url": "https://www.unilad.com/news/world-news/putin-space-nuke-spy-agency-warning-fears-328511-20261129",
-  "source": "unilad.com",
-  "title_de": "Spy agency issues warning over details of Putin's new 'space nuke' as experts respond to ...",
-  "snippet_de": "... superweapon the country is allegedly manufacturing right now, things aren't looking good. Germany's spy agency, BND, has since Moscow's new nuke ...",
-  "published": "2026-11-29T17:37:24+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Germany and nuclear weapon (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "938355abdb7b49bb",
-  "stream": "wider",
-  "url": "https://www.vietnam.vn/en/vien-canh-vu-khi-hat-nhan-phat-no-trong-khong-gian",
-  "source": "vietnam.vn",
-  "title_de": "The prospect of nuclear weapons exploding in space. - Vietnam.vn",
-  "snippet_de": "The Russian embassy in Germany denies reports that Moscow may launch a satellite carrying a nuclear warhead.",
-  "published": "2026-11-29T04:53:39+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Germany and nuclear weapon (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "1e025503143dc461",
-  "stream": "wider",
-  "url": "https://ukrmedia.news/en/world/nimechchyna-dviinyka-hitlera-zasudyly-8-misiatsiv/",
-  "source": "ukrmedia.news",
-  "title_de": "In Germany, a Hitler lookalike has been given an eight-month suspended sentence",
-  "snippet_de": "A court in Münster, Germany, has sentenced 58-year-old Dutch national Stefan Weikamp to an eight-month suspended sentence and a fine for ...",
-  "published": "2026-11-28T20:25:29+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Germany and nuclear weapon (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "41251029d691e42c",
-  "stream": "wider",
-  "url": "https://www.indexbox.io/blog/roller-mills-market-forecast-to-2035-demand-accelerates-on-food-security-and-mineral-processing-needs/",
-  "source": "indexbox.io",
-  "title_de": "Roller Mills Market To 2035: Food Security and Mineral Processing Drive Forward Growth",
-  "snippet_de": "Germany, France, and Italy are key markets, with growth opportunities in specialty milling and sustainable processing. Direction: Stable with ...",
-  "published": "2026-11-29T13:08:42+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "bb462c30db7fb2ba",
-  "stream": "wider",
-  "url": "https://von.gov.ng/nigerias-agriculture-minister-commends-troops-for-boosting-food-security/",
-  "source": "von.gov.ng",
-  "title_de": "Nigeria's Agriculture Minister Commends Troops for Boosting Food Security",
-  "snippet_de": "He said the troops' efforts were contributing to strengthening food security in the North-East. ... Germany, Advances To World Cup Last 16 · NiMet Warns ...",
-  "published": "2026-11-29T10:33:25+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "d5f9ddf6564d4dc9",
-  "stream": "wider",
-  "url": "https://mezha.net/eng/news/mezha-fabdaa8e0bb1562de983fb3b_italy_and_germany/",
-  "source": "mezha.net",
-  "title_de": "Italy and Germany condemn Ukrainian strikes on Russian vessels | Межа",
-  "snippet_de": "Germany warns against escalation in the Baltic. Germany's Foreign ... Russia's blockade of the Black Sea threatens global food security. It ...",
-  "published": "2026-11-29T07:58:33+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "ed44500a114f085c",
-  "stream": "wider",
-  "url": "https://open.kg/en/news/local-news/142107-zhizn-v-bonne-i-nauka-kak-kyrgyzstanka-issleduet-buduschee-lesov-na-rodine.html",
-  "source": "open.kg",
-  "title_de": "Life in Bonn and Science: How a Kyrgyz Woman is Researching the Future of Forests in Her ...",
-  "snippet_de": "In an interview with 24.kg, she shared her experiences of living in Germany ... food security. I was interested in issues of hunger and climate ...",
-  "published": "2026-11-29T07:27:03+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "53c67d04385191cc",
-  "stream": "wider",
-  "url": "https://thenationonlineng.net/spotlight-on-nigerias-food-security-as-experts-gather-in-ibadan/",
-  "source": "thenationonlineng.net",
-  "title_de": "Spotlight on Nigeria's food security as experts gather in Ibadan - The Nation Newspaper",
-  "snippet_de": "... food security, agricultural productivity and international trade. ... Madeleine Plötz of the University of Veterinary Medicine Hannover, Germany; Dr.",
-  "published": "2026-11-29T04:23:48+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "f0b3f9002958fa40",
-  "stream": "wider",
-  "url": "https://hotair.com/headlines/2026/11/28/for-europe-food-security-becomes-national-security-n3821352",
-  "source": "hotair.com",
-  "title_de": "For Europe, Food Security Becomes National Security - HotAir",
-  "snippet_de": "For Europe, Food Security Becomes National Security. Lottie Tellyn ... Germany. Beege Welborn. Trending on Townhall Media. 1. Schumer Melts Down ...",
-  "published": "2026-11-29T03:24:02+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "7ed7baeb2062072e",
-  "stream": "wider",
-  "url": "https://www.deutschland.de/en/news/environment-minister-calls-for-changes-to-the-rhine",
-  "source": "deutschland.de",
-  "title_de": "Environment minister calls for changes to the Rhine - deutschland.de",
-  "snippet_de": "Cologne (dpa) – Federal Environment Minister Carsten Schneider is looking to adapt the Rhine to the effects of advancing climate change. ... Germany's ...",
-  "published": "2026-11-29T15:34:41+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "99a68de3d58a0d98",
-  "stream": "wider",
-  "url": "https://www.dw.com/en/germany-news-christmas-tree-fires-prompt-safety-warning/live-80084280",
-  "source": "dw.com",
-  "title_de": "Germany news: Christmas tree fires prompt safety warning - DW.com",
-  "snippet_de": "Germany news: Christmas tree fires prompt safety warning. Wesley ... climate change (FILE 15/09/2026)Image: Michael Probst/AP Photo/picture ...",
-  "published": "2026-11-29T15:22:14+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "5b97edcba07bb503",
-  "stream": "wider",
-  "url": "https://www.facebook.com/sunstardavaonews/posts/eight-philippine-mayors-undertake-study-tour-in-germany-eight-philippine-mayors/1644704594364416/",
-  "source": "facebook.com",
-  "title_de": "EIGHT PHILIPPINE MAYORS UNDERTAKE STUDY TOUR IN GERMANY Eight ... - Facebook",
-  "snippet_de": "... climate change. Together with fellow mayors from Greece, Italy, Japan, Vietnam, China, Indonesia, Nepal, Taiwan, with the host city of Andong in ...",
-  "published": "2026-11-29T14:32:27+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "724d6c666a56b19f",
-  "stream": "wider",
-  "url": "https://www.indexbox.io/blog/solar-panels-tested-as-shield-for-riesling-grapes-in-germanys-rheingau/",
-  "source": "indexbox.io",
-  "title_de": "Solar Panels Protect Riesling Grapes From Climate Change in Rheingau - IndexBox",
-  "snippet_de": "An unconventional approach to shielding Riesling grapes from climate change may have emerged in Germany's Rheingau wine region, where researchers have ...",
-  "published": "2026-11-29T10:14:07+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "1f9c469a244ac40c",
-  "stream": "wider",
-  "url": "https://theannapurnaexpress.com/story/69152/",
-  "source": "theannapurnaexpress.com",
-  "title_de": "Bangladesh, Germany Agree to Deepen Economic, Parliamentary Ties",
-  "snippet_de": "... climate change, disaster management, and artificial intelligence. State ... In addition, she sought Germany's continued support for the repatriation of ...",
-  "published": "2026-11-29T07:42:33+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "c5c0897ee7ee4131",
-  "stream": "wider",
-  "url": "https://ground.news/article/climate-change-soon-more-thunderstorms-study-warns-against-lightning-danger",
-  "source": "ground.news",
-  "title_de": "More Thunderstorms Due to Climate Change? Where the Lightning Risk Increases the Most",
-  "snippet_de": "A new study by the Technical University of Munich shows that climate change could sparkle much more in the future – also in Germany.",
-  "published": "2026-11-29T05:59:41+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "56bd7ecbf66b20fb",
-  "stream": "wider",
-  "url": "https://suaragarut.id/de/dobrindt-warnt-sabotage-spionage",
-  "source": "suaragarut.id",
-  "title_de": "Dobrindt warnt vor Sabotage und Spionage in Deutschland - SuaraGarut.ID",
-  "snippet_de": "Deutschland sei davon rund um die Uhr betroffen. Nach Angaben des ... Finnland stärkt seine Krisenvorsorge gegen hybride Angriffe. Finnland ...",
-  "published": "2026-11-29T09:04:58+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Preparedness (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "2a7880f19307143e",
-  "stream": "wider",
-  "url": "https://eu.36kr.com/de/p/4091428217141893",
-  "source": "eu.36kr.com",
-  "title_de": "Elon Musks scharfe Kritik: Enthüllung der vergifteten Claude KI-Forschungsdaten - 36氪",
-  "snippet_de": "Sogar Eliezer Yudkowsky, der „Pate der KI-Sicherheit“, der seit jeher für eine strenge Kontrolle der Risiken fortschrittlicher Modelle eintritt, ...",
-  "published": "2026-11-30T00:53:25+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "ffe11d9ba81dfa3c",
-  "stream": "wider",
-  "url": "https://eu.36kr.com/de/p/4091477121219205",
-  "source": "eu.36kr.com",
-  "title_de": "Steven Pinker: Ist die Wahrscheinlichkeit, dass KI die Menschheit ausrottet, eine ... - 36氪",
-  "snippet_de": "Diese Gruppe umfasst viele Menschen, die sich mit der KI-Sicherheit befassen, sogar einige Führungskräfte von führenden KI-Unternehmen. In seinem ...",
-  "published": "2026-11-30T00:53:24+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "ee9226638c9db7e7",
-  "stream": "wider",
-  "url": "https://www.teltarif.de/ki-chatbot-freunde-socialmedia-beziehung-warnung/news/108093.html",
-  "source": "teltarif.de",
-  "title_de": "Mein Freund, der Chatbot: Experten warnen vor Kumpel-KIs - teltarif.de News",
-  "snippet_de": "Mehr zum Thema: KI-Sicherheit: 92 Prozent fordern Not-Aus-Schalter. Abonnieren. Kommentare. Anzeige: Mehr zum Thema Künstliche Intelligenz. 29.11.26 ...",
-  "published": "2026-11-29T22:02:23+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "38ca8dfa6212746c",
-  "stream": "wider",
-  "url": "https://www.teltarif.de/nr0/ki-chatbot-freunde-socialmedia-beziehung-warnung/news/108093.html",
-  "source": "teltarif.de",
-  "title_de": "Mein Freund, der Chatbot: Experten warnen vor Kumpel-KIs - teltarif.de News",
-  "snippet_de": "Mehr zum Thema: KI-Sicherheit: 92 Prozent fordern Not-Aus-Schalter. Abonnieren. Kommentieren. Anzeige: Mehr zum Thema Künstliche Intelligenz. 29.11 ...",
-  "published": "2026-11-29T16:02:05+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "f11a78e605dc549e",
-  "stream": "wider",
-  "url": "https://simplywall.st/de/stocks/us/software/nasdaq-ftnt/fortinet/news/wie-investoren-auf-die-ueber-den-erwartungen-liegenden-gewin-8/amp",
-  "source": "simplywall.st",
-  "title_de": "Wie Investoren auf die über den Erwartungen liegenden Gewinne von Fortinet reagieren",
-  "snippet_de": "... KI-Sicherheit setzt. Kurzfristig ist der entscheidende Faktor, ob Unternehmen diesen größeren Plattformgeschäften weiterhin Priorität einräumen ...",
-  "published": "2026-11-29T13:39:03+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "2d03ce850ad5ce73",
-  "stream": "wider",
-  "url": "https://aktiencheck.de/artikel/crowdstrike-aktie-zscaler-uebernahme-43-milliarden-kw48-2026",
-  "source": "aktiencheck.de",
-  "title_de": "CrowdStrike Aktie: 43,9 Milliarden Dollar für Zscaler – der Rekord-Deal der Cyberbranche ...",
-  "snippet_de": "... KI-Sicherheit. CrowdStrike Aktie: 43,9 Milliarden Dollar für Zscaler – der Rekord-Deal der Cyberbranche kostete die eigenen Aktionäre 21 Milliarden ...",
-  "published": "2026-11-29T09:41:16+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "2f929e3fb47853b0",
-  "stream": "wider",
-  "url": "https://eu.36kr.com/de/p/4090268849682819",
-  "source": "eu.36kr.com",
-  "title_de": "Firma A dementiert Forschung zum Vergiften von KI – Claude macht Fehler - 36氪",
-  "snippet_de": "... KI-Sicherheit geworben. Jemand sollte einen KarenBench erstellen — um zu messen, wie „Karen“ ein Modell wirklich ist (ob es andere verpetzt und ...",
-  "published": "2026-11-29T08:17:21+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "c1c37d1d1f0d5d5c",
-  "stream": "wider",
-  "url": "https://www.ardmediathek.de/video/hessenschau/stress-in-der-besinnlichen-zeit-oder-hessenschau-vom-29-11-2026/hr/Yjg1ODA5ODUtZjExNi00Y2U5LWJkNmQtOTEzN2ZlMzllMWQx",
-  "source": "ardmediathek.de",
-  "title_de": "Stress in der besinnlichen Zeit | hessenschau vom 29.11.2026 - hier anschauen - ARD Mediathek",
-  "snippet_de": "/ 80 Jahre Umweltschutz in Hessen: Vom Giftmüll-Skandal zum Klimawandel / Schönblöd - der satirische Wochenrückblick. ... Klimawandel / Schönblöd ...",
-  "published": "2026-11-29T23:03:48+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a037157f8221516b",
-  "stream": "wider",
-  "url": "https://www.hessenschau.de/tv-sendung/80-jahre-umweltschutz-in-hessen-vom-giftmuell-skandal-zum-klimawandel,container-beitrag-48834.html",
-  "source": "hessenschau.de",
-  "title_de": "80 Jahre Umweltschutz in Hessen: Vom Giftmüll-Skandal zum Klimawandel - Video",
-  "snippet_de": "Video 05:51 Min. 80 Jahre Umweltschutz in Hessen: Vom Giftmüll-Skandal zum Klimawandel. 80 Jahre Umweltschutz in Hessen: Vom Giftmüll ...",
-  "published": "2026-11-29T20:28:01+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "9f82195c6a6795a7",
-  "stream": "wider",
-  "url": "https://www.ardmediathek.de/video/hessenschau/80-jahre-umweltschutz-in-hessen-vom-giftmuell-skandal-zum-klimawandel/hr/ODRmZmI3NGItNmI4ZS00YjBlLTgyNTktNzdlYWMzMDllZTc4",
-  "source": "ardmediathek.de",
-  "title_de": "hessenschau - 80 Jahre Umweltschutz in Hessen: Vom Giftmüll-Skandal zum Klimawandel",
-  "snippet_de": "Rauchende Fabrikschornsteine, vergiftete Flüsse und Proteste gegen Atomkraft: In Hessen hat sich das Umweltbewusstsein in den vergangenen ...",
-  "published": "2026-11-29T20:27:10+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "38e816c94d1075c6",
-  "stream": "wider",
-  "url": "https://www.donaukurier.de/lokales/region-augsburg/nach-massiven-hagelschaeden-im-augsburger-stadtwald-werden-10000-neue-kiefern-gepflanzt-22526723",
-  "source": "donaukurier.de",
-  "title_de": "Nach massiven Hagelschäden: Im Augsburger Stadtwald werden 10.000 neue Kiefern gepflanzt",
-  "snippet_de": "Nachdem Hagel und Klimawandel den Kiefernwald im Augsburger Stadtteil Haunstetten so stark geschwächt haben, dass dieser sich aus eigener Kraft ...",
-  "published": "2026-11-29T18:03:34+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "06d8cf7377b8a1fd",
-  "stream": "wider",
-  "url": "https://www.deutschlandfunknova.de/nachrichten/afrika-wenn-die-stadt-langsam-absinkt",
-  "source": "deutschlandfunknova.de",
-  "title_de": "Afrika: Wenn die Stadt langsam absinkt - Deutschlandfunk Nova",
-  "snippet_de": "Viele afrikanische Megacitys liegen an der Küste - und sind durch den menschengemachten Klimawandel immer stärker von Überschwemmungen bedroht.",
-  "published": "2026-11-29T17:17:23+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "8ebaa680b0ea62e6",
-  "stream": "wider",
-  "url": "https://kurier.at/chronik/burgenland/klimawandel-christbaeume-trockenheit-bauern-burgenland/403209424",
-  "source": "kurier.at",
-  "title_de": "Auch Christbäume leiden unter Klimawandel und Dürre - Kurier",
-  "snippet_de": "Auch Christbäume leiden unter Klimawandel und Dürre. Extreme Trockenheit setzte vor allem den Jungpflanzen zu. Ein Produzent aus Forchtenstein will ...",
-  "published": "2026-11-29T17:06:52+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "deb3f1683bc98d5d",
-  "stream": "wider",
-  "url": "https://www.pnp.de/22523780",
-  "source": "pnp.de",
-  "title_de": "Klimawandel hält sich nicht an Grenzen: Netzwerktreffen der Städte Zwiesel, Brake und Eltville",
-  "snippet_de": "Die nachhaltige Entwicklung ist von existenzieller Bedeutung für die Zukunft, der Klimawandel hält sich nicht an kommunale Grenzen und bedarf ...",
-  "published": "2026-11-29T17:02:54+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "561b64e5a6552d79",
-  "stream": "wider",
-  "url": "https://www1.wdr.de/mediathek/audio/wdr-audios/audio-regierung-will-rhein-gegen-klimawandel-wappnen-100.html",
-  "source": "www1.wdr.de",
-  "title_de": "Regierung will Rhein gegen Klimawandel wappnen - WDR - Podcasts und Audios",
-  "snippet_de": "Regierung will Rhein gegen Klimawandel wappnen. WDR. 29.11.2026. 00:44 Min. . Verfügbar bis 28.11.2028. WDR Online.",
-  "published": "2026-11-29T15:58:04+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "77e20df5bd644e19",
-  "stream": "wider",
-  "url": "https://www1.wdr.de/nrw/niedrigwasser-rhein-investition-erklaerung-100.html",
-  "source": "www1.wdr.de",
-  "title_de": "Niedrigwasser im Rhein: Was hilft wirklich? - WDR",
-  "snippet_de": "Der Rhein hat sich nach dem Regen erholt, Entwarnung gibt es trotzdem nicht. Zwei Bundesminister wollen den Fluss fit machen für den Klimawandel.",
-  "published": "2026-11-29T15:54:06+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "ff3d9129022ad1c7",
-  "stream": "wider",
-  "url": "https://www.wiwo.de/politik/deutschland/klimawandel-umweltminister-plaediert-fuer-umbau-des-rheins/100273554.html",
-  "source": "wiwo.de",
-  "title_de": "Klimawandel: Umweltminister plädiert für Umbau des Rheins - WirtschaftsWoche",
-  "snippet_de": "Klimawandel: Umweltminister plädiert für Umbau des Rheins ... Dürren haben den Güterverkehr auf dem Rhein bis in den Herbst hinein deutlich erschwert.",
-  "published": "2026-11-29T15:32:37+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "b2482c65ba634166",
-  "stream": "wider",
-  "url": "https://www.sueddeutsche.de/wissen/antarctica-insync-antarktis-expedition-meereis-li.3581802",
-  "source": "sueddeutsche.de",
-  "title_de": "Interview zur Antarktis-Mission InSync: \"Nicht wie auf der Erde\" - Wissen - SZ.de",
-  "snippet_de": "Haumann: Der Südozean dämpft den Klimawandel ab, weil er sehr viel Kohlenstoff aufnimmt und auch viel Wärme. Ohne diese Hilfe wäre der Klimawandel ...",
-  "published": "2026-11-29T15:01:47+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "80e28e85f43c0e71",
-  "stream": "wider",
-  "url": "https://www.nzz.ch/international/sushi-ohne-lachs-in-japan-loest-der-rueckgang-des-beliebten-fischs-eine-sinnkrise-aus-ld.10075512",
-  "source": "nzz.ch",
-  "title_de": "Sushi ohne Lachs? In Japan löst der Rückgang des beliebten Fischs eine Sinnkrise aus - NZZ",
-  "snippet_de": "Auf dem Fischmarkt in Tokio haben sich die Preise zum Teil verdreifacht. Japan hat ein Lachsproblem, das vor allem auf den Klimawandel zurückgeht.",
-  "published": "2026-11-29T14:37:29+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "dff359379612fd03",
-  "stream": "wider",
-  "url": "https://www.nn.de/nuernberg/gegen-den-klimawandel-in-nurnberg-lasst-sich-der-wald-der-zukunft-erkunden-1.15375323",
-  "source": "nn.de",
-  "title_de": "Zukunftsmuseum Nürnberg zeigt neue Ausstellung zum Wald im Klimawandel - NN.de",
-  "snippet_de": "Nürnberg - Der Klimawandel stellt die Wälder vor große Herausforderungen. Wie sie sich verändern könnten und welche Maßnahmen sie ...",
-  "published": "2026-11-29T14:03:47+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a49ab7431ca95f8b",
-  "stream": "wider",
-  "url": "https://www.forschung-und-wissen.de/nachrichten/umwelt/blitze-schlagen-mit-dem-klimawandel-auch-in-deutschland-deutlich-oefter-ein-133716452",
-  "source": "forschung-und-wissen.de",
-  "title_de": "Blitze schlagen mit dem Klimawandel auch in Deutschland deutlich öfter ein",
-  "snippet_de": "Die Forscher sprechen deshalb vorsichtig davon, dass der Klimawandel die Häufigkeit von Wolke-Erde-Blitzen erheblich verstärken kann, und fordern ...",
-  "published": "2026-11-29T12:53:12+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "ab1af11215363651",
-  "stream": "wider",
-  "url": "https://weather.com/de-DE/wissen/umwelt/news/2026-11-28-esslinger-weihnachtsbaum-sorgt-fur-diskussionen",
-  "source": "weather.com",
-  "title_de": "Esslinger Weihnachtsbaum sorgt für Diskussionen | Weather.com",
-  "snippet_de": "\"Hässlich\": Weihnachtsbaum mit Klimawandel-Spuren ärgert Bürger · Esslingens Weihnachtsbaum gefällt nicht allen. Warum die Stadt trotzdem an der Tanne ...",
-  "published": "2026-11-29T11:09:45+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "321181756ca03abd",
-  "stream": "wider",
-  "url": "https://www.schwarzwaelder-bote.de/lokales/villingen-schwenningen/klimawandel-fordert-heraus-moenchweilers-wald-im-hitzestress-und-was-jetzt-geplant-ist-79795172.html",
-  "source": "schwarzwaelder-bote.de",
-  "title_de": "Klimawandel fordert heraus: Mönchweilers Wald im Hitzestress – und was jetzt geplant ist",
-  "snippet_de": "Klimawandel fordert heraus. : Mönchweilers Wald im Hitzestress – und was jetzt geplant ist. Hitze, Trockenheit, Borkenkäfer: Mönchweilers Wald steht ...",
-  "published": "2026-11-29T09:04:08+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "3e0bc3164e3628a1",
-  "stream": "wider",
-  "url": "https://www.berliner-zeitung.de/article/jugendproteste-weltweit-warum-die-wut-der-generation-z-waechst-10634429",
-  "source": "berliner-zeitung.de",
-  "title_de": "Jugendproteste weltweit: Warum die Wut der Generation Z wächst - Berliner Zeitung",
-  "snippet_de": "Jugendproteste erfassen Europa und viele weitere Länder. Hinter der Wut stehen Zukunftsangst, steigende Kosten, Klimawandel, KI und politische ...",
-  "published": "2026-11-29T08:56:10+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "b7feb1df3c774b91",
-  "stream": "wider",
-  "url": "https://taz.de/Klimakrise/!6224500/",
-  "source": "taz.de",
-  "title_de": "Klimakrise: Hat der Klimawandel die nächste Eiszeit gestoppt? | taz.de",
-  "snippet_de": "Klimakrise: Hat der Klimawandel die nächste Eiszeit gestoppt? Das Wachstum von Gletschern kann Aufschluss über Eiszeiten geben. Eine neue Studie ...",
-  "published": "2026-11-29T08:33:53+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "9a233d1d477f7826",
-  "stream": "wider",
-  "url": "https://www.nwzonline.de/lokales/ammerland/landfrauen-zwischen-tierwohl-und-klimawandel-H6QIAUUW4DVRMEXLQKOHAVEYNI.html",
-  "source": "nwzonline.de",
-  "title_de": "Landfrauen zwischen Tierwohl und Klimawandel - NWZ",
-  "snippet_de": "﻿Landfrauen zwischen Tierwohl und Klimawandel. Schnell entspann sich bei den Kreislandfrauen in Bad Zwischenahn eine Diskussion um die Wahrnehmung der ...",
-  "published": "2026-11-29T07:17:47+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "c796ebd6a472bbde",
-  "stream": "wider",
-  "url": "https://www.stadt-muenster.de/veranstaltungskalender/-/detail/5030/35457",
-  "source": "stadt-muenster.de",
-  "title_de": "Veranstaltungskalender Münster | Stadt Münster",
-  "snippet_de": "Die preisgekrönte Show stellt die Themen Klimawandel und Nachhaltigkeit in den Mittelpunkt und richtet sich insbesondere an Schulen und Familien.",
-  "published": "2026-11-29T05:20:08+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a91ab2db8d9f2771",
-  "stream": "wider",
-  "url": "https://vorsprung-online.de/aktuelles/landeskirchen-er%C3%B6ffnen-68-spendenaktion-von-brot-f%C3%BCr-die-welt.html",
-  "source": "vorsprung-online.de",
-  "title_de": "Landeskirchen eröffnen 68. Spendenaktion von Brot für die Welt - Vorsprung Online",
-  "snippet_de": "... Ernährungssicherheit. - **Nachhaltigkeit:** Brunnen, solarbetriebene Pumpen und Schulungen zur klimaangepassten Landwirtschaft sollen die ...",
-  "published": "2026-11-29T13:00:37+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Food security (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "138cf0a1daba4951",
-  "stream": "wider",
-  "url": "https://evangelische-zeitung.de/weihnachtsaktionen-der-kirchlichen-hilfswerke-eroeffnet/",
-  "source": "evangelische-zeitung.de",
-  "title_de": "Weihnachtsaktionen der kirchlichen Hilfswerke eröffnet - Evangelische Zeitung",
-  "snippet_de": "Gegen Menschenhandel und für Ernährungssicherheit: Katholische und evangelische Kirche in Deutschland haben ihre Weihnachtsaktionen eröffnet. Bis ...",
-  "published": "2026-11-29T12:40:32+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Food security (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "6794eb2440477479",
-  "stream": "wider",
-  "url": "https://nachrichten.fr/westliche-dienste-warnen-vor-russischem-satelliten-mit-atomwaffe/",
-  "source": "nachrichten.fr",
-  "title_de": "Westliche Dienste warnen vor russischem Satelliten mit Atomwaffe - Nachrichten.fr",
-  "snippet_de": "Moskau – 29.11.2026: Westliche Nachrichtendienste halten es Medienberichten zufolge für möglich, dass Russland einen Satelliten mit einer Atomwaffe ...",
-  "published": "2026-11-29T22:08:24+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Nuclear weapon (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a38c9b433e450f8c",
-  "stream": "wider",
-  "url": "https://www.jungewelt.de/artikel/534247.kein-bluff.html",
-  "source": "jungewelt.de",
-  "title_de": "Kein Bluff, Tageszeitung junge Welt, 30.11.2026",
-  "snippet_de": "... Atomwaffe im Weltall stationieren. Kanzler Merz fand das »schockierend«. Am 26. November dementierte Moskau, deutsche Wochenendzeitungen ließ das ...",
-  "published": "2026-11-29T18:44:30+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Nuclear weapon (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "171472322624c330",
-  "stream": "wider",
-  "url": "https://www.facebook.com/News.de/videos/w%C3%A4hrend-berichte-%C3%BCber-die-m%C3%B6gliche-stationierung-einer-russischen-atomwaffe-im-a/2234091550784037/",
-  "source": "facebook.com",
-  "title_de": "Während Berichte über die mögliche Stationierung einer russischen Atomwaffe im All ... - Facebook",
-  "snippet_de": "Video Transcript. Wladimir Putin gerät von mehreren Seiten unter Druck. Westliche Geheimdienste warnen vor russischen Plänen für eine Atomwaffe im All ...",
-  "published": "2026-11-29T17:13:03+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Nuclear weapon (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "12a4836ec2b1c8a3",
-  "stream": "wider",
-  "url": "https://www.br.de/nachrichten/deutschland-welt/weltraumexperte-fels-atomwaffe-im-all-waere-katastrophe,VbzHrSv",
-  "source": "br.de",
-  "title_de": "Weltraumexperte Fels: \"Atomwaffe im All wäre Katastrophe\" - Bayerischer Rundfunk",
-  "snippet_de": "Weltraumexperte Fels: \"Atomwaffe im All wäre Katastrophe\". Russland soll laut Geheimdiensten noch dieses Jahr einen Atomsatelliten starten können – ...",
-  "published": "2026-11-29T05:41:54+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Nuclear weapon (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "ce429f05f8b9b0a3",
-  "stream": "wider",
-  "url": "http://mobile.luzernerzeitung.ch/sport/ski-live-wer-gewinnt-den-super-g-der-maenner-in-copper-mountain-ld.4272384",
-  "source": "mobile.luzernerzeitung.ch",
-  "title_de": "Ski live: Wer gewinnt den Super-G der Männer in Copper Mountain? - Luzerner Zeitung",
-  "snippet_de": "In Copper Mountain stehen zum ersten Mal in diesem Winter die Speed-Spezialisten am Start. Zu den Favoriten für das Rennen gehört auch Marco ...",
-  "published": "2026-11-28T18:17:04+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Nuclear weapon (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "5b09d32e66fa3a4c",
-  "stream": "wider",
-  "url": "https://reporteri.net/sq/lajme/tubimi-i-vv-se-ne-kohe-pandemie-infektologu-krasni-thote-se-ka-mbetur-pa-koment/",
-  "source": "reporteri.net",
-  "title_de": "Tubimi i VV-së në kohë pandemie, infektologu Krasniqi thotë se ka mbetur pa koment",
-  "snippet_de": "Grumbullime të tilla në kohë pandemie sigurisht se rrezikojnë shëndetin e qytetarëve të Republikës së Kosovës, dhe për këtë që ndodhi sot, infektologu ...",
-  "published": "2026-11-29T17:06:52+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "be9e249f9a0ae2cb",
-  "stream": "wider",
-  "url": "https://www.deutscherpresseindex.de/2026/11/29/weiterbildungsbeteiligung-bleibt-unter-vorkrisenniveau-2025-bildeten-45-prozent-der-betriebe-weiter-in-einfachen-ttigkeiten-nahmen-20-prozent-teil/",
-  "source": "deutscherpresseindex.de",
-  "title_de": "Weiterbildungsbeteiligung bleibt unter Vorkrisenniveau: 2025 bildeten 45 Prozent der ...",
-  "snippet_de": "Die Schere hatte sich in der Pandemie weiter geöffnet. In einfachen Tätigkeiten fiel die Quote laut IAB von 22 Prozent im Jahr 2019 auf 6 Prozent ...",
-  "published": "2026-11-29T16:47:04+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "d4c3a22b76ac8545",
-  "stream": "wider",
-  "url": "https://liberecka.drbna.cz/galerie/clanek/780518-pandemie-koronaviru-pomohla-zlepsit-kvalitu-laboratore-i-spolupraci-mezi-pracovniky-liberecke-nemocnice.html",
-  "source": "liberecka.drbna.cz",
-  "title_de": "Pandemie koronaviru pomohla zlepšit kvalitu laboratoře i spolupráci mezi pracovníky ...",
-  "snippet_de": "Fotogalerie: Pandemie koronaviru pomohla zlepšit kvalitu laboratoře i spolupráci mezi pracovníky liberecké nemocnice (1 fotek).",
-  "published": "2026-11-29T12:54:11+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "7e027fe33f5fe40f",
-  "stream": "wider",
-  "url": "https://www.br.de/nachrichten/meldung/wieder-mehr-alkoholvergiftungen-bei-bayerns-nachwuchs%2C30082bfdf",
-  "source": "br.de",
-  "title_de": "Wieder mehr Alkoholvergiftungen bei Bayerns Nachwuchs | BR24",
-  "snippet_de": "München: Alkoholmissbrauch bei Kindern und Jugendlichen in Bayern hat im vergangenen Jahr erstmals seit der Corona-Pandemie wieder .",
-  "published": "2026-11-29T11:42:55+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "7897281ac069fc7e",
-  "stream": "wider",
-  "url": "https://www.sueddeutsche.de/bayern/bayern-kinder-jugendliche-komasaufen-alkoholvergiftung-zunahme-li.3587869",
-  "source": "sueddeutsche.de",
-  "title_de": "Kinder und Jugendliche in Bayern: Wieder mehr Alkoholvergiftungen - Bayern - SZ.de",
-  "snippet_de": "Das Rauschtrinken unter jungen Menschen hat im Freistaat erstmals seit der Corona-Pandemie wieder zugenommen. Fachleute macht die Entwicklung ...",
-  "published": "2026-11-29T11:42:49+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "50f4729f8ecb0807",
-  "stream": "wider",
-  "url": "https://www.cityrumorsabruzzo.it/teramo/one-health-e-prevenzione-delle-pandemie-lizs-di-teramo-protagonista-in-etiopia.html",
-  "source": "cityrumorsabruzzo.it",
-  "title_de": "One Health e prevenzione delle pandemie: l'IZS di Teramo protagonista in Etiopia - Notizie",
-  "snippet_de": "... pandemie in piena ottica One Health”. L'evento scientifico, aperto dal DG Nicola D'Alterio, si è tenuto il pomeriggio del 26 novembre nell'Addis ...",
-  "published": "2026-11-29T11:04:28+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "ff03d700d8ba55c8",
-  "stream": "wider",
-  "url": "https://dosyahaber.com/post/nina-hoss-ueber-gesellschaftliche-verhaertung-nach-der-pandemie-17537384585492",
-  "source": "dosyahaber.com",
-  "title_de": "Nina Hoss über gesellschaftliche Verhärtung nach der Pandemie - Dosya Haber",
-  "snippet_de": "WIEN — Die deutsche Schauspielerin Nina Hoss warnt vor einer anhaltenden sozialen Verhärtung in der Gesellschaft infolge der Corona-Pandemie.",
-  "published": "2026-11-29T10:50:41+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "d7e94da6f25fb502",
-  "stream": "wider",
-  "url": "https://www.derstandard.at/story/3000000350006/nina-hoss-pandemie-hat-eine-verhaertung-in-die-gesellschaft-gebracht",
-  "source": "derstandard.at",
-  "title_de": "Nina Hoss: \"Pandemie hat eine Verhärtung in die Gesellschaft gebracht\" - DerStandard",
-  "snippet_de": "Nina Hoss: \"Pandemie hat eine Verhärtung in die Gesellschaft gebracht\". Die deutsche Schauspielerin (\"Barbara\", \"Tár\") ist im Seuchen-Thriller \"Die ...",
-  "published": "2026-11-29T09:28:21+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "13c5f244fe193da8",
-  "stream": "wider",
-  "url": "https://brandaktuell.at/kurznachrichten/nina-hoss-ueber-corona-film-die-pandemie-hat-eine-verhaertung-in-die-gesellschaft-gebracht/",
-  "source": "brandaktuell.at",
-  "title_de": "Nina Hoss über Corona-Film: „Die Pandemie hat eine Verhärtung in die Gesellschaft gebracht“",
-  "snippet_de": "Nina Hoss über Corona-Film: „Die Pandemie hat eine Verhärtung in die Gesellschaft gebracht“. Nina Hoss spielt in Mariko Minoguchis Survival-Drama ...",
-  "published": "2026-11-29T09:05:30+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "00ee2f45727b705c",
-  "stream": "wider",
-  "url": "https://www.nwzonline.de/lokales/ammerland/corona-pandemie-im-ammerland-77-jaehrige-ist-das-36-todesopfer-S4NRYSXUJSYGPYW7K6YIP74BJI.html",
-  "source": "nwzonline.de",
-  "title_de": "Corona-Pandemie im Ammerland: 77-Jährige ist das 36. Todesopfer - NWZ",
-  "snippet_de": "Corona-Pandemie im Ammerland: 77-Jährige ist das 36. Todesopfer. Corona-Pandemie im Ammerland. ﻿77-Jährige ist das36. Todesopfer. Apen als ...",
-  "published": "2026-11-29T08:50:47+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "7ef7824ecaf42d5d",
-  "stream": "wider",
-  "url": "https://www.unionesarda.it/de/sardinien/covid-angst-im-krankenhaus-unser-familienmitglied-ist-gestorben-ein-wurdevoller-abschied-wurde-verhindert-hbll3bns",
-  "source": "unionesarda.it",
-  "title_de": "Covid-Angst im Krankenhaus: „Unser Familienmitglied ist gestorben, ein würdevoller ...",
-  "snippet_de": "... Pandemie üblich war. Inzwischen waren auch einige Verwandte aus London nach Lanusei zurückgekehrt, um dem Mann die letzte Ehre zu erweisen. Doch ...",
-  "published": "2026-11-29T07:33:37+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "dd5242e943316c3a",
-  "stream": "wider",
-  "url": "https://www.navuss.it/news/one-health-e-prevenzione-delle-pandemie-l-izs-di-teramo-protagonista-in-etiopia-alla-5a-conferenza-internazionale-sulla-salute-pubblica-in-africa/7-19205.html",
-  "source": "navuss.it",
-  "title_de": "“One Health e prevenzione delle pandemie: l'IZS di Teramo protagonista in Etiopia alla 5ª ...",
-  "snippet_de": "“One Health e prevenzione delle pandemie: l'IZS di Teramo protagonista in Etiopia alla 5ª Conferenza Internazionale sulla Salute Pubblica in Africa”.",
-  "published": "2026-11-29T07:02:44+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "d4c7d3404452a09b",
-  "stream": "wider",
-  "url": "https://www.golf.ch/de/news/pga-tour/chamblee-verteidigt-jay-monahan-die-geschichte-soll-gnaedig-mit-ihm-sein",
-  "source": "golf.ch",
-  "title_de": "Chamblee verteidigt Jay Monahan: Die Geschichte soll gnädig mit ihm sein - Golf.ch",
-  "snippet_de": "Brandel Chamblee nimmt den scheidenden PGA-Tour-Commissioner Jay Monahan in Schutz. Der Analyst von Golf Channel sieht in der Corona-Pandemie und ...",
-  "published": "2026-11-29T06:59:00+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "e86c517f296ae5ce",
-  "stream": "wider",
-  "url": "https://www.tag24.de/bayern/komasaufen-auf-dem-vormarsch-mehr-alkoholvergiftungen-bei-bayerns-nachwuchs-3553318-amp",
-  "source": "tag24.de",
-  "title_de": "\"Komasaufen\" auf dem Vormarsch? Mehr Alkoholvergiftungen bei Bayerns Nachwuchs - TAG24",
-  "snippet_de": "Zum ersten Mal seit der Corona-Pandemie hat das Rauschtrinken unter Kindern und Jugendlichen in Bayern wieder zugenommen.",
-  "published": "2026-11-29T06:53:29+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "c6221702dcaec4ea",
-  "stream": "wider",
-  "url": "https://www.derstandard.at/story/3000000351346/physiotherapeut-bewegungsarmut-ist-die-pandemie-der-gegenwart",
-  "source": "derstandard.at",
-  "title_de": "Physiotherapeut: \"Bewegungsarmut ist die Pandemie der Gegenwart\" - DerStandard",
-  "snippet_de": "Physiotherapeut: \"Bewegungsarmut ist die Pandemie der Gegenwart\" · Schmerzen hat fast jeder Mensch irgendwann im Leben. · Weil mit Schmerzen ganz oft ...",
-  "published": "2026-11-29T06:01:00+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a239c5de12974675",
-  "stream": "wider",
-  "url": "https://www.aachener-zeitung.de/meinung/was-man-im-jahr-2000-so-nicht-erwartet-haette/164747119.html",
-  "source": "aachener-zeitung.de",
-  "title_de": "Was man im Jahr 2000 so nicht erwartet hätte - Aachener Zeitung",
-  "snippet_de": "Pandemie, Krieg, Smartphone und künstliche Intelligenz: In 26 Jahren hat sich die Welt rasant verändert. Nur der Mensch scheint nicht immer ...",
-  "published": "2026-11-29T05:04:13+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "c614cc838836f250",
-  "stream": "wider",
-  "url": "https://derstandard.at/story/3000000351346/physiotherapeut-bewegungsarmut-ist-die-pandemie-der-gegenwart",
-  "source": "derstandard.at",
-  "title_de": "Physiotherapeut: \"Bewegungsarmut ist die Pandemie der Gegenwart\" - Bewegung & Fitness",
-  "snippet_de": "Unser Alltag ist in den meisten Fällen ja sehr statisch, diese Bewegungsarmut ist wirklich die Pandemie der Gegenwart. Dabei ist mein Eindruck ...",
-  "published": "2026-11-29T05:02:45+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "70da1eb905efbc35",
-  "stream": "wider",
-  "url": "https://www.nwzonline.de/lokales/227-ammerlaender-infiziert-QUNZDQYD5XCK7TB7SQGFMXFDWA.html",
-  "source": "nwzonline.de",
-  "title_de": "227 Ammerländer infiziert - NWZ",
-  "snippet_de": "Die Corona-Pandemie-Statistik von Samstag zeigt: In Edewecht nehmen die Infektionen zu. In der Gemeinde sind seit Freitag elf neue Fälle dazu ...",
-  "published": "2026-11-29T03:51:27+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "34bcec38547929d8",
-  "stream": "wider",
-  "url": "https://reporteri.net/sq/lajme/cdo-dite-mbi-2-mije-raste-pozitive-me-covid-19-ende-ska-plan-se-si-do-te-zhvillohet-fushata-zgjedhore/",
-  "source": "reporteri.net",
-  "title_de": "Mbi 2 mijë të infektuar në ditë: Ende s'ka plan se si do të zhvillohet fushata zgjedhore",
-  "snippet_de": "Nga KQZ thonë se nuk është në përgjegjësinë e tyre që të vendosin se si do zhvillohet fushata në këtë kohë pandemie.",
-  "published": "2026-11-29T00:00:04+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "e09f0091e6a7e707",
-  "stream": "wider",
-  "url": "https://jurnalul.ro/amp/metoda-neasteptata-prevenire-urmatoarei-pandemii-unde-sunt-cautate-virusurile-periculoase-1050760.html",
-  "source": "jurnalul.ro",
-  "title_de": "Metoda neașteptată de prevenire a următoarei pandemii. Unde sunt căutate virusurile periculoase?",
-  "snippet_de": "... necunoscute prin analiza apelor uzate, în speranța că vor putea detecta din timp agenții patogeni care ar putea provoca o nouă pandemie.",
-  "published": "2026-11-28T19:43:22+00:00",
-  "first_seen": "2026-11-30T02:49:26+00:00",
-  "alerts": [
-   "Pandemic (German)"
   ],
   "headline_en": null,
   "summary_en": null,
