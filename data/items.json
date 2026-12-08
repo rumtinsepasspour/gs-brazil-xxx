@@ -1,5 +1,167 @@
 [
  {
+  "id": "ef9030a9928bc1b8",
+  "stream": "wider",
+  "url": "https://table.media/en/africa/opinion/un-water-conference-water-is-key-to-prosperity-and-peace",
+  "source": "table.media",
+  "title_de": "UN Water Conference: Water is key to prosperity and peace - Table.Briefings",
+  "snippet_de": "Bundesumweltminister Carsten Schneider und Bundesentwicklungsministerin Reem Alabali Radovan Germany's ... Germany's No.1 briefing publisher. Table.",
+  "published": "2026-12-08T05:58:01+00:00",
+  "first_seen": "2026-12-08T08:16:40+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "11543020ece5562d",
+  "stream": "wider",
+  "url": "https://www.volksfreund.de/region/luxemburg/luxemburg-insektenforscher-warnt-vor-biologischer-bombe_aid-159041231",
+  "source": "volksfreund.de",
+  "title_de": "Luxemburg: Insektenforscher warnt vor biologischer Bombe - Trierischer Volksfreund",
+  "snippet_de": "Feuerbakterium & Co: In Luxemburg erforscht Michael Eickermann, wie Insekten Erreger übertragen. Versuche zeigen, warum der Klimawandel ...",
+  "published": "2026-12-08T05:38:38+00:00",
+  "first_seen": "2026-12-08T08:16:40+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5f65dbd7b199d563",
+  "stream": "wider",
+  "url": "https://www.heute.at/i/alles-gesprengt-welt-geraet-immer-mehr-aus-den-fugen-120293369/doc-1k993oa8c4",
+  "source": "heute.at",
+  "title_de": "Meteorologe Marcus Wadsak informiert auch auf Facebook über Wetter und Klimawandel | Heute.at",
+  "snippet_de": "... und Klimawandel. Screenshot ORF, Archiv. Meteorologe Marcus Wadsak erklärte im ORF, wie der Klimawandel die Trockenheit in Österreich verschärft hat.",
+  "published": "2026-12-08T01:02:57+00:00",
+  "first_seen": "2026-12-08T08:16:40+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "087ee5caa5499202",
+  "stream": "wider",
+  "url": "https://www.kn-online.de/lokales/ploen/luetjenburg-gymnasium-nimmt-an-projekt-medien-in-der-schule-teil-SSODWCLDW5H2FETPMZ2WZWULLM.html",
+  "source": "kn-online.de",
+  "title_de": "Lütjenburg: Gymnasium nimmt an Projekt „Medien in der Schule“ teil - Kieler Nachrichten",
+  "snippet_de": "Klimawandel, Tierhandel, Schülerproteste. Außerdem lernen die Schüler Darstellungsformen kennen und schreiben Nachrichten sowie Kommentare und ...",
+  "published": "2026-12-07T20:19:22+00:00",
+  "first_seen": "2026-12-08T08:16:40+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8b684f41a9ef13bc",
+  "stream": "wider",
+  "url": "https://www.metronieuws.nl/lifestyle/fit-gezond/2026/12/corona-gaat-weer-rond-5-dingen-die-je-wil-weten-nu-de-regels-anders-zijn-dan-tijdens-de-pandemie/",
+  "source": "metronieuws.nl",
+  "title_de": "Corona gaat weer rond: 5 dingen die je wil weten nu de regels anders zijn dan tijdens de pandemie",
+  "snippet_de": "Corona gaat weer rond: 5 dingen die je wil weten nu de regels anders zijn dan tijdens de pandemie · Moet je met corona nog in isolatie? · Hoe voorkom je ...",
+  "published": "2026-12-08T08:05:58+00:00",
+  "first_seen": "2026-12-08T08:16:40+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "cb88bccfda8f7dbf",
+  "stream": "wider",
+  "url": "https://www.fr.de/panorama/corona-variante-breitet-sich-rasend-schnell-in-kanada-aus-zr-94627998.html",
+  "source": "fr.de",
+  "title_de": "Corona-Variante breitet sich rasend schnell in Kanada aus – Fachleute kritisieren Schlagzeilen",
+  "snippet_de": "... Pandemie. „Die Schlagzeilen, die in letzter Zeit auftauchen, versetzen mich irgendwie in die frühere Phase der Pandemie zurück, als man ein Land ...",
+  "published": "2026-12-08T07:58:06+00:00",
+  "first_seen": "2026-12-08T08:16:40+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "b8d258a1289bd6f1",
+  "stream": "wider",
+  "url": "https://www.news.de/promis/860252848/bill-gates-zwischen-verschwoerungstheorien-zu-corona-und-impfstoff-milliardaer-mikrochips-impfungen-bevoelkerungsreduktion-mythos/1/",
+  "source": "news.de",
+  "title_de": "Bill Gates: Impf-Verschwörung und Pandemie-Geheimnis – diese Gerüchte verfolgen den Milliardär",
+  "snippet_de": "Bill Gates ist seit der Corona-Pandemie Ziel zahlreicher Verschwörungstheorien. Angeblich plane er Mikrochips, Zwangsimpfungen und ...",
+  "published": "2026-12-08T07:10:14+00:00",
+  "first_seen": "2026-12-08T08:16:40+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "60a203ab484c95ae",
+  "stream": "wider",
+  "url": "https://www.radiokiepenkerl.de/artikel/coe-westfleisch-schliessung-war-rechtskraeftig-2827169",
+  "source": "radiokiepenkerl.de",
+  "title_de": "COE: Westfleisch-Schließung war rechtskräftig - RADIO KIEPENKERL",
+  "snippet_de": "Es ist der Schlussstrich unter einem Rechtsstreit, der bis in die Zeit der Corona-Pandemie zurückreicht. Das Oberverwaltungsgericht Münster ...",
+  "published": "2026-12-08T05:47:55+00:00",
+  "first_seen": "2026-12-08T08:16:40+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5d59d1f9e5630ab3",
+  "stream": "wider",
+  "url": "https://www.radioeuskirchen.de/artikel/zahl-der-grippetoten-steigt-wieder-nach-corona-pandemie-2827148",
+  "source": "radioeuskirchen.de",
+  "title_de": "Zahl der Grippetoten steigt wieder nach Corona-Pandemie - Radio Euskirchen",
+  "snippet_de": "Zahl der Grippetoten steigt wieder nach Corona-Pandemie. 2025 hat es in Nordrhein-Westfalen so viele Grippe-Tote gegeben wie noch nie seit Beginn ...",
+  "published": "2026-12-08T05:34:09+00:00",
+  "first_seen": "2026-12-08T08:16:40+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "32f13ef7217d2c87",
   "stream": "core",
   "url": "https://x.com/oikawa_yukihisa/status/2129986578927771743",
