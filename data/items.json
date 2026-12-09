@@ -1,5 +1,2221 @@
 [
  {
+  "id": "3d5bac32d1bfeaec",
+  "stream": "core",
+  "url": "https://www.zvei.org/themen/digitalisierung?showPage=3220124&cHash=21ad7c67134c676cc556930016bf200a",
+  "source": "zvei.org",
+  "title_de": "KRITIS-Dachgesetz: Regelungen zum physischen Schutz kritischer Infrastrukturen in Deutschland",
+  "snippet_de": "Mit dem aktuellen Merkblatt zum KRITIS-Dachgesetz bietet der ZVEI Orientierung zu Anforderungen und Fristen. Er ordnet die noch ausstehenden ...",
+  "published": "2026-12-08T04:23:51+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "KRITIS umbrella act"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e0db8ae1454318dd",
+  "stream": "core",
+  "url": "https://protector.de/nis-2-kritis-dachgesetz-cra-die-zukunft-hat-schon-begonnen",
+  "source": "protector.de",
+  "title_de": "NIS-2, KRITIS-Dachgesetz, CRA: Die Zukunft hat schon begonnen | Protector",
+  "snippet_de": "NIS-2 ist umgesetzt, das KRITIS-Dachgesetz (KRITIS-DG) in Kraft und die ersten Meldepflichten des Cyber Resilience Act (CRA) gelten seit dem 11.",
+  "published": "2026-12-07T18:10:23+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "KRITIS umbrella act"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "6d9142256911b15c",
+  "stream": "core",
+  "url": "https://insajder.com/svet/tajni-nemski-vojni-nacrt-avtoceste-za-tanke-mrzli-radiatorji-nobenega-kina",
+  "source": "insajder.com",
+  "title_de": "Tajni nemški vojni načrt: avtoceste za tanke, mrzli radiatorji in »nobenega kina« | Insajder ...",
+  "snippet_de": "General, ki je odgovoren za strogo tajni »Operativni načrt Nemčija« (Operationsplan Deutschland, OPLAN DEU), je v intervjuju za največji nemški ...",
+  "published": "2026-12-08T20:10:07+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "0c8eaead02b8522e",
+  "stream": "core",
+  "url": "https://www.ilsussidiario.net/news/berlino-presenta-il-piano-operativo-germania-pronti-al-dispiegare-di-100mila-soldati-contro-al-russia/3027804/",
+  "source": "ilsussidiario.net",
+  "title_de": "Berlino presenta il \"Piano operativo Germania\" | \"Pronti al dispiegare di 100mila soldati ...",
+  "snippet_de": "... Operationsplan Deutschland”) rappresenta l'ultimo aggiornamento delle operazioni NATO che dovrebbero essere condotte nel caso in cui scoppiasse ...",
+  "published": "2026-12-08T15:16:19+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a597c09db8ffa37d",
+  "stream": "core",
+  "url": "https://www.trading-house.net/siegmund-wahl-gruene-fordern-demokratie-notfallprogramm/70657604",
+  "source": "trading-house.net",
+  "title_de": "Siegmund-Wahl: Grüne fordern Demokratie-Notfallprogramm - trading-house.net",
+  "snippet_de": "... Operationsplan Deutschland im MittelpunktFür den geheimen „Gesamtdokument des Operationsplans Deutschland“ verlangen die Grünen eine Verlagerung ...",
+  "published": "2026-12-08T15:06:17+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "fa09219195b8936f",
+  "stream": "core",
+  "url": "https://www.vietnam.vn/de/chuong-trinh-dong-hanh-cung-vung-kho-den-voi-ba-con-vung-cao-mau-son",
+  "source": "vietnam.vn",
+  "title_de": "Das Programm „Unterstützung benachteiligter Regionen“ erreicht die Bevölkerung des Mau ...",
+  "snippet_de": "... Versorgung der Bevölkerung und der Schüler in den Grenzdörfern und Weilern bereitgestellt haben. baotintuc_tr_hoa-binh-4009.jpg Im Rahmen des ...",
+  "published": "2026-12-08T13:28:04+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Supply of the population"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8c80370129c6c3bd",
+  "stream": "core",
+  "url": "https://www.bayerischerbauernverband.de/ProtestBruessel2026",
+  "source": "bayerischerbauernverband.de",
+  "title_de": "Zusammen zur Protestaktion nach Brüssel - Bayerischer Bauernverband",
+  "snippet_de": "... Verteidigung besteht. ... Als Teil der kritischen Infrastruktur gewährleisten unsere Landwirte die Versorgung der Bevölkerung mit Lebensmitteln.",
+  "published": "2026-12-08T11:04:41+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Supply of the population"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5a998d28f30ad1c6",
+  "stream": "core",
+  "url": "https://www.vietnam.vn/de/nam-2026-grdp-tp-can-tho-uoc-tang-9-01",
+  "source": "vietnam.vn",
+  "title_de": "Für das Jahr 2026 wird ein Anstieg des Bruttoinlandsprodukts der Stadt Can Tho um 9,01 % erwartet.",
+  "snippet_de": "Kultur und Soziales genießen weiterhin Priorität; soziale Sicherheit und die Versorgung der Bevölkerung werden zügig und umfassend gewährleistet.",
+  "published": "2026-12-08T10:08:28+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Supply of the population"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "09ed22d33bc296f5",
+  "stream": "core",
+  "url": "https://www.vietnam.vn/de/cho-que-trong-nhip-song-moi",
+  "source": "vietnam.vn",
+  "title_de": "Ländliche Märkte im modernen Lebensstil. - Vietnam.vn",
+  "snippet_de": "... Versorgung der Bevölkerung und dem Verkauf regionaler Produkte. Dies ist die Grundlage dafür, dass diese Märkte trotz der Konkurrenz durch ...",
+  "published": "2026-12-08T09:30:27+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Supply of the population"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "250f6ec8b7862795",
+  "stream": "core",
+  "url": "https://www.vietnam.vn/de/khai-mac-ky-hop-thu-8-hdnd-tinh-phu-tho-khoa-xx-hoan-thien-co-che-chinh-sach-tao-dong-luc-thuc-day-phat-trien-kinh-te-xa-hoi",
+  "source": "vietnam.vn",
+  "title_de": "Eröffnung der 8. Sitzung des 20. Provinzvolksrats von Phu Tho - Vietnam.vn",
+  "snippet_de": "... Versorgung der Bevölkerung gewährleisten soll. Dadurch soll sichergestellt werden, dass „die jeweils zuständige Ebene über ausreichend Personal ...",
+  "published": "2026-12-08T08:00:07+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Supply of the population"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "4e1f56724c4edb25",
+  "stream": "core",
+  "url": "https://www.vietnam.vn/de/tong-ket-cong-tac-quoc-phong-dia-phuong-va-giao-duc-quoc-phong-an-ninh-nam-2026",
+  "source": "vietnam.vn",
+  "title_de": "Zusammenfassung der lokalen Verteidigungsarbeit und der Ausbildung im Bereich ... - Vietnam.vn",
+  "snippet_de": "Die zuständigen Behörden und Ministerien werden weiterhin darauf achten, die Maßnahmen zur Unterstützung der Streitkräfte vollständig umzusetzen, die ...",
+  "published": "2026-12-08T10:39:14+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Support of the armed forces"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f8c4dc7a204573fe",
+  "stream": "core",
+  "url": "https://www.haufe.de/id/beitrag/personalvorsorge-fuer-den-ernstfall-arbeitssicherstellun-1-sicherstellungsgesetze-als-bestandteil-der-notstandsverfassung-HI17370301.html",
+  "source": "haufe.de",
+  "title_de": "Personalvorsorge für den Ernstfall: Arbeitssicherstellun ... / 1 Sicherstellungsgesetze als ... - Haufe",
+  "snippet_de": "Personalvorsorge für den Ernstfall: Arbeitssicherstellun ... / 1 Sicherstellungsgesetze als Bestandteil der Notstandsverfassung. Dirk Widuch.",
+  "published": "2026-12-08T07:10:41+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Supply-assurance laws"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8b1175db6ab231c4",
+  "stream": "core",
+  "url": "https://aktiencheck.de/exklusiv/Artikel-Statistisches_Bundesamt_Staat_erzielt_1_Halbjahr_2018_Ueberschuss_von_48_1_Milliarden_Euro-8895316",
+  "source": "aktiencheck.de",
+  "title_de": "Statistisches Bundesamt: Staat erzielt im 1. Halbjahr 2018 Überschuss von 48,1 Milliarden Euro",
+  "snippet_de": "Hierbei handelt es sich um Daten in der Abgrenzung des Europäischen Systems Volkswirtschaftlicher Gesamtrechnungen (ESVG) 2010. Die Haushalte von ...",
+  "published": "2026-12-07T10:37:20+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Food supply-assurance act"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "4ac3b5eac194d526",
+  "stream": "core",
+  "url": "https://www.svenska.se/saob?q=ensig&exactMatch=true",
+  "source": "svenska.se",
+  "title_de": "ensig – SAOB | Svenska Akademiens ordböcker",
+  "snippet_de": "ENSIG, adj. ... (†) enda. (Då) offta een eensigh omständighet ett heelt Consilium förandra kan. Stiernman Riksd. 932 (1635).",
+  "published": "2026-12-07T23:47:18+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Energy security act"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5c811dc50b2adc4f",
+  "stream": "core",
+  "url": "https://jobs.admin.ch/offene-stellen/junior-ict-service-manager-in/18758b91-5697-4bfa-b7f4-7fcc049a24cb",
+  "source": "jobs.admin.ch",
+  "title_de": "Junior ICT Service Manager/in - Bundesamt für Bevölkerungsschutz BABS",
+  "snippet_de": "Junior ICT Service Manager/in. Bundesamt für Bevölkerungsschutz BABS. Bern | 80-100%. Eintrittsdatum: nach Vereinbarung. Anstellungsart ...",
+  "published": "2026-12-08T16:50:02+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f29ad92ed0cfe42c",
+  "stream": "core",
+  "url": "https://www.noz.de/deutschland-welt/politik/artikel/schoenbach-im-clasen-talk-wie-wehrhaft-ist-deutschland-51864324",
+  "source": "noz.de",
+  "title_de": "Schönbach im Clasen Talk: Wie wehrhaft ist Deutschland? - noz",
+  "snippet_de": "Auch in Deutschland sieht das Bundesamt für Bevölkerungsschutz kritische Infrastrukturen zunehmend im Visier hybrider Angriffe. Gleichzeitig ...",
+  "published": "2026-12-08T16:42:24+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "18c46e4b33da17ac",
+  "stream": "core",
+  "url": "https://www.fireworld.at/2026/12/08/ooe-17-jaehriger-prallt-mit-pkw-gegen-gebaeude-in-klaffer-am-hochficht/",
+  "source": "fireworld.at",
+  "title_de": "Oö: 17-Jähriger prallt mit Pkw gegen Gebäude in Klaffer am Hochficht - Fireworld.at",
+  "snippet_de": "... Bundesamt für Bevölkerungsschutz und Katastrophenhilfe. Fahrzeuge · Empl am Ausliefern von 61 Stück LF-KatS an das Bundesamt für Bevölkerungsschutz ...",
+  "published": "2026-12-08T16:06:35+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f2b401bfa03500bf",
+  "stream": "core",
+  "url": "https://www.darmstadt.de/presseportal/pressemitteilungen/einzelansicht/probealarm-der-sirenen-und-warn-apps-am-10-dezember",
+  "source": "darmstadt.de",
+  "title_de": "Probealarm am 10. Dezember | Wissenschaftsstadt Darmstadt",
+  "snippet_de": "... (Bundesamt für Bevölkerungsschutz und Katastrophenhilfe) zu finden. Die nächsten Probealarme der Wissenschaftsstadt Darmstadt sind für den 11. März ...",
+  "published": "2026-12-08T15:41:52+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8d86d0e4f63048b8",
+  "stream": "core",
+  "url": "https://www.salzlandkreis.de/aktuelles-presse/pressemitteilungen/mitteilungen-2026/tueroeffner-fuer-neue-partnerschaften/",
+  "source": "salzlandkreis.de",
+  "title_de": "Türöffner für neue Partnerschaften - Salzlandkreis",
+  "snippet_de": "Das vom Bundesamt für Bevölkerungsschutz und Katastrophenhilfe zur Verfügung gestellte Spezialfahrzeug der neuesten Generation im Wert von rund ...",
+  "published": "2026-12-08T13:51:07+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "7bd003eb2317bb4e",
+  "stream": "core",
+  "url": "https://www.tixio.de/1385579-fuer-den-kreis-harz-tiefland-warnung-vor-glaette.html",
+  "source": "tixio.de",
+  "title_de": "Für den Kreis Harz - Tiefland: Warnung vor Glätte - tixio",
+  "snippet_de": "Das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe rät zur Vorsicht, um Stürze und Unfälle zu vermeiden. Höhenbereich ab 0 m bis 3000 m ...",
+  "published": "2026-12-08T11:23:48+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "522cf4892f49f0b3",
+  "stream": "core",
+  "url": "https://suv.report/bundeswehr-ruft-248-weitere-patria-6x6-ab/",
+  "source": "suv.report",
+  "title_de": "Bundeswehr ruft 248 weitere Patria 6×6 ab - Sicherheit & Verteidigung",
+  "snippet_de": "Kooperationsvereinbarung zum ABC-Schutz zwischen Bundeswehr und Bundesamt für Bevölkerungsschutz. ABC-/CBRN-Gefahrstoffe können gezielt oder ...",
+  "published": "2026-12-08T11:17:52+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "15838e79ea3cad4d",
+  "stream": "core",
+  "url": "https://www.berlinjournal.biz/wenn-in-berlin-das-licht-ausgeht-wie-sicher-ist-die-hauptstadt-vor-stromausfaellen-und-blackouts/",
+  "source": "berlinjournal.biz",
+  "title_de": "Wenn in Berlin das Licht ausgeht: Stromausfall und Blackout - Berlin Journal",
+  "snippet_de": "Das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe empfiehlt, möglichst auf zehn Tage Eigenversorgung vorbereitet zu sein. Eine ...",
+  "published": "2026-12-08T10:53:20+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "cb440a3ebeb69a6d",
+  "stream": "core",
+  "url": "https://www.fr.de/verbraucher/notvorrat-fuer-10-tage-kosten-ab-67-euro-und-platzbedarf-94628187.html",
+  "source": "fr.de",
+  "title_de": "Notvorrat für 10 Tage: Kosten ab 67 Euro und Platzbedarf",
+  "snippet_de": "Verwendete Quellen: dpa, Verbraucherzentrale Niedersachsen, Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK). Auch interessant. Dieser ...",
+  "published": "2026-12-08T10:23:48+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "0788c1233b1c0718",
+  "stream": "core",
+  "url": "https://aktiencheck.de/exklusiv/Artikel-Bundesinnenminister_de_Maizi%C3%A8re_Mehr_Geld_fuer_Sicherheitsbehoerden-5995468",
+  "source": "aktiencheck.de",
+  "title_de": "Bundesinnenminister de Maizière: Mehr Geld für Sicherheitsbehörden - AktienCheck.de",
+  "snippet_de": "... Millionen Euro), - das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (rund 95 Millionen Euro) sowie - das Bundesamt für Sicherheit in der ...",
+  "published": "2026-12-08T08:43:43+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "b8306b687b8209f5",
+  "stream": "core",
+  "url": "https://ms-aktuell.de/welt/brand-bonn-dransdorf-08-12-2026/",
+  "source": "ms-aktuell.de",
+  "title_de": "Passant warnt schlafende Bewohner bei Brand in Bonn-Dransdorf - Münster Aktuell",
+  "snippet_de": "Besonders nachts können Bewohner ein Feuer zunächst unbemerkt lassen, weil sie schlafen. Das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe ...",
+  "published": "2026-12-08T08:20:01+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "18fad919b8369828",
+  "stream": "core",
+  "url": "https://www.michaelsbund.de/fuer-krisenfaelle-vorbeugen/",
+  "source": "michaelsbund.de",
+  "title_de": "Für Krisenfälle vorsorgen von Wanja Oskar Ebelsheiser | Innehalten - Michaelsbund",
+  "snippet_de": "„Die Kurse sind entstanden, nachdem das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK) seinen Ratgeber zum Thema Vorsorge für Krisen und ...",
+  "published": "2026-12-08T04:43:36+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "dad04351f5ee3919",
+  "stream": "core",
+  "url": "https://ch.linkedin.com/jobs/view/wissenschaftliche-r-mitarbeiter-in-bev%C3%B6lkerungsschutz-80-100%25-at-kanton-bern-4499487125",
+  "source": "ch.linkedin.com",
+  "title_de": "Wissenschaftliche/r Mitarbeiter/in Bevölkerungsschutz 80-100% bei Kanton Bern - LinkedIn",
+  "snippet_de": "Bundesamt für Bevölkerungsschutz BABS. Bern, Bern, Schweiz Vor 1 ... Bundesamt für Bevölkerungsschutz BABS. Bern, Bern, Schweiz Vor 1 Woche.",
+  "published": "2026-12-08T01:08:37+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5d4859d373a7b746",
+  "stream": "wider",
+  "url": "https://www.nbcnews.com/world/germany/alternative-for-germany-afd-win-far-right-state-government-wwii-rcna613455",
+  "source": "nbcnews.com",
+  "title_de": "Far right takes power in a German state for first time since World War II",
+  "snippet_de": "Ulrich Siegmund of the far-right Alternative for Germany party, in Magdeburg, eastern Germany on Tuesday. ... pandemic, while fueling anti-European ...",
+  "published": "2026-12-08T13:59:34+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and pandemic (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a7cbb3a493193abd",
+  "stream": "wider",
+  "url": "https://www.businessghana.com/site/news/general/361067/Germany-urges-West-African-countries-to-take-ownership-of-health-data",
+  "source": "businessghana.com",
+  "title_de": "Germany urges West African countries to take ownership of health data - BusinessGhana",
+  "snippet_de": "The Deputy German Ambassador to Ghana, Sarah Pfaffernoschke, who made the call, explained that international cooperation in pandemic preparedness ...",
+  "published": "2026-12-08T04:53:35+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and pandemic (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "4f6f3d411c722af1",
+  "stream": "wider",
+  "url": "https://www.facebook.com/abscbnNEWS/posts/germany-is-preparing-to-strengthen-its-military-capabilities-in-space-including/1802358251939423/",
+  "source": "facebook.com",
+  "title_de": "Germany is preparing to strengthen its military capabilities in space, including plans to ... - Facebook",
+  "snippet_de": "... nuclear weapon in space, which damaged a Soviet satellite. ... GERMANY UNVEILS $7.3BN SPACE DEFENCE SHIELD 🛰️ Germany plans to boost ...",
+  "published": "2026-12-08T16:45:52+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and nuclear weapon (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "b6602013b1aeddc1",
+  "stream": "wider",
+  "url": "https://www.facebook.com/abscbnNEWS/videos/germany-is-preparing-to-strengthen-its-military-capabilities-in-space-including/2535044303989874/",
+  "source": "facebook.com",
+  "title_de": "Germany is preparing to strengthen its military capabilities in space, including plans to ... - Facebook",
+  "snippet_de": "Overlaid in bold white capital letters is the text 'GERMANY JUST WENT NUCLEAR ON RANGE ... nuclear weapons. Opening with dramatic footage of a ...",
+  "published": "2026-12-08T15:13:46+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and nuclear weapon (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8b8faa71f70a65cb",
+  "stream": "wider",
+  "url": "https://www.facebook.com/abscbnNEWS/videos/germany-is-preparing-to-strengthen-its-military-capabilities-in-space-including-/2535044303989874/",
+  "source": "facebook.com",
+  "title_de": "Germany is preparing to strengthen its military capabilities in space, including plans to ... - Facebook",
+  "snippet_de": "... weapon—could destroy Allied tanks worth tens of ... He concludes by noting Germany's nuclear sharing arrangement depends on an American bomb ...",
+  "published": "2026-12-08T15:13:46+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and nuclear weapon (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e98bb792234755a0",
+  "stream": "wider",
+  "url": "https://www.bankingnews.gr/en/index.php?id=915655&diethni/articles/915655/nato-sets-foot-in-ukraine-600-targets-locked-shocking-russian-warning-to-germany-kyiv-split-in-two",
+  "source": "bankingnews.gr",
+  "title_de": "NATO \"sets foot\" in Ukraine, 600 targets locked - Shocking Russian warning to Germany ...",
+  "snippet_de": "NATO \"sets foot\" in Ukraine, 600 targets locked - Shocking Russian warning to Germany, Kyiv split in two ... nuclear weapons, declared State Duma ...",
+  "published": "2026-12-08T13:34:25+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and nuclear weapon (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1286cd27716114fa",
+  "stream": "wider",
+  "url": "https://edinburgh.china-consulate.gov.cn/eng/fyrth/202612/t20261208_12075309.htm",
+  "source": "edinburgh.china-consulate.gov.cn",
+  "title_de": "Foreign Ministry Spokesperson Mao Ning's Regular Press Conference on December 8, 2026",
+  "snippet_de": "... Germany Strategic Dialogue on Diplomacy and Security with Federal ... nuclear-weapon states to safeguarding world peace and security. China ...",
+  "published": "2026-12-08T13:34:04+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and nuclear weapon (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f47c8a07fe809a9b",
+  "stream": "wider",
+  "url": "https://theinsightinternational.com/un-security-council-uk-germany-press-iran-iaea-inspections-enriched-uranium-darzi-rejects-december-7/",
+  "source": "theinsightinternational.com",
+  "title_de": "Britain and Germany press Iran at UN to restore nuclear inspections as Tehran rejects meeting",
+  "snippet_de": "Britain and Germany press Iran at UN to restore nuclear inspections as Tehran rejects meeting ... nuclear-weapon state under the Nuclear Non ...",
+  "published": "2026-12-08T12:23:02+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and nuclear weapon (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "6b0f76a016662c67",
+  "stream": "wider",
+  "url": "https://united24media.com/world/germany-urges-china-to-tell-putin-war-will-not-succeed-during-high-level-talks-in-beijing-25040",
+  "source": "united24media.com",
+  "title_de": "Germany Urges China to Tell Putin War “Will Not Succeed” During High-Level Talks in Beijing",
+  "snippet_de": "Latest news · Germany Surpasses China in Global Arms Export Rankings. Mar ... Russia's Nuclear Weapons Developers Seek Nvidia AI Hardware Through ...",
+  "published": "2026-12-08T11:12:43+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and nuclear weapon (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1d3a0fe060540c61",
+  "stream": "wider",
+  "url": "https://english.nv.ua/nation/china-and-germany-agree-to-work-together-to-push-for-ukraine-peace-talks-50666144.html",
+  "source": "english.nv.ua",
+  "title_de": "Beijing and Berlin pledge closer cooperation to support Ukraine peace talks",
+  "snippet_de": "China and Germany agreed to step up cooperation to support peace talks in the war in Ukraine.",
+  "published": "2026-12-08T10:15:50+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and nuclear weapon (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "da05183174ffb139",
+  "stream": "wider",
+  "url": "https://tradersunion.com/news/geopolitics-trade/show/4611233-united-nations-global-food-security-crisis/",
+  "source": "tradersunion.com",
+  "title_de": "United Nations urges action to tackle global food security crisis - Traders Union",
+  "snippet_de": "... food security. All news · Top Stories · Editors' Picks · Stocks · Crypto ... Germany; Ghana; Greece; Haiti; Hong ...",
+  "published": "2026-12-08T13:11:36+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and food security (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f7627743e1b54a94",
+  "stream": "wider",
+  "url": "https://en.vietnamplus.vn/vietnam-farmers-union-steps-up-cooperation-with-germany-post356794.vnp",
+  "source": "en.vietnamplus.vn",
+  "title_de": "Vietnam Farmers' Union steps up cooperation with Germany",
+  "snippet_de": "... food security in partner countries. The programme is not simply a ... #NQ 59 #Vietnam Farmers' Union #Germany Germany. Facebook Twitter ...",
+  "published": "2026-12-08T11:37:34+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and food security (ML)",
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "612e73993ae0a8e9",
+  "stream": "wider",
+  "url": "https://nannews.ng/fg-soil-values-calls-for-sustainable-soil-management-to-boost-food-security/",
+  "source": "nannews.ng",
+  "title_de": "FG, Soil Values Calls For Sustainable Soil Management To Boost Food Security",
+  "snippet_de": "... food security. The News Agency of Nigeria (NAN) reports that the ... Germany, EU hand over electricity data platform to Nigeria. by Funmilayo ...",
+  "published": "2026-12-08T09:08:23+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and food security (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "eb5bd000d28763d9",
+  "stream": "wider",
+  "url": "https://nannews.ng/german-govt-eu-hand-over-electricity-data-platform-to-nigeria/",
+  "source": "nannews.ng",
+  "title_de": "Germany, EU Hand Over Electricity Data Platform To Nigeria",
+  "snippet_de": "Food Security. Featured. Zeta Gas and Power station Oil & GasNigeria's ... Germany, EU hand over electricity data platform to Nigeria. By ...",
+  "published": "2026-12-08T08:11:17+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and food security (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "171a9ba93397f748",
+  "stream": "wider",
+  "url": "https://us.acrofan.com/detail.php?number=1028511",
+  "source": "us.acrofan.com",
+  "title_de": "Scientists from 13 countries call for a review of the criteria used to guide food policy",
+  "snippet_de": "ROME, Dec. 7, 2026 /PRNewswire/ -- How should foods be assessed so that public policies improve people's health without compromising food security ...",
+  "published": "2026-12-08T00:21:27+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and food security (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "b1864a39c5c98fb7",
+  "stream": "wider",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-08/german-far-right-takes-power-in-eastern-state-for-first-time",
+  "source": "bloomberg.com",
+  "title_de": "German Far Right Takes State Power for First Time Since WWII - Bloomberg.com",
+  "snippet_de": "Germany's far right took power at state level for the first time since ... climate change. While the party remains isolated and unlikely to ...",
+  "published": "2026-12-08T18:17:03+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "90f5457774eb0840",
+  "stream": "wider",
+  "url": "https://www.latimes.com/environment/story/2026-12-08/crazy-heat-was-so-far-above-normal-for-november-it-hit-levels-not-expected-until-2030s",
+  "source": "latimes.com",
+  "title_de": "'Crazy' heat was so far above normal for November, it hit levels not expected until the 2030s",
+  "snippet_de": "A man runs as the sun rises near Frankfurt, Germany, on Nov. 21 ... Scientists blame a combination of climate change, caused by the burning ...",
+  "published": "2026-12-08T16:05:58+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "9cf9ed9e77e32622",
+  "stream": "wider",
+  "url": "https://www.fananews.com/language/en/jordan-germany-discuss-water-sector-cooperation-at-un-conference/",
+  "source": "fananews.com",
+  "title_de": "Jordan, Germany Discuss Water Sector Cooperation at UN Conference - Fana News",
+  "snippet_de": "Jordan, Germany Discuss Water Sector Cooperation at UN Conference ... of climate change and severe water scarcity. They noted the importance ...",
+  "published": "2026-12-08T14:51:25+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8e06d917703185f6",
+  "stream": "wider",
+  "url": "https://www.cleanenergywire.org/news/preview-2027-eu-must-adopt-energy-and-climate-laws-super-election-year-think-tank",
+  "source": "cleanenergywire.org",
+  "title_de": "Preview 2027: EU must adopt energy and climate laws before “super election year” – think tank",
+  "snippet_de": "... climate change, what do you expect for European climate and energy ... Preview 2027: Gas to remain central to Germany's energy mix on affordability, ...",
+  "published": "2026-12-08T10:35:34+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "9c053b2f1539e40f",
+  "stream": "wider",
+  "url": "https://techxplore.com/news/2026-12-microsoft-industry-ai-safety-guardrails.html",
+  "source": "techxplore.com",
+  "title_de": "Microsoft president joins industry calls for AI safety guardrails and urges 'legal limits'",
+  "snippet_de": "... Germany, Friday, Nov. 13, 2026. Credit: AP Photo/Markus Schreiber. Artificial intelligence ... safety proposals he hoped Congress would adopt. Other ...",
+  "published": "2026-12-08T21:18:53+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and AI safety (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "cbcc5efca87d29de",
+  "stream": "wider",
+  "url": "https://www.newsday.com/business/microsoft-artificial-intelligence-ai-brad-smith-f46078",
+  "source": "newsday.com",
+  "title_de": "Microsoft president joins industry calls for AI safety guardrails and urges 'legal limits' - Newsday",
+  "snippet_de": "... Germany, Friday, Nov. 13, 2026. Credit: AP/Markus Schreiber. By The Associated Press December 8, 2026 11:06 am. Share. Artificial intelligence is ...",
+  "published": "2026-12-08T19:08:13+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and AI safety (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "cb023d8a4e000f9b",
+  "stream": "wider",
+  "url": "https://ground.news/article/uk-government-seeks-input-to-bring-more-ai-chatbots-under-online-safety-laws",
+  "source": "ground.news",
+  "title_de": "UK plans to extend online safety law to standalone AI chatbots - Ground News",
+  "snippet_de": "... artificial intelligence chatbots under its online safety laws ... Artificial IntelligenceEuropean UnionAlternative For Germany (AfD)Stock Markets ...",
+  "published": "2026-12-08T18:58:25+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and AI safety (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "31cbad130dd0a978",
+  "stream": "wider",
+  "url": "https://www.nessma.tv/en/world/actu/microsoft-president-calls-for-mandatory-ai-safety-testing/608294",
+  "source": "nessma.tv",
+  "title_de": "Microsoft president calls for mandatory AI safety testing - Nessma TV",
+  "snippet_de": "Brad Smith called for legislation imposing mandatory safety testing for the most advanced artificial intelligence models ... Germany: Fire alarm ...",
+  "published": "2026-12-08T17:38:14+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and AI safety (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e9b50774a28c3c2e",
+  "stream": "wider",
+  "url": "https://www.ksnt.com/business/ap-business/ap-microsoft-president-joins-industry-calls-for-ai-safety-guardrails-and-urges-legal-limits/amp/",
+  "source": "ksnt.com",
+  "title_de": "Microsoft president joins industry calls for AI safety guardrails and urges 'legal limits' - KSNT",
+  "snippet_de": "... Germany, Friday, Nov. 13, 2026. (AP Photo/Markus Schreiber). Artificial intelligence ... safety proposals he hoped Congress would adopt. Other high ...",
+  "published": "2026-12-08T17:28:44+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and AI safety (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1f3d07ab7373a0de",
+  "stream": "wider",
+  "url": "https://toronto.citynews.ca/2026/12/08/microsoft-president-joins-industry-calls-for-ai-safety-guardrails-and-urges-legal-limits/",
+  "source": "toronto.citynews.ca",
+  "title_de": "Microsoft president joins industry calls for AI safety guardrails and urges 'legal limits'",
+  "snippet_de": "... Germany, Friday, Nov. 13, 2026. (AP Photo/Markus Schreiber) Copyright ... Artificial intelligence is progressing so quickly that it's time ...",
+  "published": "2026-12-08T17:01:21+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and AI safety (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "36188d327b711988",
+  "stream": "wider",
+  "url": "https://www.chicagotribune.com/2026/12/08/microsoft-president-ai-safety-guardrails/",
+  "source": "chicagotribune.com",
+  "title_de": "Microsoft president joins industry calls for AI safety guardrails and urges 'legal limits'",
+  "snippet_de": "Artificial intelligence is progressing so quickly that it's time for ... Germany, Friday, Nov. 13, 2026. (AP Photo/Markus Schreiber). Author.",
+  "published": "2026-12-08T16:25:18+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and AI safety (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5379f67019e48395",
+  "stream": "wider",
+  "url": "https://www.thenews.com.pk/latest/1426882-uk-moves-to-bring-standalone-ai-chatbots-under-online-safety-act",
+  "source": "thenews.com.pk",
+  "title_de": "UK moves to bring standalone AI chatbots under Online Safety Act - The News International",
+  "snippet_de": "As announced on Tuesday, December 8, 2026, UK plans to extend its Online Safety Act to cover standalone artificial intelligence (AI) chatbots ...",
+  "published": "2026-12-08T14:52:04+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and AI safety (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "70454242520a3d3c",
+  "stream": "wider",
+  "url": "https://ground.news/article/un-water-conference-in-abu-dhabi-germany-launches-initiative-for-more-water-safety_3c1f5a",
+  "source": "ground.news",
+  "title_de": "UN Water Conference in Abu Dhabi: Germany Launches Initiative for More Water Safety",
+  "snippet_de": "UN Water Conference in Abu Dhabi: Germany Launches Initiative for More Water Safety ... Golden GlobePearl HarborArtificial IntelligenceNvidia ...",
+  "published": "2026-12-08T01:56:42+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and AI safety (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "bd680122af78ed35",
+  "stream": "wider",
+  "url": "https://ground.news/article/ais-cryptography-scare-showed-how-badly-tech-struggles-to-explain-risk",
+  "source": "ground.news",
+  "title_de": "AI's Cryptography Scare Showed How Badly Tech Struggles to Explain Risk - Ground News",
+  "snippet_de": "AI's Cryptography Scare Showed How Badly Tech Struggles to Explain Risk ... Gadi EisenkotArtificial IntelligenceAlternative For Germany (AfD)Stock ...",
+  "published": "2026-12-08T20:47:45+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and AI risk (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "6d10eaaa5bf047c1",
+  "stream": "wider",
+  "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015001",
+  "source": "journals.plos.org",
+  "title_de": "Ten quick tips for mitigating dual-use risks when using artificial intelligence with biological sequences",
+  "snippet_de": "... Germany. https://orcid.org/0000-0002 ... A safety-centric perspective on innovation and risk in the use of artificial intelligence in genomics.",
+  "published": "2026-12-08T19:47:01+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and AI risk (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "2c0b19aaadcdaa2e",
+  "stream": "wider",
+  "url": "https://www.mlex.com/mlex/articles/2564003/china-seeks-to-resolve-trade-disputes-with-germany-eu-through-dialogue",
+  "source": "mlex.com",
+  "title_de": "China seeks to resolve trade disputes with Germany, EU through dialogue - MLex",
+  "snippet_de": "... artificial intelligence, as well as for a fair, open and ... MLex identifies risk to business wherever it emerges, with specialist reporters ...",
+  "published": "2026-12-08T03:23:02+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Germany and AI risk (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "521a32235c6dcced",
+  "stream": "wider",
+  "url": "https://www.das-parlament.de/inland/bundestag/sitzungswochenvorschau-kw50",
+  "source": "das-parlament.de",
+  "title_de": "Vorschau auf die Sitzungswoche - : - Das wird diese Woche im Bundestag wichtig",
+  "snippet_de": "... Deutschland“ und der Linksfraktion ... Neu auf der Tagesordnung ist der Regierungsentwurf „zur Einführung einer Gasreserve zur Krisenvorsorge“.",
+  "published": "2026-12-08T20:09:40+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Preparedness (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "85eb2d2e97c9cc1e",
+  "stream": "wider",
+  "url": "https://www.allgaeuer-zeitung.de/allgaeu/zeiten-erfordern-das-warum-sich-menschen-mit-krisenvorsorge-beschaeftigen-115840694",
+  "source": "allgaeuer-zeitung.de",
+  "title_de": "„Zeiten erfordern das“: Warum sich Menschen mit Krisenvorsorge beschäftigen",
+  "snippet_de": "Vorrat, Wasseraufbereitung, Kurbelradio: Bei einem Aktionstag in Lindenberg beschäftigen sich Menschen mit Krisenvorsorge.",
+  "published": "2026-12-08T18:16:25+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Preparedness (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "04fe97faa709c5b3",
+  "stream": "wider",
+  "url": "https://www.finanzen.ch/nachrichten/aktien/hang-lung-launches-hong-kongs-first-tripartite-program-for-community-fire-preparedness-1036832076",
+  "source": "finanzen.ch",
+  "title_de": "Hang Lung Launches Hong Kong's First Tripartite Program for Community Fire Preparedness",
+  "snippet_de": "12:34 Deutsche Bank AG: Sell-Note für Novartis-Aktie · 12:28 Roche ... preparedness program, \"Project FireSafe\", combining expertise from the ...",
+  "published": "2026-12-08T11:37:27+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Preparedness (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "82230cd72a7674b7",
+  "stream": "wider",
+  "url": "https://aktiencheck.de/artikel/microsoft-aktie-kurssprung-nach-ki-sicherheitsplan-erholung-oder-strohfeuer",
+  "source": "aktiencheck.de",
+  "title_de": "Microsoft-Aktie: Kurssprung nach KI-Sicherheitsplan – Erholung oder Strohfeuer?",
+  "snippet_de": "Die Microsoft-Aktie steigt am 8. Dezember um rund 4 Prozent, nachdem Brad Smith einen Fünf-Punkte-Plan für KI-Sicherheit vorgelegt hat.",
+  "published": "2026-12-09T04:39:12+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "51e7be7987bb91b0",
+  "stream": "wider",
+  "url": "https://www.coindesk.com/de/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
+  "source": "coindesk.com",
+  "title_de": "Microsoft (MSFT) warnt: KI könnte Verschlüsselung noch vor Quantencomputern knacken - CoinDesk",
+  "snippet_de": "Microsoft will, dass der US-Kongress bis Mitte 2027 Gesetze zur KI-Sicherheit verabschiedet. Diese sollen auch den Einsatz von Werkzeugen ...",
+  "published": "2026-12-09T02:22:27+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "3ca3782bc3125158",
+  "stream": "wider",
+  "url": "https://de.investing.com/news/transcripts/microsoft-auf-dem-wells-fargo-tmt-summit-ki-revolutioniert-die-cyberabwehr-93CH-3803807",
+  "source": "de.investing.com",
+  "title_de": "Microsoft auf dem Wells Fargo TMT Summit: KI revolutioniert die Cyberabwehr",
+  "snippet_de": "Zu IT-Budgets: Die Finanzierung von KI-Sicherheit solle durch Anbieterbereinigung, die Zusammenlegung von SIEM und XDR sowie die Verlagerung von ...",
+  "published": "2026-12-09T00:51:59+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "fd65d8d7bc5fbacd",
+  "stream": "wider",
+  "url": "https://www.onvista.de/news/2026/12-08-roundup-aktien-new-york-schluss-stabilisierungsversuch-vor-fed-zinsentscheidung-0-10-26589007",
+  "source": "onvista.de",
+  "title_de": "ROUNDUP/Aktien New York Schluss: Stabilisierungsversuch vor Fed-Zinsentscheidung",
+  "snippet_de": "ROUNDUP/Aktien New York Schluss: KI-Sicherheit prägt Nasdaq - Dow im Minus03. Dez. · dpa-AFX. ROUNDUP/Aktien Frankfurt Schluss: Dax trotzt KI ...",
+  "published": "2026-12-08T21:52:04+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "700ff146692f50a3",
+  "stream": "wider",
+  "url": "https://aktiencheck.de/artikel/microsoft-aktie-dow-jones-gewinner-des-tages-2026-12-08",
+  "source": "aktiencheck.de",
+  "title_de": "Fast 4 Prozent und über 100 Punkte: Microsoft-Aktie trägt den Dow als Gewinner des Tages",
+  "snippet_de": "Politisch setzte Konzernpräsident Brad Smith einen Akzent: Er schlug ein parteiübergreifendes Gesetz zur KI-Sicherheit vor, nach dem der Staat ...",
+  "published": "2026-12-08T21:31:40+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "988739998e64104c",
+  "stream": "wider",
+  "url": "https://de.investing.com/news/transcripts/crowdstrike-forciert-kisicherheit-rekordquartal-und-zscalerubernahme-untermauern-wachstumsstrategie-93CH-3803514",
+  "source": "de.investing.com",
+  "title_de": "CrowdStrike forciert KI-Sicherheit: Rekordquartal und Zscaler-Übernahme untermauern ...",
+  "snippet_de": "... KI-Sicherheit. Zentrale Erkenntnisse. Laut CrowdStrike erreichte der netto neu hinzukommende Jährlich wiederkehrende Umsatz (ARR) im dritten ...",
+  "published": "2026-12-08T21:09:10+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "49734aa84e000baa",
+  "stream": "wider",
+  "url": "https://de.tradingview.com/news/invezz:ced732dad600c:0/",
+  "source": "de.tradingview.com",
+  "title_de": "SailPoint-Aktie steigt, AI-Sicherheits-ARR übertrifft 120-Mio.-USD-Ziel - TradingView",
+  "snippet_de": "... , dass sein Geschäft mit KI-Sicherheit die Zielvorgabe für jährlich wiederkehrende Umsätze vorzeitig überschritten hat.Das Unternehmen…",
+  "published": "2026-12-08T19:28:57+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "40a6dc5aa1b4e12b",
+  "stream": "wider",
+  "url": "https://www.wallstreet-online.de/nachricht/21808754-kursziel-hochgeschraubt-nsa-draengt-quanten-sicherheit-profitiert-ibm",
+  "source": "wallstreet-online.de",
+  "title_de": "Kursziel hochgeschraubt: NSA drängt auf Quanten-Sicherheit – und davon profitiert IBM!",
+  "snippet_de": "KI-Sicherheit im Fokus. Microsoft macht Druck – und fordert strengere KI-Kontrollen. heute 15:59. Ein Wettlauf gegen die Zeit. Bitcoin: Fremde könnten ...",
+  "published": "2026-12-08T19:23:00+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e84aa7f4b967a0d3",
+  "stream": "wider",
+  "url": "https://news.microsoft.com/source/emea/2026/12/ki-sicherheit-kann-nicht-warten/?lang=gs",
+  "source": "news.microsoft.com",
+  "title_de": "KI-Sicherheit kann nicht warten - Source EMEA",
+  "snippet_de": "KI-Sicherheit kann nicht warten: Es braucht jetzt entschlossenes Handeln. KI muss unter menschlicher Kontrolle bleiben. Doch im Jahr 2026 haben ...",
+  "published": "2026-12-08T18:41:38+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "361c7a087d58305a",
+  "stream": "wider",
+  "url": "https://www.idowa.de/wirtschaft/deggendorfer-professor-ueber-ki-viele-aengste-sind-uebertrieben-art-430240",
+  "source": "idowa.de",
+  "title_de": "Deggendorfer Professor über KI: „Viele Ängste sind übertrieben“ - Idowa",
+  "snippet_de": "An diesem Donnerstag steht im Wirtschaftsausschuss eine Sachverständigenanhörung zur KI-Sicherheit auf dem Programm. Insgesamt acht ...",
+  "published": "2026-12-08T17:58:29+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "3431fc9cac5f52a9",
+  "stream": "wider",
+  "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ethereum-kurs-post-quanten-testnetz-startet-mit-65-536-validatoren/70658178",
+  "source": "ad-hoc-news.de",
+  "title_de": "Ethereum-Kurs: Post-Quanten-Testnetz startet mit 65.536 Validatoren - ad-hoc-news.de",
+  "snippet_de": "Getestet werden quantenresistente Signaturen, Abstimmungen und Blockfinalisierung. Die Ethereum Foundation ordnet Post-Quanten- und Post-KI-Sicherheit ...",
+  "published": "2026-12-08T17:39:10+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "3ebc4a2c19f27ce7",
+  "stream": "wider",
+  "url": "https://www.ad-hoc-news.de/wissenschaft/grok-und-gemini-bbc-umgeht-schutz-und-erhaelt-bombenbau-anleitungen/70658148",
+  "source": "ad-hoc-news.de",
+  "title_de": "Grok und Gemini: BBC umgeht Schutz und erhält Bombenbau-Anleitungen",
+  "snippet_de": "AI-Forscher Edward Yee bewertete das gegenwärtige Niveau der KI-Sicherheit als hoffnungslos veraltet. Ein GAO-Bericht kam laut Digital Trends zu ...",
+  "published": "2026-12-08T17:39:09+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c33be318f078a84b",
+  "stream": "wider",
+  "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/crowdstrike-aktie-analysten-heben-kursziele-deutlich-an/70658069",
+  "source": "ad-hoc-news.de",
+  "title_de": "CrowdStrike-Aktie: Analysten heben Kursziele deutlich an - ad-hoc-news.de",
+  "snippet_de": "Analysten setzen auf KI-Sicherheit. Mizuho und Yorkville Ives bekräftigen ihre positive Einschätzung der CrowdStrike-Aktie. Die Analysten verweisen ...",
+  "published": "2026-12-08T17:09:56+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "ef94cf8773679c45",
+  "stream": "wider",
+  "url": "https://aktiencheck.de/artikel/palo-alto-networks-aktie-cyberangriffe-quanten-debatte-hoehere-kursziele-die",
+  "source": "aktiencheck.de",
+  "title_de": "Palo Alto Networks Aktie: Cyberangriffe, Quanten-Debatte, höhere Kursziele - AktienCheck.de",
+  "snippet_de": "Quanten- und KI-Sicherheit. Seit die NSA am 2. Dezember zum schnellen Umstieg auf quantensichere Verschlüsselung drängt, sind Sicherheitsanbieter ...",
+  "published": "2026-12-08T16:54:34+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c14eea8dd70777ef",
+  "stream": "wider",
+  "url": "https://www.onvista.de/news/2026/12-08-roundup-aktien-new-york-nasdaq-stabilisiert-sich-nach-deutlichen-verlusten-0-10-26588867",
+  "source": "onvista.de",
+  "title_de": "ROUNDUP/Aktien New York: Nasdaq stabilisiert sich nach deutlichen Verlusten - Onvista",
+  "snippet_de": "... -AFX. ROUNDUP/Aktien New York Schluss: KI-Sicherheit prägt Nasdaq - Dow im Minus03. Dez. · dpa-AFX. Aktien New York: Dow schwächelt - KI ...",
+  "published": "2026-12-08T16:07:47+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "b2d585d6fa86ae6c",
+  "stream": "wider",
+  "url": "https://www.upday.com/de/microsoft-prasident-fordert-gesetz-gegen-ki-kryptoknacker/8kyzbvs",
+  "source": "upday.com",
+  "title_de": "Microsoft-Präsident fordert Gesetz gegen KI-Kryptoknacker - upday",
+  "snippet_de": "Microsoft fordere den US-Kongress auf, in der ersten Jahreshälfte 2027 überparteilich ein umfassendes Gesetz zur KI-Sicherheit zu verabschieden.",
+  "published": "2026-12-08T16:02:29+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5855c103c605eed0",
+  "stream": "wider",
+  "url": "https://de.finance.yahoo.com/nachrichten/microsoft-aktie-steigt-us-b%C3%B6rsenstart-150816943.html",
+  "source": "de.finance.yahoo.com",
+  "title_de": "Microsoft-Aktie steigt nach US-Börsenstart: Brad Smith präsentiert 5-Punkte-Plan als Grund",
+  "snippet_de": "Microsoft-Aktie stieg nach US-Börsenstart um 3,55%, nachdem Brad Smith dem Kongress einen Fünf-Punkte-Plan zur KI-Sicherheit präsentierte.",
+  "published": "2026-12-08T15:54:43+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "892aa288991613a6",
+  "stream": "wider",
+  "url": "https://aktiencheck.de/artikel/cloudflare-aktie-quanten-warnung-ki-zukauf-fast-10-prozent-in-vier-handelstagen",
+  "source": "aktiencheck.de",
+  "title_de": "Cloudflare Aktie: Quanten-Warnung, KI-Zukauf, fast 10 Prozent in vier Handelstagen",
+  "snippet_de": "Wer Verschlüsselung im großen Stil umstellen muss, braucht Netzbetreiber wie Cloudflare. 02. KI-Sicherheit. Mit Varlock baut Cloudflare seine ...",
+  "published": "2026-12-08T15:45:18+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c341bdaf8386d512",
+  "stream": "wider",
+  "url": "https://www.businessinsider.de/politik/microsoft-praesident-warnt-diese-ki-koennte-eure-bankkonten-gefaehrden/3vwg5l9/",
+  "source": "businessinsider.de",
+  "title_de": "Microsoft-Präsident warnt: Diese KI könnte eure Bankkonten gefährden - Business Insider",
+  "snippet_de": "... KI-Sicherheit. Anthropic und OpenAI decken Schwachstellen auf. Smiths Vorstoß folgt auf jüngste Enthüllungen von Anthropic und OpenAI: Forscher ...",
+  "published": "2026-12-08T15:32:41+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "efb452d1ab50414c",
+  "stream": "wider",
+  "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70333982-ki-sicherheit-im-fokus-microsoft-macht-druck-und-fordert-strengere-ki-kontrollen-049.htm",
+  "source": "finanznachrichten.de",
+  "title_de": "KI-Sicherheit im Fokus: Microsoft macht Druck - und fordert strengere KI-Kontrollen",
+  "snippet_de": "KI-Sicherheit im Fokus: Microsoft macht Druck - und fordert strengere KI-Kontrollen. Wallstreet Online News. © Foto: Andrej Sokolow/dpa. Der Microsoft ...",
+  "published": "2026-12-08T15:26:59+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "ab70b93b7a0bf120",
+  "stream": "wider",
+  "url": "https://www.wochenblatt-reporter.de/c-ratgeber/extrem-hoch-zwei-was-el-nio-mit-dem-klimawandel-zu-tun-hat_a965854",
+  "source": "wochenblatt-reporter.de",
+  "title_de": "Extrem hoch zwei: Was El Niño mit dem Klimawandel zu tun hat - Wochenblatt-Reporter.de",
+  "snippet_de": "Eine ZDF-Dokumentation untersucht, wie das natürliche Klimaphänomen und der Klimawandel zusammenwirken – ab dem 12. Dezember im ZDF-Streaming. El Niño ...",
+  "published": "2026-12-09T00:55:11+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1304018a52d3ff2c",
+  "stream": "wider",
+  "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70337077-suzano-erhaelt-erstmals-die-cdp-bewertung-triple-a-mit-bestnoten-in-den-bereichen-klimawandel-wald-und-wassersicherheit-004.htm",
+  "source": "finanznachrichten.de",
+  "title_de": "Suzano erhält erstmals die CDP-Bewertung Triple A mit Bestnoten in den Bereichen ...",
+  "snippet_de": "Mit Bestnoten in allen drei bewerteten Bereichen Klimawandel, Wälder und Wassersicherheit reiht sich das Unternehmen in eine ausgewählte Gruppe ...",
+  "published": "2026-12-08T23:57:01+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5b9e473cd282628e",
+  "stream": "wider",
+  "url": "https://www.sueddeutsche.de/wissen/klimawandel-zwei-grad-ziel-erderwaermung-el-nino-2026-li.3592507",
+  "source": "sueddeutsche.de",
+  "title_de": "Klimawandel: Erstmals ein Monat über zwei Grad – wie kam es zu dem \"beängstigenden ...",
+  "snippet_de": "Klimawandel„Verrückt“: ein Vorgeschmack auf die Zwei-Grad-Welt. 8. Dezember 2026, 23:25 Uhr |. Lesezeit: 3 Min.",
+  "published": "2026-12-08T23:43:57+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "62f10af5da4af627",
+  "stream": "wider",
+  "url": "https://www.nordisch.info/wetter/norwegens-gletscher-ziehen-sich-ausnahmslos-zurueck/",
+  "source": "nordisch.info",
+  "title_de": "Norwegens Gletscher weichen zurück – wo vor 10 Jahren Eis lag, liegt heute Geröll",
+  "snippet_de": "Klimawandel. Fotos: Ruben Briksdal / Kjell-Harald Nesengmo / Hallgeir ... Tags: Klimawandel. Weitere Beiträge zum Thema.",
+  "published": "2026-12-08T23:38:11+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "9400b3fec4ce4ad6",
+  "stream": "wider",
+  "url": "https://www.businesswire.com/news/home/20261208810885/de",
+  "source": "businesswire.com",
+  "title_de": "Suzano erhält erstmals die CDP-Bewertung „Triple A“ mit Bestnoten in den Bereichen ...",
+  "snippet_de": "Im Bereich Klimawandel gelang Suzano der größte Sprung in diesem Zyklus: Das Unternehmen stieg von einer „B“-Bewertung in die A-Liste auf. Im Bereich ...",
+  "published": "2026-12-08T23:06:34+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "d328fc338365de9e",
+  "stream": "wider",
+  "url": "https://www.bilanz.ch/unternehmen/klimaschutz-und-ernaehrungssicherheit-loesungen-fuer-bauern/xvg5g91",
+  "source": "bilanz.ch",
+  "title_de": "Klimaschutz und Ernährungssicherheit: Lösungen für Bauern - Bilanz",
+  "snippet_de": "Wer den Klimawandel ernsthaft bekämpfen will, muss deshalb die Landwirtschaft mitdenken. Aber man darf dabei nicht deren entscheidende Rolle für ...",
+  "published": "2026-12-08T22:49:05+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "climate change (Germany)",
+   "Food security (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "9ec19c8e799db846",
+  "stream": "wider",
+  "url": "https://gadmo.eu/forschung-streicht-extremszenario-klimawandel-bleibt-real/",
+  "source": "gadmo.eu",
+  "title_de": "Forschung streicht Extremszenario, Klimawandel bleibt real - GADMO",
+  "snippet_de": "Die UNO und die Fachwelt sind sich einig, dass der menschengemachte Klimawandel real ist. Weil aber Maßnahmen zum Klimaschutz greifen, haben ...",
+  "published": "2026-12-08T21:56:48+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "903fcfe2484080c8",
+  "stream": "wider",
+  "url": "https://www.sonnenseite.com/de/franz-alt/kommentare-interviews/die-welt-wird-besser/",
+  "source": "sonnenseite.com",
+  "title_de": "Die Welt wird besser - Sonnenseite - Ökologische Kommunikation mit Franz Alt",
+  "snippet_de": "Damit entsteht ein Schutzwall gegen den dramatischen Klimawandel. 2026 gibt es global mehr erneuerbare Energien als je zuvor. Denn seit dem Jahr ...",
+  "published": "2026-12-08T20:49:51+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5b44a11c20ea97b3",
+  "stream": "wider",
+  "url": "https://taz.de/UN-Wasserkonferenz-in-Abu-Dhabi/!6236958/",
+  "source": "taz.de",
+  "title_de": "UN-Wasserkonferenz in Abu Dhabi: Mal zu viel, man zu wenig | taz.de",
+  "snippet_de": "Klimawandel bringt mehrfache Belastung. Pakistan zeigt die mehrfache Belastung, die der Klimawandel mit sich bringen kann: Mal gibt es zu viel ...",
+  "published": "2026-12-08T18:38:06+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "251ab3eedab25968",
+  "stream": "wider",
+  "url": "https://www.euwid-wasser.de/news/wirtschaft/funktionsfaehige-stadtboeden-verbessern-wasserrueckhalt-und-klimaresilienz-071226/",
+  "source": "euwid-wasser.de",
+  "title_de": "Funktionsfähige Stadtböden verbessern Wasserrückhalt und Klimaresilienz",
+  "snippet_de": "Funktionsfähigen Böden kommt bei der Anpassung von Städten an den Klimawandel eine zentrale Bedeutung zu. Sie ermöglichen die Versickerung und…",
+  "published": "2026-12-08T18:14:20+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "aa2cb61558fb8832",
+  "stream": "wider",
+  "url": "https://www.swr.de/swr1/leute/lars-krogmann-insektenforscher-darum-sind-insekten-so-wichtig-100.html",
+  "source": "swr.de",
+  "title_de": "Darum sind Insekten sind für unser Überleben wichtig - SWR1",
+  "snippet_de": "Die Faszination der Insektenwelt, aber auch die bedrohte Vielfalt kennt Lars Krogmann, Direktor des Naturkundemuseums Stuttgart, nur zu gut.",
+  "published": "2026-12-08T17:46:34+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "496435505b97f017",
+  "stream": "wider",
+  "url": "https://exxpress.at/news/kein-schnee-viel-schnee-immer-ist-der-menschengemachte-klimawandel-schuld/",
+  "source": "exxpress.at",
+  "title_de": "Kein Schnee, viel Schnee: Immer ist der menschengemachte Klimawandel schuld",
+  "snippet_de": "Mal soll die Erwärmung den Schnee vertreiben, mal heftigen Schneefall begünstigen. Selbst eisige Kälte wird mit dem Klimawandel erklärt.",
+  "published": "2026-12-08T17:05:46+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "4e2e08883638b59c",
+  "stream": "wider",
+  "url": "https://www.swr.de/swr1/leute/maike-schmidt-klima-sachverstaendigenrat-klimaschutz-gefaehrdet-in-bw-100.html",
+  "source": "swr.de",
+  "title_de": "Welche Rolle spielt Klimaschutz in Baden-Württemberg noch? - SWR",
+  "snippet_de": "Der Klima-Sachverständigenrat in BW steht vor dem aus: Spielt Klimaschutz für die grün-schwarze Landesregierung keine Rolle mehr?",
+  "published": "2026-12-08T16:28:41+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "da1fa18f41d4be70",
+  "stream": "wider",
+  "url": "https://www.merkur.de/deutschland/letze-abfahrt-skifahren-in-bayern-nicht-um-jeden-preis-94629541.html",
+  "source": "merkur.de",
+  "title_de": "„Letze Abfahrt?“: Skifahren in Bayern „nicht um jeden Preis“",
+  "snippet_de": "Der Klimawandel zeigt sich in Deutschland: An den bayerischen Hausbergen zwischen Brauneck, Sudelfeld und Allgäu, aber umso mehr außerhalb der ...",
+  "published": "2026-12-08T16:25:07+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8702448ae88998a9",
+  "stream": "wider",
+  "url": "https://rp-online.de/nrw/staedte/krefeld/krefeld-neue-baeume-und-wege-fuer-den-schoenwasserpark_aid-159646453",
+  "source": "rp-online.de",
+  "title_de": "Krefeld: Neue Bäume und Wege für den Schönwasserpark - RP Online",
+  "snippet_de": "Doch der Klimawandel hat in der historischen Parkanlage in Oppum deutliche Spuren hinterlassen. Zahlreiche Bäume und Sträucher sind in den vergangenen ...",
+  "published": "2026-12-08T15:11:05+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "2e3ca29152bb0527",
+  "stream": "wider",
+  "url": "https://www.kleinezeitung.at/artikel/41533070/nassestes-jahr-seit-aufzeichnungsbeginn-in-tokio",
+  "source": "kleinezeitung.at",
+  "title_de": "Nassestes Jahr seit Aufzeichnungsbeginn in Tokio - Kleine Zeitung",
+  "snippet_de": "Der menschengemachte Klimawandel sorgt insgesamt für mehr Feuchtigkeit in der Atmosphäre, was die Wahrscheinlichkeit für stärkere Regenfälle erhöht.",
+  "published": "2026-12-08T14:53:07+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "fb04fe63e87a3ec7",
+  "stream": "wider",
+  "url": "https://www.sueddeutsche.de/panorama/starkregen-ueberflutet-wohnviertel-in-brasilianischer-stadt-piracicaba-li.3592667",
+  "source": "sueddeutsche.de",
+  "title_de": "Starkregen überflutet Wohnviertel in brasilianischer Stadt Piracicaba - Panorama - SZ.de",
+  "snippet_de": "Klimawandel. :Eine Dürre kommt selten allein. Ist es Zufall, welche Regionen auf der Welt gleichzeitig von extremer Trockenheit getroffen werden ...",
+  "published": "2026-12-08T14:42:12+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "39ca63b52e1daa6c",
+  "stream": "wider",
+  "url": "https://nachrichten.idw-online.de/2026/12/08/volkswagenstiftung-foerdert-psychologisches-forschungsprojekt-zu-klimaresilienten-arbeitsplaetzen?groupcolor=3",
+  "source": "nachrichten.idw-online.de",
+  "title_de": "Volkswagenstiftung fördert psychologisches Forschungsprojekt zu klimaresilienten Arbeitsplätzen",
+  "snippet_de": "Der Klimawandel gefährdet die Gesundheit von Beschäftigten – etwa durch Hitze, psychischen Stress oder soziale Spannungen. Wie können daher ...",
+  "published": "2026-12-08T14:05:34+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "7cffb417cb718e4a",
+  "stream": "wider",
+  "url": "https://zoos.media/medien-echo/hitzetote-kaeltetote-klimawandel/",
+  "source": "zoos.media",
+  "title_de": "Hitzetote, Kältetote und der Klimawandel - zoosmedia -",
+  "snippet_de": "Erschienen auf dem X-Account von Bjorn Lomborg am 04.12.2026. Starben durch den Klimawandel mehr oder weniger Menschen in europäischen Städten?",
+  "published": "2026-12-08T13:36:31+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8a1d8d76bd0857a3",
+  "stream": "wider",
+  "url": "https://de.finance.yahoo.com/nachrichten/ennovi-erh%C3%A4lt-cdp-leadership-ratings-110000171.html",
+  "source": "de.finance.yahoo.com",
+  "title_de": "ENNOVI erhält CDP-Leadership-Ratings in den Bereichen Klimawandel und Wassersicherheit",
+  "snippet_de": "Mit der Note „A\" für Wassersicherheit und „A-\" für Klimawandel zählt ENNOVI weltweit zu den Vorreitern im Bereich Nachhaltigkeit und übertrifft ...",
+  "published": "2026-12-08T13:22:29+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f4a1418016eff93f",
+  "stream": "wider",
+  "url": "https://www.saba.ye/de/news3853987.htm",
+  "source": "saba.ye",
+  "title_de": "Landwirtschaftsministerium verurteilt den Angriff des saudischen Feindes auf eine ...",
+  "snippet_de": "... Ernährungssicherheit und den Lebensgrundlagen der Bürger verbunden sind. Die Erklärung erläuterte, dass der Angriff auf die Geflügelschlachterei ...",
+  "published": "2026-12-08T16:25:42+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Food security (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "40e30b1637d2c88d",
+  "stream": "wider",
+  "url": "https://www.topagrar.com/management-und-politik/news/80-jahre-bayerische-verfassung-lebensmittelsicherheit-wichtiger-teil-20031962.html",
+  "source": "topagrar.com",
+  "title_de": "80 Jahre Bayerische Verfassung: Ernährungssicherheit wichtiger Teil - top agrar",
+  "snippet_de": "80 Jahre Bayerische Verfassung: Ernährungssicherheit wichtiger Teil. Die 1946 verabschiedete Verfassung in Bayern räumt der Landwirtschaft, dem ...",
+  "published": "2026-12-08T14:55:21+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Food security (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "32b1cc1e1b76008a",
+  "stream": "wider",
+  "url": "https://www.nzz.ch/meinung/der-grosse-irrtum-der-fuehrenden-zentralbanken-ld.10086386",
+  "source": "nzz.ch",
+  "title_de": "Preisstabilität ist wertvoll, die hohe Teuerung schadet dem Fed und der EZB - NZZ",
+  "snippet_de": "Echte Preisstabilität gab es höchstens in der Schweiz. Kumulierte Teuerung seit der Pandemie (Index, Januar 2000=100). Schweiz.",
+  "published": "2026-12-09T04:46:36+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "d95b0ea71ace70f8",
+  "stream": "wider",
+  "url": "https://www.antennethueringen.de/news/aktionstag-fuer-pendler-thueringen-wirbt-um-rueckkehrer",
+  "source": "antennethueringen.de",
+  "title_de": "Aktionstag für Pendler: Thüringen wirbt um Rückkehrer",
+  "snippet_de": "Seit der Corona-Pandemie sei eine steigende Rückkehrbereitschaft zu beobachten, berichtete Anett Reiche, Teamleiterin Fachkräftesicherung bei der ...",
+  "published": "2026-12-09T03:06:54+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "aa2d1426e9f17d10",
+  "stream": "wider",
+  "url": "https://www.economica.net/statul-a-platit-deja-miliarde-pentru-creditele-restante-date-firmelor-prin-imm-invest-neperformanta-a-crescut-de-5-ori-in-3-ani-la-imprumuturile-cu-garantii-date-mai-els-in-pandemie_1002635.html",
+  "source": "economica.net",
+  "title_de": "Statul a plătit deja miliarde pentru creditele restante date firmelor prin IMM Invest ...",
+  "snippet_de": "Neperformanța a crescut de 5 ori în 3 ani la împrumuturile cu garanții date mai els în pandemie. Fondul Național de Garantare a IMM-urilor (FNGCIMM) ...",
+  "published": "2026-12-09T02:34:21+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "36cf2c7e2f68ca47",
+  "stream": "wider",
+  "url": "https://www.vietnam.vn/de/can-benh-bi-an-nam-2026-su-that-dang-sau-nhung-con-ho-keo-dai",
+  "source": "vietnam.vn",
+  "title_de": "Die „mysteriöse Krankheit“ von 2026: Die Wahrheit hinter anhaltendem Husten - Vietnam.vn",
+  "snippet_de": "In letzter Zeit wurde in vielen Beiträgen auf Reddit, TikTok und Instagram über eine Krankheit berichtet, die als „mysteriöse Pandemie“ bezeichnet ...",
+  "published": "2026-12-09T01:44:23+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c7caccd80ed1850f",
+  "stream": "wider",
+  "url": "https://www.lanazione.it/pistoia/cronaca/vaccini-toscana-numeri-g050l2ld",
+  "source": "lanazione.it",
+  "title_de": "Perché nessuno si vaccina più? “Pesano i pregiudizi dopo il Covid, ma così tornano le ...",
+  "snippet_de": "“Pesano i pregiudizi dopo il Covid, ma così tornano le pandemie. Il morbillo negli Usa? Rischiamo”. Il dottor Stefano Tafi è formatore dei medici ...",
+  "published": "2026-12-09T01:09:55+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e852b58909755574",
+  "stream": "wider",
+  "url": "https://mgb-medizin.de/diabetologie/diabetes-in-deutschland-2027-neue-zahlen-zu-praevalenz-region-und-frueherkennung/?mgo_fachbereich=diabetologie",
+  "source": "mgb-medizin.de",
+  "title_de": "Diabetes in Deutschland 2027: Neue Zahlen zu Prävalenz, Region und Früherkennung",
+  "snippet_de": "Der Gesundheitsbericht Diabetes 2027 zeigt deutliche regionale und soziale Unterschiede sowie einen Anstieg der Neuerkrankungen nach der Pandemie.",
+  "published": "2026-12-09T00:43:12+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "80b083ff05b7d780",
+  "stream": "wider",
+  "url": "https://de.qz.com/us-population-why-growth-is-stalling",
+  "source": "de.qz.com",
+  "title_de": "US-Bevölkerung könnte 2026 erstmals in der Geschichte schrumpfen, berichtet ein Bericht.",
+  "snippet_de": "Das Büro sagte, dass dies das langsamste Wachstum seit der frühen Phase der COVID-19-Pandemie war. Die Schätzungen setzen die US-Bevölkerung im ...",
+  "published": "2026-12-08T20:45:14+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "529b5b95df9f5a06",
+  "stream": "wider",
+  "url": "https://www.nwzonline.de/lokales/oldenburg/abfall-in-oldenburg-pandemie-sorgt-fuer-volle-tonnen-und-dickes-plus-beim-sperrmuell-3UQN7TIYUCIB74Y6QXJJUUO3XY.html",
+  "source": "nwzonline.de",
+  "title_de": "Abfall in Oldenburg: Pandemie sorgt für volle Tonnen und dickes Plus beim Sperrmüll - NWZ",
+  "snippet_de": "Corona bringt vieles zum Stillstand, angekurbelt hat die Pandemie aber die Müllproduktion der Oldenburger. Allerdings gibt es in manchen Bereichen ...",
+  "published": "2026-12-08T20:29:32+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f1500273f4b4dee6",
+  "stream": "wider",
+  "url": "https://background.tagesspiegel.de/gesundheit-und-e-health/monitoring/politische-polarisierung-waehrend-der-pandemie",
+  "source": "background.tagesspiegel.de",
+  "title_de": "Politische Polarisierung während der Pandemie - Tagesspiegel Background",
+  "snippet_de": "Im Background Monitoring finden Sie alle Informationen zum Termin \"Politische Polarisierung während der Pandemie\" am 08.12.2026.",
+  "published": "2026-12-08T19:27:14+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "0983181cb4f205f9",
+  "stream": "wider",
+  "url": "https://www.kn-online.de/schleswig-holstein/corona-luftfilter-an-schulen-in-sh-millionen-ausgegeben-heute-eingelagert-Y6NMTK2KJJGJHGZMO3WQXEU43Y.html",
+  "source": "kn-online.de",
+  "title_de": "Corona-Luftfilter an Schulen in SH: Millionen ausgegeben - heute eingelagert",
+  "snippet_de": "Mobile Luftfilter sollten Schüler in der Corona-Pandemie schützen – Bund und Land förderten die Anschaffung mit Millionen.",
+  "published": "2026-12-08T17:43:01+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "af495c36d55c473a",
+  "stream": "wider",
+  "url": "https://www.lessentiel.lu/de/story/anspielung-auf-pandemie-neuer-lucky-luke-comic-spottet-ueber-covid-und-religionsfanatismus-103681357",
+  "source": "lessentiel.lu",
+  "title_de": "Lucky Luke: Neuer Comic spottet über Covid und Verschwörungstheorien - L'essentiel",
+  "snippet_de": "Anspielung auf Pandemie: Neuer Lucky-Luke-Comic spottet über Covid und Religionsfanatismus. Der berühmteste Cowboy der Comicwelt feiert seinen 80 ...",
+  "published": "2026-12-08T16:39:12+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "532bdc188a7821e1",
+  "stream": "wider",
+  "url": "https://www.butenunbinnen.de/nachrichten/krankheit-ausbruch-bremen-horn-grundschule-100.html",
+  "source": "butenunbinnen.de",
+  "title_de": "100 Krankheitsfälle auf einmal: Notbetreuung an Grundschule in Bremen - buten un binnen",
+  "snippet_de": "... Eine hochgestellte Stuhlreihe in einem leeren Klassenzimmer, nachdem Schulen aufgrund der Corona-Pandemie wieder. 100 ...",
+  "published": "2026-12-08T16:04:41+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "4a89f90c19328822",
+  "stream": "wider",
+  "url": "https://www.vo-raad.nl/nieuws/onderzoek-schoolsluitingen-vragen-bij-volgende-pandemie-om-bredere-afweging",
+  "source": "vo-raad.nl",
+  "title_de": "Onderzoek: schoolsluitingen vragen bij volgende pandemie om bredere afweging - VO-raad",
+  "snippet_de": "Voor veel jongeren is de middelbare schoolperiode tijdens de pandemie heel anders verlopen dan gewenst. Nog steeds zijn er kinderen en jongeren ...",
+  "published": "2026-12-08T14:11:33+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "d71e2f555d804898",
+  "stream": "wider",
+  "url": "https://www.tufutbolero.com/de/nachrichten/terzic-spiel-ohne-zuschauer-in-vallecas-wie-in-der-pandemie-bf65d8",
+  "source": "tufutbolero.com",
+  "title_de": "Terzic: Spiel ohne Zuschauer in Vallecas wie in der Pandemie - TuFutbolero",
+  "snippet_de": "Terzic: Spiel ohne Zuschauer in Vallecas wie in der Pandemie. Der Athletic-Trainer nimmt das Spiel mit 13 bereits gespielten Minuten wieder auf und ...",
+  "published": "2026-12-08T13:47:48+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e2c58deb95865c1b",
+  "stream": "wider",
+  "url": "https://www.doctorulzilei.ro/europa-nu-este-pregatita-pentru-urmatoarea-pandemie-avertismentul-expertilor-un-virus-necunoscut-ar-putea-declansa-o-noua-criza-sanitara",
+  "source": "doctorulzilei.ro",
+  "title_de": "Avertisment: Europa nu e pregătită pentru următoarea pandemie - DoctorulZilei",
+  "snippet_de": "Europa nu este pregătită pentru următoarea pandemie. Avertismentul experților: Un virus necunoscut ar putea declanșa o nouă criză sanitară · Boala X, ...",
+  "published": "2026-12-08T12:35:31+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a422b1b2ea2749ed",
+  "stream": "wider",
+  "url": "https://www.tz.de/muenchen/stadt/pandemie-und-stromausfall-muenchner-kliniken-und-pflegekraefte-bereiten-sich-auf-krisen-vor-94628777.html",
+  "source": "tz.de",
+  "title_de": "Pandemie und Stromausfall: Münchner Kliniken und Pflegekräfte bereiten sich auf Krisen vor - TZ",
+  "snippet_de": "Kliniken und Pflegekräfte in München rüsten sich mit Disaster Nursing gegen Pandemie und Stromausfall. Im Mittelpunkt der Veranstaltung standen die ...",
+  "published": "2026-12-08T12:34:45+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "316b794a3696a36b",
+  "stream": "wider",
+  "url": "https://www.oe24.at/a/showdown-wird-siegmund-heute-1-afd-ministerpraesident-900140064",
+  "source": "oe24.at",
+  "title_de": "Showdown in Sachsen-Anhalt: Erster Wahlgang läuft - oe24.at",
+  "snippet_de": "Siegmunds medialer Aufstieg begann während der Corona-Pandemie. Damals gewann er in den sozialen Netzwerken immer mehr Follower. Im Wahlkampf für die ...",
+  "published": "2026-12-08T10:49:49+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f342efe4ae46ee4d",
+  "stream": "wider",
+  "url": "https://regionalheute.de/iwh-firmenpleiten-gehen-im-november-zurueck-1796724542/",
+  "source": "regionalheute.de",
+  "title_de": "IWH: Firmenpleiten gehen im November zurück - regionalHeute.de",
+  "snippet_de": "... Pandemie - liegt die aktuelle Zahl um 75 Prozent höher ... Im Vergleich zu einem durchschnittlichen November der Jahre 2016 bis 2019 - also vor der ...",
+  "published": "2026-12-08T10:12:06+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "bed4d98060830f00",
+  "stream": "wider",
+  "url": "https://nachrichten.idw-online.de/2026/12/08/iwh-insolvenztrend-firmenpleiten-gehen-im-november-zurueck-bleiben-aber-auf-hohem-niveau?groupcolor=5",
+  "source": "nachrichten.idw-online.de",
+  "title_de": "IWH-Insolvenztrend: Firmenpleiten gehen im November zurück, bleiben aber auf hohem Niveau - idw",
+  "snippet_de": "Beide Werte liegen jedoch deutlich über dem Vorjahresmonat und dem Niveau vor der Corona-Pandemie. Zum Jahresbeginn ist wieder mit steigenden ...",
+  "published": "2026-12-08T09:59:42+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "7381a4ee53ed3e78",
+  "stream": "wider",
+  "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1243656",
+  "source": "bundestag.de",
+  "title_de": "Politische Polarisierung während der Pandemie - Deutscher Bundestag",
+  "snippet_de": "Berlin: (hib/JR) Die Corona-Pandemie hat jeden Menschen vor neue Herausforderungen gestellt. Ob und inwiefern Bürger bei ihren Entscheidungen über ...",
+  "published": "2026-12-08T09:59:07+00:00",
+  "first_seen": "2026-12-09T05:58:26+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "ef9030a9928bc1b8",
   "stream": "wider",
   "url": "https://table.media/en/africa/opinion/un-water-conference-water-is-key-to-prosperity-and-peace",
@@ -279,7 +2495,8 @@
   "published": "2026-12-08T05:02:12+00:00",
   "first_seen": "2026-12-08T07:11:35+00:00",
   "alerts": [
-   "Supply of the population"
+   "Supply of the population",
+   "Bundesamt für Bevölkerungsschutz"
   ],
   "headline_en": null,
   "summary_en": null,
@@ -16279,294 +18496,6 @@
   "notified": false
  },
  {
-  "id": "e982eacad5f6b18a",
-  "stream": "wider",
-  "url": "https://tradersunion.com/news/institutions/show/4485304-germany-funds-wto-farm-standards/",
-  "source": "tradersunion.com",
-  "title_de": "Germany contributes EUR 150,000 to WTO-backed farm trade standards facility",
-  "snippet_de": "Trade and food security implications. Germany's contribution reflects a shared focus between the STDF partnership and BMLEH on food safety, ...",
-  "published": "2026-12-01T10:25:50+00:00",
-  "first_seen": "2026-12-01T11:54:19+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "f86599a78e94003a",
-  "stream": "wider",
-  "url": "https://von.gov.ng/germany-to-fund-medical-treatment-for-gaza-children/",
-  "source": "von.gov.ng",
-  "title_de": "Germany to Fund Medical Treatment for Gaza Children - Voice of Nigeria",
-  "snippet_de": "Germany will provide €4 million to help evacuate sick and injured ... NiMet Backs AI Weather Services to Boost Food Security - Voice of ...",
-  "published": "2026-12-01T10:00:52+00:00",
-  "first_seen": "2026-12-01T11:54:19+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "8a3ff277cf130d97",
-  "stream": "wider",
-  "url": "https://www.wto.org/english/news_e/pres26_e/pr999_569_e.htm",
-  "source": "wto.org",
-  "title_de": "Germany contributes EUR 150000 to promote safe agricultural trade in developing countries",
-  "snippet_de": "... food security. WTO Director-General Ngozi Okonjo-Iweala said: \"We thank Germany for its continued support for the STDF. For farmers and small ...",
-  "published": "2026-12-01T09:11:49+00:00",
-  "first_seen": "2026-12-01T11:54:19+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "263a2639dd222e35",
-  "stream": "wider",
-  "url": "https://www.devdiscourse.com/article/business/4014363-eib-backs-suedlink-with-up-to-1-billion-to-bring-wind-power-to-southern-germany?amp",
-  "source": "devdiscourse.com",
-  "title_de": "EIB Backs SuedLink With Up to €1 Billion to Bring Wind Power to Southern Germany",
-  "snippet_de": "... Germany on Devdiscourse ... Predicting Harvests from Space: How AI Could Transform Food Security Across Asia and the Pacific.",
-  "published": "2026-12-01T06:46:38+00:00",
-  "first_seen": "2026-12-01T11:54:19+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "0a60e886dcb60bef",
-  "stream": "wider",
-  "url": "https://www.dw.com/en/tofu-food-of-champions-or-soy-boys-why-this-humble-bean-curd-is-creating-controversy/video-80081238",
-  "source": "dw.com",
-  "title_de": "Tofu: Food of champions or soy boys? - DW.com",
-  "snippet_de": "... Germany to take neutral position on China. ... Related topics. Global Us – The Globalization ProgramUrban farmingGlobal food securityVegetarianism ...",
-  "published": "2026-11-30T18:43:40+00:00",
-  "first_seen": "2026-12-01T11:54:19+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "5066843ad3a85072",
-  "stream": "wider",
-  "url": "https://www.cleanenergywire.org/news/preview-2027-gas-remain-central-germanys-energy-mix-affordability-supply-security-grounds-analyst",
-  "source": "cleanenergywire.org",
-  "title_de": "Preview 2027: Gas to remain central to Germany's energy mix on affordability, supply ...",
-  "snippet_de": "... climate change effects, what is in store for gas/hydrogen in 2027? How could Germany and Europe prepare? Photo: ICIS. Andreas Schröder: As global ...",
-  "published": "2026-12-01T10:48:05+00:00",
-  "first_seen": "2026-12-01T11:54:19+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "bb1e54874658687c",
-  "stream": "wider",
-  "url": "https://table.media/en/climate/professional-briefing/449-deal-on-renewable-energy-sources-act-new-constitutional-complaint-implications-of-spains-election",
-  "source": "table.media",
-  "title_de": "Deal on Renewable Energy Sources Act + New constitutional complaint + Implications of ...",
-  "snippet_de": "EEG and Grid Package: Germany's governing parties reach a compromise, but divisions persist within the CDU/CSU · BUND: New constitutional complaint ...",
-  "published": "2026-12-01T04:48:11+00:00",
-  "first_seen": "2026-12-01T11:54:19+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "9d5151acee23dd27",
-  "stream": "wider",
-  "url": "https://table.media/en/climate/feature/climate-litigation-new-constitutional-complaint-in-germany-challenges-ccs-as-a-fossil-fuel-dead-end",
-  "source": "table.media",
-  "title_de": "New constitutional complaint in Germany challenges CCS as a 'fossil fuel dead end'",
-  "snippet_de": "Friends of the Earth Germany (BUND) has filed a constitutional complaint against three key energy laws introduced by the CDU/CSU-SPD coalition ...",
-  "published": "2026-12-01T04:27:41+00:00",
-  "first_seen": "2026-12-01T11:54:19+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "727fd64a03f9a6d4",
-  "stream": "wider",
-  "url": "https://www.t-online.de/digital/aktuelles/id_101553212/supermond-heiligabend-2026-dann-ist-der-vollmond-ueber-deutschland-zu-sehen.html",
-  "source": "t-online.de",
-  "title_de": "Supermond Heiligabend 2026: Dann ist der Vollmond über Deutschland zu sehen",
-  "snippet_de": "KI-Sicherheit: Musk befeuert Gerüchte um geknackte Verschlüsselung · Mehr zum Thema. Cyberangriff: Kundendaten von dm und Rossmann gehackt. Auf den ...",
-  "published": "2026-12-01T11:26:10+00:00",
-  "first_seen": "2026-12-01T11:54:19+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "1ae2cb7d97b0c574",
-  "stream": "wider",
-  "url": "https://www.t-online.de/digital/aktuelles/id_101554632/google-suchverlauf-behalten-ki-training-ablehnen-so-geht-es-bald.html",
-  "source": "t-online.de",
-  "title_de": "Google-Suchverlauf behalten, KI-Training ablehnen – so geht es bald - T-Online",
-  "snippet_de": "KI-Sicherheit: Musk befeuert Gerüchte um geknackte Verschlüsselung · Mehr zum Thema. Cyberangriff: Kundendaten von dm und Rossmann gehackt. Zudem ...",
-  "published": "2026-12-01T11:26:03+00:00",
-  "first_seen": "2026-12-01T11:54:19+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "ab579def2b141059",
-  "stream": "wider",
-  "url": "https://www.t-online.de/digital/aktuelles/id_101554636/dm-und-rossmann-cyberangriff-auf-dienstleister-betrifft-kundendaten.html",
-  "source": "t-online.de",
-  "title_de": "Cyberangriff Kundendaten von dm und Rossmann gehackt - T-Online",
-  "snippet_de": "KI-Sicherheit: Musk befeuert Gerüchte um geknackte Verschlüsselung · Mehr zum Thema. Datenleck im Onlineshop: Unbekannte greifen Kundendaten von ...",
-  "published": "2026-12-01T11:26:01+00:00",
-  "first_seen": "2026-12-01T11:54:19+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "078d9c362c0796d8",
-  "stream": "wider",
-  "url": "https://aktiencheck.de/artikel/elastic-aktie-ki-agenten-fuer-hochsicherheit",
-  "source": "aktiencheck.de",
-  "title_de": "Elastic Aktie: KI-Agenten für Hochsicherheit - AktienCheck.de",
-  "snippet_de": "Die Auszeichnung ergänzt frühere AWS-Spezialisierungen für agentische KI und KI-Sicherheit. Sri Desikan, Vice President Product Management ...",
-  "published": "2026-12-01T10:47:04+00:00",
-  "first_seen": "2026-12-01T11:54:19+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "2e0a004e591d0f56",
-  "stream": "wider",
-  "url": "https://www.computerbild.de/artikel/Tipps-Software-Anti-Spionage-Tools-Die-besten-Privacy-Utilitys-fuer-Windows-gratis-9cff6e5-8771276.html",
-  "source": "computerbild.de",
-  "title_de": "Anti-Spionage-Tools: Die besten Privacy-Utilitys für Windows gratis - Computer Bild",
-  "snippet_de": "Verschlüsselung und KI-Sicherheit. 7-Zip. 7-Zip. Das bewährte 7-Zip macht das Thema \"Verschlüsselung\" einfach zugänglich. Foto: COMPUTER BILD. Optisch ...",
-  "published": "2026-12-01T09:33:18+00:00",
-  "first_seen": "2026-12-01T11:54:19+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a894a9a2fc4fef9c",
-  "stream": "wider",
-  "url": "https://medizin-transparent.at/impfung-dna/",
-  "source": "medizin-transparent.at",
-  "title_de": "Impfung: Spiel mit der Angst vor veränderter DNA - Medizin transparent",
-  "snippet_de": "Seit der COVID-19 Pandemie kursiert beispielsweise die Falschinformation, dass mRNA-Impfstoffe gegen das Coronavirus SARS-CoV-2 unsere DNA verändern ...",
-  "published": "2026-12-01T09:55:07+00:00",
-  "first_seen": "2026-12-01T11:54:19+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "f65c0390063fbf3d",
-  "stream": "wider",
-  "url": "https://www.nivel.nl/nl/publicatie/ervaren-gezondheid-van-mensen-met-een-chronische-aandoening-voor-tijdens-en-na-de-covid",
-  "source": "nivel.nl",
-  "title_de": "het effect van de COVID-19-maatregelen en verzachtende factoren. | Nivel",
-  "snippet_de": "Het geeft inzicht in hoe mensen met een chronische ziekte hun gezondheid voor, tijdens en na de COVID-19-pandemie hebben ervaren; en in hoeverre deze ...",
-  "published": "2026-12-01T09:35:16+00:00",
-  "first_seen": "2026-12-01T11:54:19+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "97c5a8c8f3ebac7e",
-  "stream": "wider",
-  "url": "https://www.aol.de/articles/zahlt-schmerzensgeld-impfsch%C3%A4den-corona-impfung-050431000.html",
-  "source": "aol.de",
-  "title_de": "Wer zahlt Schmerzensgeld bei Impfschäden durch Corona-Impfung? BGH hat entschieden",
-  "snippet_de": "... Pandemie sei das der Bund gewesen. Auch in mehreren anderen Fällen, in den Patienten wegen ihrer Ansicht nach entstandenen Impfschäden geklagt ...",
-  "published": "2026-12-01T05:28:10+00:00",
-  "first_seen": "2026-12-01T11:54:19+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
   "id": "9be351610ff763b7",
   "stream": "core",
   "url": "https://www.energie-und-management.de/nachrichten/alle/detail/kritis-dachgesetz-%E2%80%93-was-betreiber-jetzt-tun-koennen-387083",
@@ -17407,1734 +19336,6 @@
   "first_seen": "2026-12-01T10:03:28+00:00",
   "alerts": [
    "Bundesamt für Bevölkerungsschutz"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "bd035ac06592184f",
-  "stream": "wider",
-  "url": "https://www.youtube.com/watch?v=KdPQCj7Rtl8",
-  "source": "youtube.com",
-  "title_de": "AFD Blasts Germany's COVID-Era Policies In Heated Debate - YouTube",
-  "snippet_de": "Germany's COVID-19 pandemic response is back under scrutiny as an AfD-hosted session of an Enquete Commission examines the social, emotional and ...",
-  "published": "2026-11-30T21:01:56+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and pandemic (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "8efadfd42dbc3897",
-  "stream": "wider",
-  "url": "https://www.autonews.com/manufacturing/automakers/ane-german-automakers-face-painful-restructuring-1130/",
-  "source": "autonews.com",
-  "title_de": "German automakers face painful restructuring as Tesla pushes ahead - Automotive News",
-  "snippet_de": "... pandemic levels. Germany's automakers no longer have the financial cushion they once enjoyed. VW has paused development of the electric successor ...",
-  "published": "2026-11-30T20:29:33+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and pandemic (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "fef0bec05f7f66dd",
-  "stream": "wider",
-  "url": "https://canada.autonews.com/manufacturing/automakers/ane-german-automakers-face-painful-restructuring-1130/",
-  "source": "canada.autonews.com",
-  "title_de": "German automakers face painful reset as Tesla doubles down on Germany",
-  "snippet_de": "... Germany. Mercedes-Benz has raised the possibility of closing factories ... pandemic levels. Germany's automakers no longer have the financial ...",
-  "published": "2026-11-30T20:21:26+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and pandemic (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "22700e11ce23305b",
-  "stream": "wider",
-  "url": "https://finance.biggo.com/news/d36299a15a0ab6c1",
-  "source": "finance.biggo.com",
-  "title_de": "Brad Setser: China Will Wipe Out Europe's Mass-Market Auto Industry in Five Years",
-  "snippet_de": "... Germany has lost three to four points since the pandemic, Chinese brands have gone from 1% to 20% of the European car market, and Chinese auto ...",
-  "published": "2026-11-30T20:13:28+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and pandemic (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "900829f80458456f",
-  "stream": "wider",
-  "url": "https://ground.news/article/bsw-the-own-grave-was-shoveled-klaus-ernst-accuses-wagenknecht-of-long-planned-afd-strategy",
-  "source": "ground.news",
-  "title_de": "Former BSW Politician Klaus Ernst: \"Sahra Wagenknecht Himself Has Been Strategically ...",
-  "snippet_de": "Pandemic · Germany· 12 hours ago. Federal Court of Justice: BGH Ruling: Why the Federation Is Liable for Corona Vaccination Damage. 59% Right ...",
-  "published": "2026-11-30T20:01:51+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and pandemic (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "032faaa22d7bb2c0",
-  "stream": "wider",
-  "url": "https://ua.news/en/dovkolo-svitu/u-nimechchini-kilkist-novikh-vipadkiv-vil-zrosla-do-2400-der-spiegel",
-  "source": "ua.news",
-  "title_de": "In Germany, the number of new HIV cases rose to 2400 — Der Spiegel - UA.NEWS",
-  "snippet_de": "In Germany, the number of new HIV cases rose to 2,400 — Der Spiegel ... After an increase during the coronavirus pandemic, the number of infections in ...",
-  "published": "2026-11-30T14:46:44+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and pandemic (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "d348b11c770c610b",
-  "stream": "wider",
-  "url": "https://marineindustrynews.co.uk/german-marine-report-selective-and-stalling-demand-characterises-market/",
-  "source": "marineindustrynews.co.uk",
-  "title_de": "German marine report – selective and stalling demand characterises market",
-  "snippet_de": "... Germany's market focus continues to shift to premium segment and ... pandemic-era boom. The clearest feature is divergence: price-sensitive ...",
-  "published": "2026-11-30T11:52:19+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and pandemic (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "546591203f2baf9a",
-  "stream": "wider",
-  "url": "https://www.reutersconnect.com/item/germany-to-gradually-lift-covid-19-restrictions/dGFnOnJldXRlcnMuY29tLDIwMjA6bmV3c21sX01UMUFOQURMMDAwMDE0RlNM?lastViewed=dGFnOnJldXRlcnMuY29tLDIwMjA6bmV3c21sX01UMUFOQURMMDAwMDE0RlRO&position=2",
-  "source": "reutersconnect.com",
-  "title_de": "Licensable picture: Germany to gradually lift COVID-19 restrictions | Reuters Connect",
-  "snippet_de": "... Germany. Germany gradually began to ease the precautions taken on March 22 against the novel coronavirus (Covid-19) pandemic. Abdulhamid Hosbas ...",
-  "published": "2026-11-29T19:04:57+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and pandemic (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "9b3ce65737c359ce",
-  "stream": "wider",
-  "url": "https://www.briefs.co/news/rheinmetall-finishes-first-f-35-center-fuselage-as-germany-d/",
-  "source": "briefs.co",
-  "title_de": "Rheinmetall Completes First F-35 Center Fuselage - Briefs Finance",
-  "snippet_de": "Germany ordered the F-35s in 2022 to replace its aging Tornado jets, and the aircraft can carry US nuclear weapons under the countries' nuclear ...",
-  "published": "2026-11-30T22:14:08+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and nuclear weapon (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "0fc2b8d73195be46",
-  "stream": "wider",
-  "url": "https://www.ladbible.com/news/world-news/russians-offered-manual-how-to-survive-apocalypse-world-news-341918-20261130",
-  "source": "ladbible.com",
-  "title_de": "Russians offered 'manual' on how to survive nuclear apocolypse amid global war fears",
-  "snippet_de": "... Germany takes the claim 'very seriously'. Broadcasters reported that ... The concern here is a satellite carrying a nuclear weapon. Putting ...",
-  "published": "2026-11-30T14:37:26+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and nuclear weapon (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "2c52f4cbb1abfed9",
-  "stream": "wider",
-  "url": "https://www.bignewsnetwork.com/news/279474683/uae-at-forefront-of-global-efforts-to-advance-water-food-security-icarda-director-general",
-  "source": "bignewsnetwork.com",
-  "title_de": "UAE at forefront of global efforts to advance water, food security: ICARDA Director-General",
-  "snippet_de": "UAE at forefront of global efforts to advance water, food security: ICARDA Director-General ... Germany News · Greece News · Guatemala News · Haiti News ...",
-  "published": "2026-11-30T16:58:30+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "8eeefb0bd9554b1a",
-  "stream": "wider",
-  "url": "https://theclimatewatch.com/syria-seeks-climate-resilient-farming-to-strengthen-food-security/",
-  "source": "theclimatewatch.com",
-  "title_de": "Syria seeks climate-resilient farming to strengthen food security",
-  "snippet_de": "... food security, officials said at a consultative workshop in Damascus ... Germany to give 52.5m euros to Bangladesh for climate change adaptation.",
-  "published": "2026-11-30T15:19:05+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "fc009c405309d5cf",
-  "stream": "wider",
-  "url": "https://amp.dw.com/en/tofu-food-of-champions-or-soy-boys-why-this-humble-bean-curd-is-creating-controversy/video-80081238",
-  "source": "amp.dw.com",
-  "title_de": "Tofu: Food of champions or soy boys? - DW",
-  "snippet_de": "Tofu is booming, and not just in Germany ... Related topics. Global Us – The Globalization ProgramUrban farmingGlobal food securityVegetarianismGermany ...",
-  "published": "2026-11-30T12:50:44+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "11bcd520123fc822",
-  "stream": "wider",
-  "url": "https://ground.news/article/climate-investment-is-rising-but-medium-sized-enterprises-are-saving",
-  "source": "ground.news",
-  "title_de": "KfW Study: Climate Change Investments Increase - but Medium-Sized Enterprises Save",
-  "snippet_de": "KfW Study: Climate Change Investments Increase - but Medium-Sized Enterprises Save ... Handelsblatt broke the news in Düsseldorf, Germany 21 minutes ago ...",
-  "published": "2026-12-01T03:21:59+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "4e206ca6dedd8d6a",
-  "stream": "wider",
-  "url": "https://unfccc.int/ar/node/611391",
-  "source": "unfccc.int",
-  "title_de": "Berlin Climate Change Conference - March 1995 | UNFCCC",
-  "snippet_de": "... Climate Change (UNFCCC) held its first session from 28 March to 7 April 1995 in Berlin, Germany, at the invitation of the Government of Germany.",
-  "published": "2026-11-30T21:56:51+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "2a61395712ed996e",
-  "stream": "wider",
-  "url": "https://www.courthousenews.com/germany-faces-court-challenge-over-exit-from-fossil-fuel-phaseout/",
-  "source": "courthousenews.com",
-  "title_de": "Germany faces court challenge over 'exit' from fossil fuel phaseout",
-  "snippet_de": "Germany faces court challenge over 'exit' from fossil fuel phaseout ... Climate Change that it remains uncertain and extremely expensive. Only ...",
-  "published": "2026-11-30T20:15:29+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "3d6047ed7189493e",
-  "stream": "wider",
-  "url": "https://www.dw.com/en/wars-and-climate-crisis-fuel-support-for-disruptive-politics/a-80076740",
-  "source": "dw.com",
-  "title_de": "Wars and climate crisis fuel support for disruptive politics - DW.com",
-  "snippet_de": "... climate change and energy shortages. Researchers ... In Germany, this narrative is being most obviously promoted by the Alternative for Germany ...",
-  "published": "2026-11-30T16:05:04+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "fc8012122e99d025",
-  "stream": "wider",
-  "url": "https://www.dw.com/en/a-river-transformed-a-new-lease-of-life-for-the-lech/a-79855025",
-  "source": "dw.com",
-  "title_de": "A River Transformed - A New Lease of Life for the Lech - DW.com",
-  "snippet_de": "Germany's Lech — once a wild Alpine river — now sometimes little more than a trickle. Water diversion for power generation and climate change is ...",
-  "published": "2026-11-30T16:05:04+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "f6daf87b1d2d4713",
-  "stream": "wider",
-  "url": "https://theclimatewatch.com/auw-expands-climate-and-industry-links-with-new-danish-port-support/",
-  "source": "theclimatewatch.com",
-  "title_de": "AUW expands climate and industry links with new Danish, port support",
-  "snippet_de": "... Climate Change Leaders and Change Makers initiative. The MoU was ... Germany to give 52.5m euros to Bangladesh for climate change adaptation.",
-  "published": "2026-11-30T15:42:03+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "758f19fd283b4b95",
-  "stream": "wider",
-  "url": "https://www.thelocal.de/20261130/germany-faces-court-challenge-over-exit-from-fossil-fuel-phase-out",
-  "source": "thelocal.de",
-  "title_de": "Germany faces court challenge over 'exit' from fossil fuel phase-out",
-  "snippet_de": "... Climate Change that it remains uncertain and extremely expensive. READ ALSO: How will the 'super El Niño' affect winter weather in Germany?",
-  "published": "2026-11-30T15:34:24+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "5d7ba7103f33fced",
-  "stream": "wider",
-  "url": "https://www.cleanenergywire.org/news/german-states-agree-strategy-avoiding-user-conflicts-during-water-scarcity",
-  "source": "cleanenergywire.org",
-  "title_de": "German states agree strategy for avoiding user conflicts during water scarcity",
-  "snippet_de": "Germany's environment agency UBA expects water conflicts to intensify with climate change, and water utilities have called for clear rules on who gets ...",
-  "published": "2026-11-30T13:57:41+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "14067a546961fd24",
-  "stream": "wider",
-  "url": "https://www.fairobserver.com/politics/germanys-turning-point-is-now-a-dangerous-crossroads-part-1/",
-  "source": "fairobserver.com",
-  "title_de": "Germany's Turning Point Is Now a Dangerous Crossroads — Part 1 - Fair Observer",
-  "snippet_de": "Germany's Turning Point Is Now a Dangerous Crossroads — Part 1. From ... Environment & Climate Change · World Leaders · World · The Americas · Europe ...",
-  "published": "2026-11-30T13:46:12+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "87347a5a7f9372c1",
-  "stream": "wider",
-  "url": "https://www.usmuslims.com/german-environmental-group-takes-new-energy-laws-to-top-court-384541h.htm",
-  "source": "usmuslims.com",
-  "title_de": "German environmental group takes new energy laws to top court - US Muslims",
-  "snippet_de": "Campaigners argue carbon capture rules and new gas plants lock Germany into oil, gas beyond 2045 and violate civil liberties. ... climate change.",
-  "published": "2026-11-30T13:30:33+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "ee04afd3d1a68bc0",
-  "stream": "wider",
-  "url": "https://www.24newshd.tv/30-Nov-2026/germany-faces-court-challenge-exit-fossil-fuel-phase-out",
-  "source": "24newshd.tv",
-  "title_de": "Germany faces court challenge over 'exit' from fossil fuel phase-out - 24NewsHD",
-  "snippet_de": "Germany faces court challenge over 'exit' from fossil fuel phase-out ... Climate Change that it remains uncertain and extremely expensive. Only ...",
-  "published": "2026-11-30T13:25:09+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "fff3cc136200be81",
-  "stream": "wider",
-  "url": "https://www.yahoo.com/news/science/articles/german-climate-lawsuit-targets-fossil-123331199.html",
-  "source": "yahoo.com",
-  "title_de": "German climate lawsuit targets fossil fuel use and carbon storage - Yahoo",
-  "snippet_de": "The UN's Intergovernmental Panel on Climate Change considers some use of CCS necessary to meet international climate targets. ... Germany has set itself ...",
-  "published": "2026-11-30T12:44:09+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "8a50733d48ecab42",
-  "stream": "wider",
-  "url": "https://www.cleanenergywire.org/news/brief-30-november-26",
-  "source": "cleanenergywire.org",
-  "title_de": "In brief | 30 November '26 - Clean Energy Wire",
-  "snippet_de": "Germany's environment minister calls for adapting the Rhine to climate change. Rather than deepening large stretches of the river, minister ...",
-  "published": "2026-11-30T12:42:43+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "2809cd40f69d39b2",
-  "stream": "wider",
-  "url": "https://www.indexbox.io/blog/german-fuel-reforms-build-green-hydrogen-investment-ecosystem-lhyfe-says/",
-  "source": "indexbox.io",
-  "title_de": "German Fuel Reforms Build Green Hydrogen Investment Ecosystem, Lhyfe Says - IndexBox",
-  "snippet_de": "The company notes that some hydrogen stations in Germany have already reached a price of €8/kg. ... climate change, noting that some industries cannot ...",
-  "published": "2026-11-30T12:26:51+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "70e8dfd6eca3c5ad",
-  "stream": "wider",
-  "url": "https://www.tbsnews.net/foreign-policy/germany-commits-eu246m-fresh-development-assistance-bangladesh-1618526",
-  "source": "tbsnews.net",
-  "title_de": "Germany commits up to €246m in fresh development assistance to Bangladesh",
-  "snippet_de": "... Climate Change · Health · Cartoons · বাংলা. MONDAY, NOVEMBER 30, 2026. Germany commits up to €246m in fresh development assistance to Bangladesh ...",
-  "published": "2026-11-30T10:12:18+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "f00c33f2c8a0f191",
-  "stream": "wider",
-  "url": "https://hgpi.org/en/lecture/lecture-media-396.html",
-  "source": "hgpi.org",
-  "title_de": "[Lecture Report] Multi-Sectoral Dialogue on Operationalising One Health for Climate ...",
-  "snippet_de": "... Climate Change and Emerging Infectious Diseases in Asia and Europe,” held in Munich, Germany. The event was co-organized by the Asia-Europe ...",
-  "published": "2026-11-30T09:47:13+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "bc8c8183dfa19300",
-  "stream": "wider",
-  "url": "https://ffnews.com/news/ey-announces-alliance-with-corporater-to-help-advance-risk-management-governance-621c4c9d",
-  "source": "ffnews.com",
-  "title_de": "EY Germany and Corporater Form Strategic Alliance to Advance Enterprise GPRC Capabilities",
-  "snippet_de": "In brief: EY Germany and Corporater have launched a global alliance to deliver integrated GPRC capabilities using digital twin software and risk ...",
-  "published": "2026-11-30T16:24:13+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Germany and AI risk (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "4e9a6b737cd9aee6",
-  "stream": "wider",
-  "url": "https://www.modernghana.com/news/1549303/europe-rediscovers-total-defence-strategic-capabi.amp",
-  "source": "modernghana.com",
-  "title_de": "Europe Rediscovers Total Defence: Strategic Capabilities, Emerging Vulnerabilities and ...",
-  "snippet_de": "Germany's position at the centre of Europe gives it a major role in the transit and sustainment of Allied forces. Preparedness requires cooperation ...",
-  "published": "2026-11-30T15:47:37+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Preparedness (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "bd7e2e95c44ead07",
-  "stream": "wider",
-  "url": "https://aktiencheck.de/artikel/palo-alto-networks-aktienanalyse-10-auf-ein-verschluesselungs-geruecht-traegt",
-  "source": "aktiencheck.de",
-  "title_de": "Palo Alto Networks Aktienanalyse: +10% auf ein Verschlüsselungs-Gerücht - Trägt die KI ...",
-  "snippet_de": "Die nächsten Zahlen im Februar sind der Prüfstein. 03. Langfristig (ab 2028): Plattform und KI-Sicherheit. Langfristig hängt die Palo Alto Networks ...",
-  "published": "2026-12-01T09:16:14+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "81f39f0c92090ebf",
-  "stream": "wider",
-  "url": "https://www.presseportal.de/pm/70186/6401146",
-  "source": "presseportal.de",
-  "title_de": "Modebranche lässt Geld liegen / Nur 14 Prozent der Unternehmen kontrollieren indirekte ...",
-  "snippet_de": "Das zeigt die Fashion Studie von Inverto, der auf Einkauf und Lieferketten spezialisierten Tochter der Boston Consulting Group (BCG). Als indirekte ...",
-  "published": "2026-12-01T08:56:17+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "010086b9c4f2b95c",
-  "stream": "wider",
-  "url": "https://www.deraktionaer.de/artikel/aktien/anthropic-neue-ki-angst-aktie-springt-ueber-100-dollar-marke-20456897.html",
-  "source": "deraktionaer.de",
-  "title_de": "Anthropic: Neue KI-Angst – Aktie springt über 100-Dollar-Marke - DER AKTIONÄR",
-  "snippet_de": "KI-Sicherheit · Anthropic · Kryptografie · Quantencomputer. Jan-Paul Fóri Heute, 09:03 ‧ Jan-Paul Fóri. AltLinkShare. Bei facebook teilen · Mit ...",
-  "published": "2026-12-01T08:20:45+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "fb923ab5fed2cecf",
-  "stream": "wider",
-  "url": "https://www.t-online.de/digital/aktuelles/id_101552678/-es-gibt-keine-reset-taste-us-sheriff-warnt-vor-gta-6-.html",
-  "source": "t-online.de",
-  "title_de": "\"Es gibt keine Reset-Taste\": US-Sheriff warnt vor \"GTA 6\" - T-Online",
-  "snippet_de": "KI-Sicherheit: Musk befeuert Gerüchte um geknackte Verschlüsselung · Mehr zum Thema. Medienökonom erklärt: \"In GTA 6 darf man Dinge tun, die man im ...",
-  "published": "2026-12-01T08:15:23+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "19f638b9c3272982",
-  "stream": "wider",
-  "url": "https://www.t-online.de/digital/aktuelles/id_101554008/ki-elon-musk-befeuert-geruechte-um-geknackte-verschluesselung.html",
-  "source": "t-online.de",
-  "title_de": "KI: Elon Musk befeuert Gerüchte um geknackte Verschlüsselung - T-Online",
-  "snippet_de": "KI-Sicherheit. Musk befeuert Gerüchte um geknackte Verschlüsselung. Von t-online, aj. Aktualisiert am 01.12.2026 - 07:16 UhrLesedauer: 4 Min. imago ...",
-  "published": "2026-12-01T07:27:27+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "0491b62f557852e7",
-  "stream": "wider",
-  "url": "https://www.t-online.de/digital/aktuelles/id_101549880/connect-netztest-2027-telekom-vorn-vodafone-o2-und-1-1-im-vergleich.html",
-  "source": "t-online.de",
-  "title_de": "connect-Netztest 2027: Telekom vorn, Vodafone, o2 und 1&1 im Vergleich - T-Online",
-  "snippet_de": "Im aktuellen Netztest des Magazins \"Chip\" liegt 1&1 vor o2. Mehr zum Thema. KI-Sicherheit: Musk befeuert Gerüchte um geknackte Verschlüsselung · Mehr ...",
-  "published": "2026-12-01T07:09:15+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "1dda3b399424f0c1",
-  "stream": "wider",
-  "url": "https://www.comdirect.de/inf/news/detail.html?ID_NEWS=1170318228",
-  "source": "comdirect.de",
-  "title_de": "IRW-News: ACCESS Newswire: iC Consult stellt mit der Ernennung eine.., 01.12.2026 - Comdirect",
-  "snippet_de": "... KI-Sicherheit, insbesondere bei der Sicherung von KI-Agenten. Carlo Gebhardt verfügt über mehr als 25 Jahre Erfahrung in den Bereichen IT und ...",
-  "published": "2026-12-01T06:41:09+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "693277e344e16ba7",
-  "stream": "wider",
-  "url": "https://www.nzz.ch/wissenschaft/es-fuehlt-sich-an-als-lebten-wir-in-einer-science-fiction-geschichte-sagt-der-informatiker-scott-aaronson-ueber-die-umwaelzung-der-mathematik-durch-ki-ld.10077823",
-  "source": "nzz.ch",
-  "title_de": "Scott Aaronson über KI-Durchbrüche: Cybersicherheit in Gefahr? - NZZ",
-  "snippet_de": "Er forschte zudem zwei Jahre lang zur KI-Sicherheit beim Chat-GPT-Entwickler Open AI. Optimieren Sie Ihre Browsereinstellungen. NZZ.ch benötigt ...",
-  "published": "2026-12-01T06:09:08+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "c6bf5c36fae86dc2",
-  "stream": "wider",
-  "url": "https://www.finanzen.net/nachricht/aktien/ausblick-netskope-a-informiert-ueber-die-juengsten-quartalsergebnisse-16094969",
-  "source": "finanzen.net",
-  "title_de": "Ausblick: Netskope A informiert über die jüngsten Quartalsergebnisse - Finanzen.net",
-  "snippet_de": "21.09.26 TraderFoxNetskope baut mit neuen Produkten seine Position im Bereich der KI-Sicherheit aus! mehr Netskope A News mehr Netskope A News · RSS ...",
-  "published": "2026-12-01T06:03:31+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "fbc3fcca55ee0d05",
-  "stream": "wider",
-  "url": "https://www.sueddeutsche.de/dossier/dossiers/digitalwende/2026-12-01-cyberstrategie-ex-us-cyberberater-fordert-messbare-ziele",
-  "source": "sueddeutsche.de",
-  "title_de": "Digitalwende: Cyberstrategie: Ex-US-Cyberberater fordert messbare Ziele | SZ Dossier",
-  "snippet_de": "Neben Diskussionen zu aktuellen europäischen Gesetzesvorhaben wird es auch einen Austausch zu KI-Sicherheit geben. Spektrum für Satellitendienste ...",
-  "published": "2026-12-01T05:29:06+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "7ab3ba57c3198f2d",
-  "stream": "wider",
-  "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/f5-aktie-jahresumsatz-steigt-2026-auf-3-4-milliarden-us-dollar/70570751",
-  "source": "ad-hoc-news.de",
-  "title_de": "F5-Aktie: Jahresumsatz steigt 2026 auf 3,4 Milliarden US-Dollar - ad-hoc-news.de",
-  "snippet_de": "Apps, APIs und KI-Sicherheit. Zum Portfolio gehören BIG-IP, NGINX und Distributed Cloud. F5 bietet dabei Hardware, Software, Abonnements, SaaS- und ...",
-  "published": "2026-12-01T04:41:02+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "b12c275e98950f5e",
-  "stream": "wider",
-  "url": "https://www.ad-hoc-news.de/wissenschaft/anthropic-verschiebt-neues-ki-modell-um-mindestens-sechs-wochen/70569856",
-  "source": "ad-hoc-news.de",
-  "title_de": "Anthropic verschiebt neues KI-Modell um mindestens sechs Wochen - ad-hoc-news.de",
-  "snippet_de": "Anthropic, KI-Sicherheit. Anthropic verschiebt neues KI-Modell um mindestens sechs Wochen. Veröffentlicht am: ...",
-  "published": "2026-12-01T03:51:15+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "b5ba86770317e91e",
-  "stream": "wider",
-  "url": "https://eu.36kr.com/de/p/4092442504167944",
-  "source": "eu.36kr.com",
-  "title_de": "Plötzliche Entwicklung: Anthropic zieht abrupt die Notbremse – Training des nächsten KI ...",
-  "snippet_de": "Könnte es sein, dass Darios eilige Veröffentlichung der Theorie zur Drosselung der KI-Sicherheit auch mit dieser Angelegenheit zusammenhängt? Die ...",
-  "published": "2026-12-01T01:58:26+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "1e1c37a3e507530a",
-  "stream": "wider",
-  "url": "https://www.trendmicro.com/de_de/about/newsroom/press-releases/2026/20261130-trendai-cybersicherheitsprognosen-fuer-2027-wenn-das-sicherheitsupdate-zum-risiko-wird.html",
-  "source": "trendmicro.com",
-  "title_de": "TrendAI™ Cybersicherheitsprognosen für 2027: Wenn das Sicherheitsupdate zum Risiko wird",
-  "snippet_de": "München, 30. November 2026 – TrendAI™, weltweit führender Anbieter von KI-Sicherheit und der Enterprise-Cybersecurity-Geschäftsbereich von Trend Micro ...",
-  "published": "2026-11-30T22:58:44+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "64b2590cef10a6ab",
-  "stream": "wider",
-  "url": "https://aktiencheck.de/artikel/palo-alto-networks-aktie-nasdaq100-gewinner-des-tages-2026-11-30",
-  "source": "aktiencheck.de",
-  "title_de": "Palo Alto Networks Aktie: Nasdaq100 Gewinner mit 10 Prozent Plus – die Cyber-Rally ist zurück",
-  "snippet_de": "... KI-SicherheitCrowdStrikePlattform. Palo Alto Networks Aktie: Nasdaq100 Gewinner mit 10 Prozent Plus – die Cyber-Rally ist zurück. aktiencheck.de ...",
-  "published": "2026-11-30T22:27:16+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "629b9d4f22cfe291",
-  "stream": "wider",
-  "url": "https://aktiencheck.de/artikel/crowdstrike-aktie-nasdaq100-gewinner-des-tages-2026-11-30",
-  "source": "aktiencheck.de",
-  "title_de": "CrowdStrike Aktie: Nasdaq100 Gewinner mit 8,3 Prozent – Kurs auf Rekordhoch vor den Zahlen?",
-  "snippet_de": "... KI-SicherheitFalconPalo Alto Networks. CrowdStrike Aktie: Nasdaq100 Gewinner mit 8,3 Prozent – Kurs auf Rekordhoch vor den Zahlen? aktiencheck.de ...",
-  "published": "2026-11-30T22:27:16+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "90ce1ad47400974c",
-  "stream": "wider",
-  "url": "https://aktiencheck.de/artikel/adobe-aktie-nasdaq100-verlierer-des-tages-2026-11-30",
-  "source": "aktiencheck.de",
-  "title_de": "Adobe Aktie: Nasdaq100 Verlierer mit 3,6 Prozent – Milliardenverlust durch einen einzigen Satz",
-  "snippet_de": "Ein Satz in einem langen Essay über KI-Sicherheit kostete die Softwarebranche Milliarden – und Adobe einen großen Teil davon. Anthropic-Chef Dario ...",
-  "published": "2026-11-30T22:08:14+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a9c550347b4ab16e",
-  "stream": "wider",
-  "url": "https://aktiencheck.de/artikel/autodesk-aktie-nasdaq100-verlierer-des-tages-2026-11-30",
-  "source": "aktiencheck.de",
-  "title_de": "Autodesk Aktie: Nasdaq100 Verlierer mit 4,1 Prozent – ersetzt die KI bald die Konstruktionssoftware?",
-  "snippet_de": "Ein einziger Punkt in einem langen Essay über KI-Sicherheit reichte, um die Softwarebranche erneut zu erschüttern. Anthropic-Chef Dario Amodei ...",
-  "published": "2026-11-30T22:07:56+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "5bbf745ddbdf4c96",
-  "stream": "wider",
-  "url": "https://informat.ro/de/international/burnham-warnt-davor-dass-ki-der-kontrolle-des-menschen-entgleiten-konnte-150647",
-  "source": "informat.ro",
-  "title_de": "Der britische Premierminister warnt, dass sich künstliche Intelligenz schneller entwickeln ...",
-  "snippet_de": "... KI-Sicherheit während seiner G20-Präsidentschaft, die für das kommende Jahr geplant ist, zu einer Priorität zu machen. Burnham strebt ein ...",
-  "published": "2026-11-30T17:02:23+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "ca976f5be1103167",
-  "stream": "wider",
-  "url": "https://aktiencheck.de/artikel/palo-alto-networks-aktie-sp500-gewinner-2026-11-30",
-  "source": "aktiencheck.de",
-  "title_de": "Palo Alto Networks-Aktie trotzt der Klage: Anleger setzen voll auf Wachstum | AktienCheck",
-  "snippet_de": "Applied Compute soll das Angebot rund um KI-Sicherheit stärken. 04. Erholung. Der Kursrückgang nach der Klage wird teilweise aufgeholt. Schutzschild ...",
-  "published": "2026-11-30T16:04:57+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "fbafc05343f2d12e",
-  "stream": "wider",
-  "url": "https://www.nordkurier.de/regional/parchim/eldenburg-luebz/eichen-im-stress-schleimfluss-zwingt-foerster-zu-drastischen-massnahmen-5049542",
-  "source": "nordkurier.de",
-  "title_de": "Eichen im Stress – Schleimfluss zwingt Förster zu drastischen Maßnahmen - Nordkurier.de",
-  "snippet_de": "„Der Klimawandel begünstigt das Absterben der Bäume“, so Witt und erklärt: „Der Regen verteilt sich nicht mehr gleichmäßig über das Jahr, weshalb ...",
-  "published": "2026-12-01T07:41:22+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "7f59d44d1af03d8d",
-  "stream": "wider",
-  "url": "https://www.futurezone.de/science/article766679/antarktis-meereis-faellt-auf-rekordtief-forscherin-nennt-tempo-verblueffend.html",
-  "source": "futurezone.de",
-  "title_de": "Antarktis-Eis fällt auf Rekordtief – Forscherin nennt Tempo \"verblüffend\" - Futurezone",
-  "snippet_de": "Antarktis: Abrupte Entwicklung beobachtet. Wie das Ministerium für Klimawandel, Energie, Umwelt und Wasser berichtet, lag die Meereisausdehnung Mitte ...",
-  "published": "2026-12-01T07:25:44+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a0fbe75f7e183a25",
-  "stream": "wider",
-  "url": "https://taz.de/Geplante-Kapitalrente/!6234621/",
-  "source": "taz.de",
-  "title_de": "Geplante Kapitalrente: Rente auf Kosten des Klimas? | taz.de",
-  "snippet_de": "Drei Wege, wie es mit dem Kampf gegen Erderwärmung weitergehen könnte. Von Pauline Ruprecht. 23.11.2026 · mehr zum Thema klimawandel.",
-  "published": "2026-12-01T06:26:30+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "50f2302fbb40a15a",
-  "stream": "wider",
-  "url": "https://www.vietnam.vn/de/ha-noi-day-nhanh-tien-do-di-doi-benh-vien-truong-dai-hoc-khoi-noi-do-tai-thiet-do-thi",
-  "source": "vietnam.vn",
-  "title_de": "Hanoi beschleunigt im Rahmen der Stadterneuerung die Verlagerung von Krankenhäusern ...",
-  "snippet_de": "... Klimawandel anpassbar ist; in die Entwicklung regionaler und ... Hanoi ...",
-  "published": "2026-12-01T05:08:53+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "943b0077e1a3ef85",
-  "stream": "wider",
-  "url": "https://www.heute.at/i/wohin-mit-dem-co-messer-zeigt-neue-wege-120287669/doc-1k8c3ioak4",
-  "source": "heute.at",
-  "title_de": "Eine zu hohe CO₂-Konzentration bringt unser Ökosystem aus dem Gleichgewicht und treibt ...",
-  "snippet_de": "... Klimawandel an. Foto: iStock/Dirk Hoffmann. Eine zu hohe CO₂-Konzentration bringt unser Ökosystem aus dem Gleichgewicht und treibt den Klimawandel.",
-  "published": "2026-12-01T03:03:55+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "8b5c9f0ca07e3d26",
-  "stream": "wider",
-  "url": "https://www.ndr.de/nachrichten/schleswig-holstein/so-ist-der-zustand-der-waelder-in-schleswig-holstein,waldzustand-114.html",
-  "source": "ndr.de",
-  "title_de": "So ist der Zustand der Wälder in Schleswig-Holstein | ndr.de",
-  "snippet_de": "Das geht aus dem Waldzustandsbericht hervor. Trotzdem bleibt der Klimawandel eine Herausforderung. Das Land setzt auf klimaangepasste Mischwälder. von ...",
-  "published": "2026-11-30T18:44:30+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "83861275a7ffe4e8",
-  "stream": "wider",
-  "url": "https://taz.de/Einigung-bei-Energiegesetzen/!6234728/",
-  "source": "taz.de",
-  "title_de": "Einigung bei Energiegesetzen: Förderung von kleinen Solaranlagen bleibt noch für 5 Jahre",
-  "snippet_de": "... Klimawandel; Einigung bei Energiegesetzen: Förderung von kleinen Solaranlagen bleibt noch für 5 Jahre. 8897211 6234728. Einigung bei Energiegesetzen ...",
-  "published": "2026-11-30T17:46:46+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "f74d49d1e0a228bb",
-  "stream": "wider",
-  "url": "https://www.pfefferminzia.de/gewerbe/wie-man-moderne-gewerbegebaeude-richtig-versichert/",
-  "source": "pfefferminzia.de",
-  "title_de": "Wie man moderne Gewerbegebäude richtig versichert - Pfefferminzia",
-  "snippet_de": "Ein Schub an neuer Technik sorgt für neue, viel höhere Werte und neue Risiken. Und dann ist da auch noch der Klimawandel, den man lieber nicht ...",
-  "published": "2026-11-30T16:48:36+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "1eb0f6f9c7512615",
-  "stream": "wider",
-  "url": "https://www.vinaria.at/magazin/artikeldetailseite/wachauer-winzer-planen-zukunft-mit-hilfe-der-wissenschaft",
-  "source": "vinaria.at",
-  "title_de": "Wachauer Winzer planen Zukunft mit Hilfe der Wissenschaft - Vinaria",
-  "snippet_de": "Der Weinanbau in der Wachau mit seinen berühmten Steinterrassen zählt zum Weltkulturerbe der UNESCO. Doch der menschengemachte Klimawandel setzt ...",
-  "published": "2026-11-30T16:19:42+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "6365dedefb2e777f",
-  "stream": "wider",
-  "url": "https://www.badische-zeitung.de/in-weil-am-rhein-ging-es-um-die-anpassung-von-baeumen-an-den-klimawandel",
-  "source": "badische-zeitung.de",
-  "title_de": "In Weil am Rhein ging es um die Anpassung von Bäumen an den Klimawandel - Badische Zeitung",
-  "snippet_de": "Die heimischen Wälder und Stadtbäume im Klimawandel standen kürzlich beim \"Tag des Baumes 2026\" im Mittelpunkt. Mit Herausforderungen und ...",
-  "published": "2026-11-30T15:36:09+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "aae2b46e7a1b6bbb",
-  "stream": "wider",
-  "url": "https://rp-online.de/politik/deutschland/wahl-in-spanien-europa-verliert-die-kraft-zur-problemloesung_aid-159229209",
-  "source": "rp-online.de",
-  "title_de": "Wahl in Spanien: Europa verliert die Kraft zur Problemlösung - RP Online",
-  "snippet_de": "Migration, Kriege und Klimawandel verlangen gemeinsame Antworten. Ob Europa sie findet, wenn ein großes Land sich aufs Nationale besinnt, ...",
-  "published": "2026-11-30T15:15:43+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "8b3d0a090b581ea6",
-  "stream": "wider",
-  "url": "https://www.nw.de/lokal/kreis_hoexter/hoexter/24473592_Wasserkrise-an-der-Weser-im-Kreis-Hoexter-Edersee-als-Zankapfel.html",
-  "source": "nw.de",
-  "title_de": "Wasserkrise an der Weser im Kreis Höxter: Edersee als Zankapfel | nw.de",
-  "snippet_de": "Der Klimawandel verschärft den Konflikt zwischen Schifffahrtsinteressen und Tourismus. Die Anrainerkommunen fordern eine grundsätzliche ...",
-  "published": "2026-11-30T14:42:30+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "17c6c5e1efddf348",
-  "stream": "wider",
-  "url": "https://www.boyens-medien.de/artikelansicht/kiel-schleswig-holsteins-waelder-bleiben-stabil-doch-erste-warnsignale-nehmen-zu-132622.html",
-  "source": "boyens-medien.de",
-  "title_de": "Schleswig-Holsteins Wälder bleiben stabil – doch erste Warnsignale nehmen zu",
-  "snippet_de": "Nur wenige Bäume sind in Schleswig-Holstein abgestorben. Doch der Anteil stark geschädigter Bäume steigt leicht. Klimawandel, Trockenheit und Hitze ...",
-  "published": "2026-11-30T14:29:33+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "6bdf52b196b53663",
-  "stream": "wider",
-  "url": "https://www.vinetur.com/de/20261130112195/solar-panels-slow-riesling-ripening-in-a-german-vineyard-trial.html",
-  "source": "vinetur.com",
-  "title_de": "Solarpaneele verzögern Riesling-Reife in deutschem Weinbergversuch - Vinetur",
-  "snippet_de": "... Klimawandel die Reifung in einigen der bekanntesten Weinbergen Europas beschleunigt. Eine am 29. November veröffentlichte dreijährige Studie ergab ...",
-  "published": "2026-11-30T14:23:23+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "608f6ab03a0669d7",
-  "stream": "wider",
-  "url": "https://www.nachrichten.at/meine-welt/kindernachrichten/entdecken/tiere/winterkleid-ohne-schnee-oje;art217802,4238495",
-  "source": "nachrichten.at",
-  "title_de": "Der Klimawandel stört die Tarnung: Winterkleid ohne Schnee? Oje! | Nachrichten.at",
-  "snippet_de": "Warum der Klimawandel ihre Tarnung durcheinanderbringt. Im Winter schlüpfen manche Tiere in ein ganz besonderes Outfit: Hermelin und Schneehase ...",
-  "published": "2026-11-30T14:08:03+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "dfe8186e6141db49",
-  "stream": "wider",
-  "url": "https://www.europarl.europa.eu/topics/de/article/20180305STO99003/klimaneutralitat-ziele-und-massnahmen-der-eu",
-  "source": "europarl.europa.eu",
-  "title_de": "Klimaneutralität – Ziele und Maßnahmen der EU | Themen | Europäisches Parlament",
-  "snippet_de": "Dieser internationale Vertrag verpflichtet die Unterzeichnerstaaten dazu, den Klimawandel ... Bis 2050 will die EU vollständig klimaneutral werden. Die ...",
-  "published": "2026-11-30T14:05:11+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "0cfbc10d0d3475ca",
-  "stream": "wider",
-  "url": "https://www.npla.de/thema/umwelt-wirtschaft/bereits-30-todesfaelle-durch-regen-in-sao-paulo/",
-  "source": "npla.de",
-  "title_de": "Brasilien: Bereits 30 Todesfälle durch Regen in São Paulo - NPLA",
-  "snippet_de": "... Klimawandel hat. Lösungen dafür stehen nicht im Fokus“, erklärte sie. Diese Einschätzung steht im Gegensatz zu den Äußerungen des Bürgermeisters ...",
-  "published": "2026-11-30T12:14:27+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "33e33bf701691ec3",
-  "stream": "wider",
-  "url": "https://www.focus.de/earth/umwelt/sie-ueberstand-napoleon-und-die-nazis-klimawandel-bringt-britische-festung-nach-500-jahren-zu-fall_2627f3ba-785e-4da8-879a-58c05caeaddf.html",
-  "source": "focus.de",
-  "title_de": "Sie überstand Napoleon und die Nazis: Klimawandel bringt britische Festung nach 500 ...",
-  "snippet_de": "Jetzt ist die von Heinrich VIII. erbaute Festung in Gefahr. Der Gegner heißt Klimawandel – und damit ist sie längst kein Einzelfall. x.",
-  "published": "2026-11-30T12:00:58+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "07f3c4161c17ca3a",
-  "stream": "wider",
-  "url": "https://www.op-online.de/offenbach/klima-psyche-hitzewelle-offenbach-medizin-94614539.html",
-  "source": "op-online.de",
-  "title_de": "„Thermostat funktioniert anders“ – Psychisch kranke Menschen leiden besonders unter Klimawandel",
-  "snippet_de": "Gehören auch Menschen mit psychischen Erkrankungen zu der Gruppe, die besonders unter dem Klimawandel leidet? Das Schicksal von Michael lässt sich ...",
-  "published": "2026-11-30T10:23:08+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "b6376341c648ff75",
-  "stream": "wider",
-  "url": "https://www.mdr.de/wissen/umwelt-klima/klimawandel-forschung-tropos-leipzig,feinstaub-wolken-spurengase-kalibrierlabore-100.html",
-  "source": "mdr.de",
-  "title_de": "Actris: Neues Netzwerk liefert bessere Daten zur Klimawirkung von Wolken | mdr.de",
-  "snippet_de": "Und Wolken haben einen großen Einfluss auf das Klima. Das Problem ist nur: Wie genau die Wechselwirkungen sind und was das für den Klimawandel ...",
-  "published": "2026-11-30T10:01:13+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "c3d2282e972170ce",
-  "stream": "wider",
-  "url": "https://www.duh.de/presse/pressemitteilungen/pressemitteilung/eu-will-klimaschaedliche-verbrennerautos-als-emissionsfrei-einstufen-deutsche-umwelthilfe-kritisiert/",
-  "source": "duh.de",
-  "title_de": "Deutsche Umwelthilfe kritisiert absurden Etikettenschwindel mit VEEF-Fahrzeugkategorie",
-  "snippet_de": "... Ernährungssicherheit. Jürgen Resch, Bundesgeschäftsführer der DUH: „Mit der neuen VEEF-Fahrzeugkategorie sollen normale Verbrennerautos per Gesetz ...",
-  "published": "2026-11-30T23:09:52+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Food security (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "93dcaa3a261fd31e",
-  "stream": "wider",
-  "url": "https://www.saba.ye/de/news3847638.htm",
-  "source": "saba.ye",
-  "title_de": "Landwirtschaftsministerium verurteilt die Anvisierung des Viehbestandes in Saada durch ...",
-  "snippet_de": "... Ernährungssicherheit und der ländlichen Wirtschaft darstellt, und dem ... Ernährungssicherheit und des Eigentums der Bürger wahrzunehmen. Es ...",
-  "published": "2026-11-30T19:29:08+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Food security (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "66e2bdda733ff519",
-  "stream": "wider",
-  "url": "https://www.oekolandbau.de/aktuelles/nachrichten/detailansicht/krisenfeste-lebensmittelversorgung-kick-off-fuer-forschungsverbund-foodbase/",
-  "source": "oekolandbau.de",
-  "title_de": "Krisenfeste Lebensmittelversorgung: Kick-off für Forschungsverbund FoodBase",
-  "snippet_de": "Ernährungssicherheit ist Teil unserer nationalen Sicherheit. Unsere heimische Landwirtschaft ist dafür unverzichtbar. Wir müssen heute Vorsorge ...",
-  "published": "2026-11-30T08:08:32+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Food security (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "32159b71c67fb5f5",
-  "stream": "wider",
-  "url": "https://wetterau.news/hessen/197-hessen/35488-landeskirchen-er%C3%B6ffnen-68-spendenaktion-von-brot-f%C3%BCr-die-welt.html",
-  "source": "wetterau.news",
-  "title_de": "Landeskirchen eröffnen 68. Spendenaktion von Brot für die Welt - Wetterau.News",
-  "snippet_de": "Hilfsprojekt: Mehr als 4.000 Menschen in Simbabwe profitieren von Maßnahmen zur Verbesserung der Wasserversorgung und Ernährungssicherheit.",
-  "published": "2026-11-30T00:59:55+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Food security (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a777101acc45b39a",
-  "stream": "wider",
-  "url": "https://www.schwaebische-post.de/welt/politik/putin-news-der-woche-warnung-vor-russischer-weltraum-waffe-zr-94614341.html",
-  "source": "schwaebische-post.de",
-  "title_de": "Putin-News der Woche: Warnung vor russischer Weltraum-Waffe - Schwäbische Post",
-  "snippet_de": "Das Video fasst neue Warnungen vor einer möglichen russischen Atomwaffe im All, Berichte über hohe Verluste im Ukraine-Krieg und den wachsenden ...",
-  "published": "2026-11-30T08:38:35+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Nuclear weapon (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "e97703bf7fbe75e7",
-  "stream": "wider",
-  "url": "https://www.ndr.de/kultur/buch/tipps/aids-chronik-einer-pandemie-axel-schock-beleuchtet-geschichte-der-krankheit,weltaidstag-108.html",
-  "source": "ndr.de",
-  "title_de": "\"Aids. Chronik einer Pandemie\": Axel Schock beleuchtet Geschichte der Krankheit | ndr.de",
-  "snippet_de": "Ein neues Buch des Journalisten Axel Schock erzählt nun die Geschichte der Pandemie. von Daniel Kaiser. Der Schrecken geht um: Anfang der 80er-Jahre ...",
-  "published": "2026-12-01T07:29:12+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "92b878a42ed6d86c",
-  "stream": "wider",
-  "url": "https://www.businessinsider.de/wirtschaft/gen-z-ist-kauffreudig-boomer-sparen-deutschlands-konsum-kluft-wird-immer-groesser/dw0t57w/",
-  "source": "businessinsider.de",
-  "title_de": "Gen Z ist kauffreudig, Boomer sparen – Deutschlands rätselhafte Konsum-Kluft wird immer größer",
-  "snippet_de": "Die meisten haben während oder nach der Corona-Pandemie begonnen, zu investieren – und seither sind die Kurse rasant gestiegen. Untermauert wird ...",
-  "published": "2026-11-30T21:50:38+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "8df4253723a41ee6",
-  "stream": "wider",
-  "url": "https://www.krone.at/4396517",
-  "source": "krone.at",
-  "title_de": "Nach BGH-Urteil - Deutschland: Bund haftet für Corona-Impfschäden | krone.at",
-  "snippet_de": "Für Impfschäden aufgrund eines Behandlungsfehlers während der Corona-Pandemie muss in Deutschland der Bund haften. Zu diesem richtungsweisenden .",
-  "published": "2026-11-30T18:25:29+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "15d7184ec3b2be53",
-  "stream": "wider",
-  "url": "https://bnn.de/nachrichten/baden-wuerttemberg/so-bekommt-man-die-corona-hilfen-zurueck",
-  "source": "bnn.de",
-  "title_de": "So bekommt man die Corona-Hilfen zurück - BNN",
-  "snippet_de": "Pandemie und Bürokratie. So bekommt man die Corona-Hilfen zurück. Wer widerrechtlich Corona-Hilfen zurückzahlen musste, kann nun einen Antrag auf ...",
-  "published": "2026-11-30T18:20:44+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "3621aedda458470f",
-  "stream": "wider",
-  "url": "https://www.faz.net/aktuell/politik/inland/lehren-aus-corona-der-rechtstaat-hat-nicht-versagt-201731231.html",
-  "source": "faz.net",
-  "title_de": "Lehren aus Corona: Der Rechtstaat hat nicht versagt - FAZ",
-  "snippet_de": "Während der Pandemie ist aus heutiger Sicht manches schiefgelaufen. Aber der Rechtsstaat insgesamt hat keineswegs versagt.",
-  "published": "2026-11-30T18:01:24+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "9b273963ccf4f3c5",
-  "stream": "wider",
-  "url": "https://web.de/magazine/politik/inland/bgh-urteil-sorgt-klarheit-corona-impfschaeden-42999430",
-  "source": "web.de",
-  "title_de": "BGH-Urteil sorgt für Klarheit bei Corona-Impfschäden | WEB.DE",
-  "snippet_de": "Der Bund beauftragte die Ärzte in der Pandemie ... \"Die Schutzimpfungen waren ein zentrales Mittel zur Bewältigung der Corona-Pandemie\", erläuterte der ...",
-  "published": "2026-11-30T17:49:04+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "7072d7f252e91ef9",
-  "stream": "wider",
-  "url": "https://www.tagesschau.de/inland/gesellschaft/bgh-impfschaeden-haftung-100.html",
-  "source": "tagesschau.de",
-  "title_de": "Warum der Bund für Corona-Impfschäden haftet | tagesschau.de",
-  "snippet_de": "Vor rund einem Jahr entschied der Bundesgerichtshof: Wenn Ärzte während der Pandemie Fehler bei der Corona-Impfung gemacht haben, haftet der Staat ...",
-  "published": "2026-11-30T17:40:58+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "21350dbcd03cab22",
-  "stream": "wider",
-  "url": "https://www.g4media.ro/exclusiv-cine-se-ascunde-in-spatele-ortodoxinfo-ro-platforma-suveranista-blocata-in-pandemie-de-autoritati-pentru-dezinformare-solicita-donatii-prin-conturile-unei-asociatii-care-are-mentionata-doa.html",
-  "source": "g4media.ro",
-  "title_de": "EXCLUSIV. Cine se ascunde în spatele ortodoxinfo.ro, platformă suveranistă blocată în ... - G4Media",
-  "snippet_de": "... pandemie de autorități pentru dezinformare. Solicită donații prin conturile unei asociații care are menționată doar denumirea abreviată: ”SMI-B ...",
-  "published": "2026-11-30T17:39:41+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "8504c6d4571d86ad",
-  "stream": "wider",
-  "url": "https://www.morgenpost.de/ratgeber-wissen/article413776278/corona-pandemie-liess-der-stress-eine-generation-schneller-altern.html",
-  "source": "morgenpost.de",
-  "title_de": "Corona-Lockdown: Alterten Jugendliche durch den Pandemiestress schneller?",
-  "snippet_de": "Die Corona-Pandemie könnte Jugendliche biologisch stärker belastet haben als andere Altersgruppen. Eine DNA-Analyse liefert Indizien.",
-  "published": "2026-11-30T17:31:07+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "ba1655eaf20c9ea6",
-  "stream": "wider",
-  "url": "https://www.sueddeutsche.de/politik/corona-impfung-bundesgerichtshof-haftung-impfschaeden-li.3588543",
-  "source": "sueddeutsche.de",
-  "title_de": "Bund haftet für Schäden nach fehlerhafter Corona-Impfung - Politik - SZ.de",
-  "snippet_de": "„Die jungen Menschen haben in der Pandemie gelitten, aber 70 Prozent haben sich danach wieder erholt.“ Es gibt keine „Generation Corona“, zeigt eine ...",
-  "published": "2026-11-30T17:03:38+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a75c118a673ab827",
-  "stream": "wider",
-  "url": "https://www.nachrichtenleicht.de/corona-impfungen-fehler-100.html",
-  "source": "nachrichtenleicht.de",
-  "title_de": "Wegen Fehler bei Corona-Impfung können Menschen den Staat verklagen",
-  "snippet_de": "Vor sieben Jahren ist die Corona-Pandemie ausgebrochen. Bei den Impfungen gegen das Corona-Virus sind auch Fehler passiert.",
-  "published": "2026-11-30T16:16:16+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "cdaa7fb96cc1e063",
-  "stream": "wider",
-  "url": "https://www.zeit.de/politik/deutschland/2026-11/bgh-impfschaeden-corona-pandemie-haftung-bund-arzt",
-  "source": "zeit.de",
-  "title_de": "Bundesgerichtshof: Bund haftet für Behandlungsfehler bei Impfungen gegen Coronavirus",
-  "snippet_de": "BGH Impfschäden Corona Pandemie Haftung Bund Arzt. Für ... Der Kläger ließ sich während der Pandemie von seinem Hausarzt gegen Corona impfen.",
-  "published": "2026-11-30T16:02:19+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a5f0576e9fc9f214",
-  "stream": "wider",
-  "url": "https://www.blesk.cz/galerie/zpravy-domaci/1319257/rok-od-konce-pandemie-covidu-19-ktera-zabila-miliony-lidi-chysta-se-nova-umluva-ma-napravit-nedostatky?foto=8",
-  "source": "blesk.cz",
-  "title_de": "Rok od konce pandemie covidu-19, která zabila miliony lidí: Chystá se nová úmluva! Má ...",
-  "snippet_de": "Rok od konce pandemie covidu-19, která zabila miliony lidí: Chystá se nová úmluva! Má napravit nedostatky.",
-  "published": "2026-11-30T15:58:58+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "60e695846c295cac",
-  "stream": "wider",
-  "url": "https://www.stern.de/gesundheit/fehler-bei-corona-impfung--bund-haftet-fuer-impfschaeden-38630678.html",
-  "source": "stern.de",
-  "title_de": "Fehler bei Corona-Impfung: Bund haftet für Impfschäden | STERN.de",
-  "snippet_de": "Denn der Bund beauftragte die Ärzte in der Pandemie direkt mit den Impfungen gegen Corona. (Az. III ZR 101/26). Es ging um einen Fall aus Baden ...",
-  "published": "2026-11-30T15:51:52+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "876f00ff77f03116",
-  "stream": "wider",
-  "url": "https://www.derstandard.at/story/3000000351681/sieben-jahre-nach-start-der-covid-pandemie-fehlt-weiter-ein-neues-epidemiegesetz",
-  "source": "derstandard.at",
-  "title_de": "Sieben Jahre nach Start der Covid-Pandemie fehlt weiter ein neues Epidemiegesetz",
-  "snippet_de": "Als Anfang 2020 die Covid-19-Pandemie über das Land hereinbrach, musste es ganz schnell gehen. Die Koalition kam zum Schluss, dass das ...",
-  "published": "2026-11-30T15:41:21+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "94bbda496e1b9680",
-  "stream": "wider",
-  "url": "https://www.zdfheute.de/politik/deutschland/corona-impffehler-impfung-schaeden-haftung-bgh-100.html",
-  "source": "zdfheute.de",
-  "title_de": "Corona-Impfungen: BGH entscheidet über Haftung - ZDFheute",
-  "snippet_de": "Millionen Menschen wurden während der Corona-Pandemie in Deutschland gegen das Virus geimpft. Wer haftet, wenn es dabei zu Fehlern kam?",
-  "published": "2026-11-30T15:16:02+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "b36a97839690efef",
-  "stream": "wider",
-  "url": "https://www.swr.de/swraktuell-radio/corona-impfung-bund-haftet-impfschaeden-behandlungsfehlern-zeneca-biontech-pfizer-arzt-pandemie-schmerzensgeld-schadenersatz-100.html",
-  "source": "swr.de",
-  "title_de": "Corona-Impfung: Bund haftet für Impfschäden nach Behandlungsfehlern - SWR",
-  "snippet_de": "Für alle, die davon ausgehen, aus der Pandemie einen Impfschaden davongetragen zu haben, gab es heute ein wichtiges BGH-Urteil. Mehr dazu.",
-  "published": "2026-11-30T15:14:04+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "4d91bc67cdc84a3e",
-  "stream": "wider",
-  "url": "https://www.br.de/nachrichten/deutschland-welt/bgh-urteil-bund-ist-fuer-corona-impfungen-verantwortlich,VcSuX6F",
-  "source": "br.de",
-  "title_de": "BGH-Urteil: Bund ist für Corona-Impfungen verantwortlich - Bayerischer Rundfunk",
-  "snippet_de": "Dieses Urteil kippte der BGH nun. Er befand, dass den Bund die Verantwortlichkeit trifft, wenn ein Arzt bei einer Corona-Impfung während der Pandemie ...",
-  "published": "2026-11-30T15:06:32+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "16ca9a6beae5475d",
-  "stream": "wider",
-  "url": "https://aarau24.ch/articles/422536-aargau-500-verfahren-wegen-covid-betrugs-von-46-millionen-franken",
-  "source": "aarau24.ch",
-  "title_de": "Aargau: 500 Verfahren wegen Covid-Betrugs von 46 Millionen Franken | Kanton - Aarau24",
-  "snippet_de": "Während der Covid-19-Pandemie hatte der Bund Unternehmen im Rahmen verschiedener Unterstützungsmassnahmen wie staatlich verbürgte Covid-19-Kredite ...",
-  "published": "2026-11-30T15:04:43+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "abee2c7bf536a6b1",
-  "stream": "wider",
-  "url": "https://www.br.de/nachrichten/meldung/bund-haftet-fuer-impfschaeden%2C30082c8c8",
-  "source": "br.de",
-  "title_de": "Bund haftet für Impfschäden | BR24",
-  "snippet_de": "Der Bund beauftragte die Ärzte in der Pandemie direkt mit den Impfungen gegen Corona, so die Richter. Dass die Ärzte selbst nicht haften, hatte ...",
-  "published": "2026-11-30T15:00:53+00:00",
-  "first_seen": "2026-12-01T10:03:28+00:00",
-  "alerts": [
-   "Pandemic (German)"
   ],
   "headline_en": null,
   "summary_en": null,
