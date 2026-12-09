@@ -1,5 +1,59 @@
 [
  {
+  "id": "6d6bdd4137bd4a3a",
+  "stream": "core",
+  "url": "https://ms-aktuell.de/welt/brand-lichtenau-blankenrode-fuenf-verletzte/",
+  "source": "ms-aktuell.de",
+  "title_de": "Fünf Verletzte bei Brand in Monteurunterkunft in Lichtenau-Blankenrode - Münster Aktuell",
+  "snippet_de": "Das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe weist ausdrücklich auf die Risiken von Mehrfachsteckdosen hin. Werden diese über ihre ...",
+  "published": "2026-12-09T06:29:28+00:00",
+  "first_seen": "2026-12-09T07:43:43+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "396454eb69e23507",
+  "stream": "core",
+  "url": "https://www.handelsblatt.com/audio/wie-sicher-sind-wir-podcast/wie-sicher-sind-wir-wie-bereiten-wir-uns-auf-den-ernstfall-vor/100276182.html",
+  "source": "handelsblatt.com",
+  "title_de": "Wie sicher sind wir?: Wie bereiten wir uns auf den Ernstfall vor? - Handelsblatt",
+  "snippet_de": "... Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK). Dabei geht das Thema Krisenvorsorge noch viel weiter: Einerseits stehe ...",
+  "published": "2026-12-09T06:02:12+00:00",
+  "first_seen": "2026-12-09T07:43:43+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f0d5e08f69a17aab",
+  "stream": "core",
+  "url": "https://www.tagesspiegel.de/podcasts/wenn-deutschland-angegriffen-wird-wie-konnen-wir-uns-vorbereiten-16382558.html",
+  "source": "tagesspiegel.de",
+  "title_de": "Wenn Deutschland angegriffen wird: Wie können wir uns vorbereiten? - Tagesspiegel",
+  "snippet_de": "... Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK). Dabei geht das Thema Krisenvorsorge noch viel weiter: Auf der einen Seite stehe ...",
+  "published": "2026-12-09T05:30:11+00:00",
+  "first_seen": "2026-12-09T07:43:43+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "3d5bac32d1bfeaec",
   "stream": "core",
   "url": "https://www.zvei.org/themen/digitalisierung?showPage=3220124&cHash=21ad7c67134c676cc556930016bf200a",
