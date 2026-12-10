@@ -1,5 +1,401 @@
 [
  {
+  "id": "95c67d61c95b9d15",
+  "stream": "core",
+  "url": "https://www.nau.ch/ort/thun/thun-einstellhallen-sollen-bei-drohnenangriffen-schutz-bieten-67213939",
+  "source": "nau.ch",
+  "title_de": "Thun: Einstellhallen sollen bei Drohnenangriffen Schutz bieten | Nau.ch",
+  "snippet_de": "Für die Stadt und Agglomeration Bern beabsichtigen der Kanton Bern und das Bundesamt für Bevölkerungsschutz (BABS) eine gemeinsame Planung, um ...",
+  "published": "2026-12-10T09:51:35+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e704104f71ae1805",
+  "stream": "core",
+  "url": "https://blaulichtmyk.de/unfall-auf-der-a57-bei-alpen-zwei-verletzte-nach-kollision-zweier-pkw/",
+  "source": "blaulichtmyk.de",
+  "title_de": "Unfall auf der A57 bei Alpen: Zwei Verletzte nach Kollision zweier Pkw - Blaulicht-Report",
+  "snippet_de": "Weitere Informationen zum Umgang mit Gefahrstoffen bietet das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK). Redaktioneller Hinweis ...",
+  "published": "2026-12-10T08:36:26+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "7ac94061959448a9",
+  "stream": "core",
+  "url": "https://www.zeit.de/wirtschaft/2026-12/online-banking-sicherheit-verschluesselung-kuenstliche-intelligenz",
+  "source": "zeit.de",
+  "title_de": "Onlinebanking: Kann eine KI jetzt mein Konto plündern? | DIE ZEIT",
+  "snippet_de": "Ein bisschen Bargeld zu Hause ist trotzdem sinnvoll, dazu rät auch das Bundesamt für Bevölkerungsschutz. Ach. Wir wollten doch das Bargeld ...",
+  "published": "2026-12-10T08:32:12+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "2c203bc5455bd871",
+  "stream": "core",
+  "url": "https://www.reservistenverband.de/magazin-die-reserve/gastbeitrag-resilienz-braucht-vermittler/",
+  "source": "reservistenverband.de",
+  "title_de": "Gastbeitrag: Resilienz braucht Vermittler - Reservistenverband",
+  "snippet_de": "Die Antworten führen direkt zu den zuständigen öffentlichen Stellen, etwa zum Bundesamt für Bevölkerungsschutz und Katastrophenhilfe, zu ...",
+  "published": "2026-12-10T07:03:48+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1e9750aabd614714",
+  "stream": "wider",
+  "url": "https://www.kamcity.com/namnews/uk-and-ireland/manufacturers/uk-food-exports-hit-record-low-as-industry-warns-over-food-security/",
+  "source": "kamcity.com",
+  "title_de": "UK Food Exports Hit Record Low As Industry Warns Over Food Security - KamCity",
+  "snippet_de": "The UK now imports £443 more in food and drink than it exports per capita, compared with deficits of £210 in Germany and £269 in Japan. Karen ...",
+  "published": "2026-12-10T11:01:56+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "Germany and food security (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "d93341fcce3e529b",
+  "stream": "wider",
+  "url": "https://www.euronews.com/2026/12/10/qatar-and-the-netherlands-sign-defence-mediation-and-food-security-agreements-during-royal",
+  "source": "euronews.com",
+  "title_de": "Qatar and the Netherlands sign defence, mediation and food security agreements during ...",
+  "snippet_de": "Qatar and the Netherlands sign defence, mediation and food security agreements during royal state visit ... Germany to buy 400 Patriot missiles worth € ...",
+  "published": "2026-12-10T10:30:05+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "Germany and food security (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "0316106192182c84",
+  "stream": "wider",
+  "url": "https://www.cleanenergywire.org/news/preview-2027-ev-shift-gathering-pace-still-fragile-without-stable-rules-icct",
+  "source": "cleanenergywire.org",
+  "title_de": "Preview 2027-EV shift is gathering pace but still fragile without stable rules - ICCT",
+  "snippet_de": "... climate change effects, what do you expect for the shift to clean mobility in 2027, and how should Europe (and Germany in particular) prepare?",
+  "published": "2026-12-10T08:58:29+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "610609b50df03c60",
+  "stream": "wider",
+  "url": "https://www.miragenews.com/europe-continues-warming-despite-weaker-1791470/",
+  "source": "miragenews.com",
+  "title_de": "Europe Continues Warming Despite Weaker Atlantic Current | Mirage News",
+  "snippet_de": "Tags: Europe , university , Earth , Germany , climate change , Britain , global warming , european , Central , Eastern , Africa , Switzerland ...",
+  "published": "2026-12-10T05:53:45+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "9eb2f40f44044e3b",
+  "stream": "wider",
+  "url": "https://www.spiegel.de/wissenschaft/klimawandel-november-ueberschreitet-weltweit-erstmals-zwei-grad-marke-a-5659c9b5-9597-4c70-957c-111354e150de",
+  "source": "spiegel.de",
+  "title_de": "Klimawandel: November überschreitet weltweit erstmals Zwei-Grad-Marke - DER SPIEGEL",
+  "snippet_de": "Klimawandel: November überschreitet weltweit erstmals Zwei-Grad-Marke ... Forscher und Klimaschützer befürchten deshalb, dass zu wenig gegen den ...",
+  "published": "2026-12-10T11:10:31+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "9ede0e53ee0db405",
+  "stream": "wider",
+  "url": "https://www.sn.at/panorama/klimawandel/weltweit-mehr-als-zwei-grad-waermer-november-brach-rekorde-art-688502",
+  "source": "sn.at",
+  "title_de": "Weltweit mehr als zwei Grad wärmer: November brach Rekorde - SN.at",
+  "snippet_de": "Menschengemachter Klimawandel und Phänomen El Niño. \"Der vergangene Monat bietet einen eindringlichen Vorgeschmack darauf, wohin sich unser Klima ...",
+  "published": "2026-12-10T09:35:45+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "65df3a7a9b7c0fc8",
+  "stream": "wider",
+  "url": "https://www.youtube.com/shorts/KT7IoqVRY2w",
+  "source": "youtube.com",
+  "title_de": "Klimawandel: November bricht alle Temperaturrekorde - YouTube",
+  "snippet_de": "Klimawandel: November bricht alle Temperaturrekorde ... This content isn't available. Skip video.",
+  "published": "2026-12-10T09:27:09+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f007b12bc20d38b1",
+  "stream": "wider",
+  "url": "https://www.evangelisch.de/inhalte/261872/10-12-2026/klimakrise-november-mehr-als-zwei-grad-ueber-vorindustriellem-niveau",
+  "source": "evangelisch.de",
+  "title_de": "Klimakrise: November mehr als zwei Grad über vorindustriellem Niveau | evangelisch.de",
+  "snippet_de": "Die globalen Durchschnittstemperaturen erhöhen sich durch den Klimawandel dauerhaft. Für eine zusätzliche Aufheizung sorgt derzeit laut den Copernicus ...",
+  "published": "2026-12-10T09:14:02+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "0ac9ec79ae84c7ce",
+  "stream": "wider",
+  "url": "https://www.youtube.com/watch?v=Ic1aO80XDOA",
+  "source": "youtube.com",
+  "title_de": "Klimawandel: November bricht alle Temperatur-Rekorde - YouTube",
+  "snippet_de": "... klimawandel Ihr wollt nichts verpassen? Abonniert unseren YouTube ... Klimawandel: November bricht alle Temperatur-Rekorde. @stuttgarter ...",
+  "published": "2026-12-10T08:57:48+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8a64682cbf53c0ef",
+  "stream": "wider",
+  "url": "https://www.br.de/nachrichten/meldung/klimawandel-veraendert-urlaubsplanung-der-deutschen%2C30083131d",
+  "source": "br.de",
+  "title_de": "Klimawandel verändert Urlaubsplanung der Deutschen | BR24",
+  "snippet_de": "Kempten: Der Klimawandel hat Einfluss darauf, wie die Deutschen Urlaub machen. Einer neuen repräsentativen Studie des Bayerischen Zentrums für ...",
+  "published": "2026-12-10T08:48:48+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "7c4ff47833fa72e0",
+  "stream": "wider",
+  "url": "https://taz.de/Weltweite-Durchschnittstemperatur/!6237537/",
+  "source": "taz.de",
+  "title_de": "Weltweite Durchschnittstemperatur: November erstmals über 2-Grad-Marke | taz.de",
+  "snippet_de": "... Klimawandel; Weltweite Durchschnittstemperatur: November erstmals über 2-Grad-Marke. 8917716 6237537. Weltweite Durchschnittstemperatur: November ...",
+  "published": "2026-12-10T08:32:36+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "2cc5f81ef36bc2ee",
+  "stream": "wider",
+  "url": "https://www.krone.at/4408122",
+  "source": "krone.at",
+  "title_de": "Düsterer Ausblick - Mehr als zwei Grad wärmer: November brach Rekorde | krone.at",
+  "snippet_de": "Klimawandel und Phänomen El Niño Laut Copernicus ist der Monatsrekord sowohl auf den menschengemachten Klimawandel zurückzuführen als auch auf ...",
+  "published": "2026-12-10T07:09:33+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "52f05d95cb3f0ea4",
+  "stream": "wider",
+  "url": "https://tce.exchange/content/01a25ee5-3d8a-7b01-9cb8-9552ec88aabb",
+  "source": "tce.exchange",
+  "title_de": "Already destroyed “187 times” – Trump makes a fool of himself with renewed threat of attack | TCE",
+  "snippet_de": "... Atomwaffe haben wird\", versicherte Trump den Gästen. Seine Äußerungen sorgten anschließend für hitzige Diskussionen in sozialen Netzwerken ...",
+  "published": "2026-12-10T10:43:21+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "Nuclear weapon (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "20ddee0d2d271247",
+  "stream": "wider",
+  "url": "https://overton-magazin.de/hintergrund/politik/russland-atomwaffe-weltraum-sputnik-s-europa/",
+  "source": "overton-magazin.de",
+  "title_de": "Russlands Atomwaffe im All? Europas verwundbare Sicherheit - Overton Magazin",
+  "snippet_de": "Russlands mögliche Atomwaffe im All stellt Europa vor eine neue Herausforderung. Die Warnungen sind alarmierend: Russland könnte noch 2026 einen ...",
+  "published": "2026-12-10T10:06:54+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "Nuclear weapon (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "0d6ac621017a3eb0",
+  "stream": "wider",
+  "url": "https://www.zonmw.nl/nl/artikel/terugblik-startbijeenkomst-research-readiness-voor-pandemische-paraatheid",
+  "source": "zonmw.nl",
+  "title_de": "Terugblik startbijeenkomst research readiness voor pandemische paraatheid - ZonMw",
+  "snippet_de": "Bij een pandemie of een uitbraak van een infectieziekte is het essentieel om snel betrouwbare data te hebben. De 11 projecten gaan daarom werken ...",
+  "published": "2026-12-10T10:11:06+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c46cf7d07c2d7822",
+  "stream": "wider",
+  "url": "https://www.nwzonline.de/lokales/ammerland/pandemie-im-ammerland-kaum-bewegung-bei-den-corona-zahlen-G5L6ZA7PZJEV4IW7W5YKUZC6N4.html",
+  "source": "nwzonline.de",
+  "title_de": "Pandemie im Ammerland: Kaum Bewegung bei den Corona-Zahlen - NWZ",
+  "snippet_de": "Pandemie im Ammerland: Kaum Bewegung bei den Corona-Zahlen. Pandemie im Ammerland. ﻿Kaum Bewegung bei den Corona-Zahlen. Testauswertung ...",
+  "published": "2026-12-10T08:27:01+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5a32005be4b9c453",
+  "stream": "wider",
+  "url": "https://www.euwid-verpackung.de/news/markt/wellpappe-kapazitaetsausbau-seit-2019-uebersteigt-nach-pandemie-moderates-absatzwachstum/",
+  "source": "euwid-verpackung.de",
+  "title_de": "Wellpappe: Kapazitätsausbau seit 2019 übersteigt nach Pandemie moderates Absatzwachstum",
+  "snippet_de": "Auf Nachfrage beklagen die Unternehmen der Wellpappenindustrie, dass nicht nur die unter dem Einfluss der Pandemie erzielten Wachstumsraten, sondern ...",
+  "published": "2026-12-10T07:17:48+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c726f7bca602ffd8",
+  "stream": "wider",
+  "url": "https://www.jade-hs.de/en/research-cooperate/projects-publications/publication/journalismus-als-akteur-der-pandemiekommunikation/",
+  "source": "jade-hs.de",
+  "title_de": "Journalismus als Akteur der Pandemiekommunikation - Jade Hochschule",
+  "snippet_de": "Der Journalismus war ein wesentlicher Akteur in der Krisenkommunikation während der COVID-19-Pandemie, unter anderem aufgrund seiner.",
+  "published": "2026-12-09T19:44:56+00:00",
+  "first_seen": "2026-12-10T11:20:27+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "886219d9ccd6ed4a",
   "stream": "core",
   "url": "https://cms.law/de/deu/publication/2027-themen-die-sie-bewegen-werden/cybersicherheit-und-resilienz-2027-im-fokus",
