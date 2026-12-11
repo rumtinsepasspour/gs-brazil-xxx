@@ -1,5 +1,113 @@
 [
  {
+  "id": "cef7fbb2958a3af8",
+  "stream": "wider",
+  "url": "https://www.kyivpost.com/post/92693",
+  "source": "kyivpost.com",
+  "title_de": "Putin's Nuclear Threats Won't Intimidate Germany - Kyiv Post",
+  "snippet_de": "Putin about Russian and NATO nuclear weapons; German continued ... nuclear cooperation with Germany. German continued support of Ukraine.",
+  "published": "2026-12-11T10:44:23+00:00",
+  "first_seen": "2026-12-11T12:04:58+00:00",
+  "alerts": [
+   "Germany and nuclear weapon (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "644bc95cd302baa7",
+  "stream": "wider",
+  "url": "https://www.microsoft.com/de-de/techwiese/news/die-wichtigsten-news-der-kalenderwoche-502026-github-visual-studio-foundry-und-mehr.aspx",
+  "source": "microsoft.com",
+  "title_de": "Die wichtigsten News der Kalenderwoche 50/2026: GitHub, Visual Studio, Foundry und mehr",
+  "snippet_de": "KI-Sicherheit kann nicht warten: Brad Smith fordert entschlossenes Handeln zum Schutz der Öffentlichkeit (engl.) Quantenverschränkung als ...",
+  "published": "2026-12-11T09:31:05+00:00",
+  "first_seen": "2026-12-11T12:04:58+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "d10dc5a4df664a57",
+  "stream": "wider",
+  "url": "https://www.vietnam.vn/de/gia-luong-thuc-tang-vot-do-gian-doan-hang-hai-o-eo-bien-hormuz",
+  "source": "vietnam.vn",
+  "title_de": "Die Lebensmittelpreise sind aufgrund von Schifffahrtsstörungen in der Straße von Hormuz ...",
+  "snippet_de": "Globale ... ErnährungssicherheitUNCTADSeefrachtkostenRach GiaAn GiangGetreidePhu Quoc ...",
+  "published": "2026-12-11T10:10:20+00:00",
+  "first_seen": "2026-12-11T12:04:58+00:00",
+  "alerts": [
+   "Food security (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e508653bd6de36f7",
+  "stream": "wider",
+  "url": "https://weltwoche.ch/daily/who-uebt-schon-die-naechste-pandemie-und-die-schweiz-macht-mit/",
+  "source": "weltwoche.ch",
+  "title_de": "WHO übt schon die nächste Pandemie – und die Schweiz macht mit - Die Weltwoche",
+  "snippet_de": "Die Weltgesundheitsorganisation (WHO) führte vom 17. bis am 19. November ein Planspiel für eine neue Pandemie – manche sagen: Plandemie – durch.",
+  "published": "2026-12-11T10:40:46+00:00",
+  "first_seen": "2026-12-11T12:04:58+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e21dfbecec7145d4",
+  "stream": "wider",
+  "url": "https://www.merkur.de/politik/us-kriminalitaet-trump-plant-bundes-eingriffe-in-25-grossstaedten-zr-94633924.html",
+  "source": "merkur.de",
+  "title_de": "FBI verleiht Trump Agenten-Titel – er droht Demokraten-Städten mit massivem Bundeseingriff",
+  "snippet_de": "... Pandemie und eine gezielte Polizeiarbeit. Sie richtet sich an Menschen, bei denen das Risiko besonders hoch ist, Gewalt auszuüben oder ihr zum ...",
+  "published": "2026-12-11T10:05:37+00:00",
+  "first_seen": "2026-12-11T12:04:58+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "eeb2f0a1da6d0435",
+  "stream": "wider",
+  "url": "https://www.katholisch.de/kirche-in-deutschland/umfrage-so-viele-deutsche-wollen-an-heiligabend-in-die-kirche-gehen",
+  "source": "katholisch.de",
+  "title_de": "Umfrage: So viele Deutsche wollen an Heiligabend in die Kirche gehen - Katholisch.de",
+  "snippet_de": "2019, im letzten Jahr vor der Corona-Pandemie, hatten 23,6 Prozent angegeben, in die Kirche gehen zu wollen, und 15,9 Prozent waren noch unsicher ...",
+  "published": "2026-12-11T09:29:34+00:00",
+  "first_seen": "2026-12-11T12:04:58+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "706627350a3523f3",
   "stream": "core",
   "url": "https://www.youtube.com/watch?v=GuJba_kmLUE",
@@ -16367,276 +16475,6 @@
   "snippet_de": "Nach Verurteilung auf freiem Fuss. Der Zentralschweizer sollte während der Corona-Pandemie die Freiheitstrychler-Bewegung in Österreich aufbauen.",
   "published": "2026-12-04T09:08:37+00:00",
   "first_seen": "2026-12-05T02:58:02+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "2fd9508babc1791a",
-  "stream": "wider",
-  "url": "https://united24media.com/war-in-ukraine/germany-rushes-emergency-iris-t-missiles-to-ukraine-after-russian-drone-strike-near-embassy-in-kyiv-24941",
-  "source": "united24media.com",
-  "title_de": "Germany Rushes Emergency Iris-T Missiles to Ukraine After Russian Drone Strike Near ...",
-  "snippet_de": "Germany will send extra Iris-T SLM missiles from Bundeswehr stocks to ... Deadly Emergency Hits Russia's Nuclear Weapons Center—Officials Insist Nuclear ...",
-  "published": "2026-12-04T09:19:55+00:00",
-  "first_seen": "2026-12-04T11:34:18+00:00",
-  "alerts": [
-   "Germany and nuclear weapon (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "0e4e424c8817f516",
-  "stream": "wider",
-  "url": "https://www.wionews.com/trending/space-wars-are-coming-as-us-russia-china-and-now-germany-vie-to-put-weapons-in-orbit-1796373425316",
-  "source": "wionews.com",
-  "title_de": "Space wars are coming as US, Russia, China and now Germany vie to put weapons in orbit",
-  "snippet_de": "Meanwhile, China already tested a weapon in October, adding to fears of a wider escalation. Germany is entering the race to place weapons in space ...",
-  "published": "2026-12-04T08:48:20+00:00",
-  "first_seen": "2026-12-04T11:34:18+00:00",
-  "alerts": [
-   "Germany and nuclear weapon (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "3a89972cdee48550",
-  "stream": "wider",
-  "url": "https://www.wfp.org/stories/beyond-aid-how-debt-swaps-open-new-frontiers-against-hunger",
-  "source": "wfp.org",
-  "title_de": "Beyond aid: how debt swaps open new frontiers against hunger | World Food Programme",
-  "snippet_de": "Mtengwa says WFP's work on food security and resilience offers creditor partners such as Spain, Germany and Italy a basis for long-term cooperation.",
-  "published": "2026-12-04T08:27:26+00:00",
-  "first_seen": "2026-12-04T11:34:18+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "37598230fe8a557b",
-  "stream": "wider",
-  "url": "https://www.environewsnigeria.com/stiell-calls-for-stronger-climate-multilateralism-after-cop31-deadlock/",
-  "source": "environewsnigeria.com",
-  "title_de": "Stiell calls for stronger climate multilateralism after COP31 deadlock - EnviroNews Nigeria",
-  "snippet_de": "Photo credit: Kiara Worth | UN Climate Change. He made the call on Thursday, December 3, 2026, in Bonn, Germany, while delivering a statement ...",
-  "published": "2026-12-04T03:02:36+00:00",
-  "first_seen": "2026-12-04T11:34:18+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "2c4d7b64080f1cf6",
-  "stream": "wider",
-  "url": "https://www.zeit.de/news/2026-12/04/weltklimarat-kann-weiterarbeiten-streit-um-berichte-bleibt",
-  "source": "zeit.de",
-  "title_de": "Klimawandel: Weltklimarat kann weiterarbeiten – Streit um Berichte bleibt - DIE ZEIT",
-  "snippet_de": "Klimawandel: Im Gazastreifen werden derzeit viele Zeltlager überflutet. Extremwetterereignisse werden mit dem Klimawandel häufiger. Im Gazastreifen ...",
-  "published": "2026-12-04T10:29:45+00:00",
-  "first_seen": "2026-12-04T11:34:18+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "872bcd7b1739a4a0",
-  "stream": "wider",
-  "url": "https://www.admin.ch/de/newnsb/BaeKSPa8bydy",
-  "source": "admin.ch",
-  "title_de": "Publikationshinweis - Der Bundesrat",
-  "snippet_de": "... Klimawandel» in Erfüllung des Postulates 23.4233 Roduit «Retten wir unsere Alphütten» gutgeheissen. Untersuchung bestehender Förderinstrumente für ...",
-  "published": "2026-12-04T09:43:50+00:00",
-  "first_seen": "2026-12-04T11:34:18+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "e9dff3fa87a1384d",
-  "stream": "wider",
-  "url": "https://www.noen.at/niederoesterreich/oesterreich-und-welt/klimawandel-weltklimarat-ipcc-kann-seine-arbeit-zunaechst-fortsetzen-a8588093",
-  "source": "noen.at",
-  "title_de": "Weltklimarat IPCC kann seine Arbeit zunächst fortsetzen - NÖN.at",
-  "snippet_de": "Darin werden alle paar Jahre sämtliche Erkenntnisse der namhaftesten Wissenschafterinnen und Wissenschafter über den Klimawandel zusammengetragen.",
-  "published": "2026-12-04T09:20:05+00:00",
-  "first_seen": "2026-12-04T11:34:18+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "99f35eb4c242df5c",
-  "stream": "wider",
-  "url": "https://www.mt.de/weltnews/wissenschaft/Weltklimarat-kann-weiterarbeiten-Streit-um-Berichte-bleibt-24477577.html",
-  "source": "mt.de",
-  "title_de": "Weltklimarat kann weiterarbeiten – Streit um Berichte bleibt | Wissenschaft - Mindener Tageblatt",
-  "snippet_de": "Darin werden alle paar Jahre sämtliche Erkenntnisse der namhaftesten Wissenschaftlerinnen und Wissenschaftler über den Klimawandel zusammengetragen.",
-  "published": "2026-12-04T09:11:06+00:00",
-  "first_seen": "2026-12-04T11:34:18+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "58972330965d6e9c",
-  "stream": "wider",
-  "url": "https://rp-online.de/politik/ausland/klimaschutz-kanadas-neue-regierung-weicht-plaene-auf_aid-159472259",
-  "source": "rp-online.de",
-  "title_de": "Klimaschutz: Kanadas neue Regierung weicht Pläne auf - RP Online",
-  "snippet_de": "Der Klimawandel verschlimmere sich, sagt Premierminister Carney. Trotzdem wendet er sich vom Ausstieg aus Öl, Gas und Kohle ab. 4 Min.",
-  "published": "2026-12-04T08:43:19+00:00",
-  "first_seen": "2026-12-04T11:34:18+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "6c09b5520ca0fefe",
-  "stream": "wider",
-  "url": "https://www.hessenschau.de/tv-sendung/kann-fliegen-klimafreundlicher-werden,container-beitrag-49006.html",
-  "source": "hessenschau.de",
-  "title_de": "Kann Fliegen klimafreundlicher werden? - Video | hessenschau.de",
-  "snippet_de": "Klimawandel. Teilen. Das könnte Sie auch interessieren. Frankfurt Großer schwarzer Standventilator im Vordergrund eines Klassenzimmers. Im ...",
-  "published": "2026-12-04T07:51:13+00:00",
-  "first_seen": "2026-12-04T11:34:18+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "52745eb314a96be8",
-  "stream": "wider",
-  "url": "https://www.heise.de/news/Nach-60-jaehriger-Praxis-Russland-meldet-Militaersatelliten-nicht-mehr-an-UN-11549122.html",
-  "source": "heise.de",
-  "title_de": "Nach 60-jähriger Praxis: Russland meldet Militärsatelliten nicht mehr an UN | heise online",
-  "snippet_de": "Atomwaffe an Bord von Satellit? Zwar hat Russland den Schritt dem zuständigen UN-Gremium damit schon im August mitgeteilt, aber publik wird er ...",
-  "published": "2026-12-04T10:59:41+00:00",
-  "first_seen": "2026-12-04T11:34:18+00:00",
-  "alerts": [
-   "Nuclear weapon (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "de0427c11c969ed3",
-  "stream": "wider",
-  "url": "https://www.swr.de/kultur/gesellschaft/nach-der-emma-welchen-feminismus-brauchen-wir-forum-2026-12-07-100.html",
-  "source": "swr.de",
-  "title_de": "Nach der EMMA - Welchen Feminismus brauchen wir? - SWR",
-  "snippet_de": "Doris Maulldiskutiert mit Chantal Louis,EMMA Redakteurin Stefanie Lohaus,Mit-Gründerin und Mit-Herausgeberin des Missy-Magazins Johanna Fröhlich ...",
-  "published": "2026-12-04T10:44:12+00:00",
-  "first_seen": "2026-12-04T11:34:18+00:00",
-  "alerts": [
-   "Nuclear weapon (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "4c088291163cce7e",
-  "stream": "wider",
-  "url": "https://pharma-fakten.de/news/gegen-die-pandemie-in-slow-motion-adipositas-behandeln-krebs-vorbeugen/",
-  "source": "pharma-fakten.de",
-  "title_de": "Eine „Pandemie in Slow Motion“: Adipositas behandeln, Krebs vorbeugen? - Pharma Fakten",
-  "snippet_de": "Eine „Pandemie in Slow Motion“: Adipositas behandeln, Krebs vorbeugen? 04.12.2026. In Deutschland erkranken und sterben viel mehr Menschen an Krebs ...",
-  "published": "2026-12-04T10:51:27+00:00",
-  "first_seen": "2026-12-04T11:34:18+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "ac425514a2a2e249",
-  "stream": "wider",
-  "url": "https://www.evangelisch.de/inhalte/261709/04-12-2026/angebote-der-jugendarbeit-weiterhin-unter-niveau-vor-corona-pandemie",
-  "source": "evangelisch.de",
-  "title_de": "Angebote der Jugendarbeit weiterhin unter Niveau vor Corona-Pandemie - Evangelisch.de",
-  "snippet_de": "Trotzdem sei das Niveau 2025 deutlich niedriger als noch vor der Pandemie. Im letzten Jahr vor der Covid-19-Pandemie, 2019, hatten 8,6 Millionen ...",
-  "published": "2026-12-04T09:56:59+00:00",
-  "first_seen": "2026-12-04T11:34:18+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "cbb7b65d51bbf163",
-  "stream": "wider",
-  "url": "https://www.eichsfeldnachrichten.de/jugendarbeit-erreicht-wieder-mehr-junge-menschen/",
-  "source": "eichsfeldnachrichten.de",
-  "title_de": "Jugendarbeit erreicht wieder mehr junge Menschen - eichsfeldnachrichten",
-  "snippet_de": "Die öffentlich geförderte Jugendarbeit in Deutschland gewinnt weiter Teilnehmer hinzu. Das Niveau vor der Corona-Pandemie ist allerdings noch nicht ...",
-  "published": "2026-12-04T07:09:18+00:00",
-  "first_seen": "2026-12-04T11:34:18+00:00",
   "alerts": [
    "Pandemic (German)"
   ],
