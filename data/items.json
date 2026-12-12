@@ -1,5 +1,77 @@
 [
  {
+  "id": "04ff3580766e0a7d",
+  "stream": "core",
+  "url": "https://ms-aktuell.de/welt/grossbrand-berlin-tegel-12-12-2026/",
+  "source": "ms-aktuell.de",
+  "title_de": "Großbrand in Berlin-Tegel sorgt für Großeinsatz und amtliche Rauchwarnung - Münster Aktuell",
+  "snippet_de": "Das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe weist darauf hin, dass bei Großbränden mit einer Ausbreitung von Rauchgasen besondere ...",
+  "published": "2026-12-12T11:54:24+00:00",
+  "first_seen": "2026-12-12T12:21:12+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "90d7b123c1158d5b",
+  "stream": "wider",
+  "url": "https://www.trend.az/casia/kazakhstan/4256871.html",
+  "source": "trend.az",
+  "title_de": "Kazakhstan plans gene bank, food security hub under IOFS chairmanship",
+  "snippet_de": "BAKU, Azerbaijan, December 12. Kazakhstan plans to establish a gene bank and a knowledge hub for food security and innovation as part of its ...",
+  "published": "2026-12-12T09:25:51+00:00",
+  "first_seen": "2026-12-12T12:21:12+00:00",
+  "alerts": [
+   "Germany and food security (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1bf1bf5b5f572319",
+  "stream": "wider",
+  "url": "https://www.nationalgeographic.com/travel/article/scenic-winter-hikes-in-germany-that-end-with-castle-views",
+  "source": "nationalgeographic.com",
+  "title_de": "6 Scenic Winter Hikes in Germany That End With Castle Views | National Geographic",
+  "snippet_de": "Germany certainly isn't short of romantic castles, each a reminder of the country's feudal past ... Climate Change · Dinosaurs & Fossils · Conservation.",
+  "published": "2026-12-12T12:05:06+00:00",
+  "first_seen": "2026-12-12T12:21:12+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "bb821d62d35710f5",
+  "stream": "wider",
+  "url": "https://www.iamexpat.de/lifestyle/lifestyle-news/why-anpassungskrise-became-germanys-word-year-2026",
+  "source": "iamexpat.de",
+  "title_de": "Why Anpassungskrise became Germany's Word of the Year 2026 - IamExpat.de",
+  "snippet_de": "... climate change. Unlike an Anpassungsstörung (adjustment disorder) ... Number of young people in Germany at historic low ...",
+  "published": "2026-12-12T10:40:00+00:00",
+  "first_seen": "2026-12-12T12:21:12+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "b14735fbce02d4d7",
   "stream": "core",
   "url": "https://vorsprung-online.de/ausbildung/neuer-hochschul-fachbereich-f%C3%BCr-gefahrenabwehr-verteidigung-und-sicherheit.html",
@@ -118,7 +190,8 @@
   "published": "2026-12-12T09:02:06+00:00",
   "first_seen": "2026-12-12T11:18:21+00:00",
   "alerts": [
-   "Supply of the population"
+   "Supply of the population",
+   "Bundesamt für Bevölkerungsschutz"
   ],
   "headline_en": null,
   "summary_en": null,
