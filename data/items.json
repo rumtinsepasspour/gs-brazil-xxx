@@ -1,5 +1,131 @@
 [
  {
+  "id": "5a59936545f651d7",
+  "stream": "wider",
+  "url": "https://www.cleanenergywire.org/news/preview-2027-germany-must-speed-energy-digitalisation-unlock-flexible-and-efficient-system-industry",
+  "source": "cleanenergywire.org",
+  "title_de": "Preview 2027: Germany must speed up energy digitalisation to unlock flexible and efficient system",
+  "snippet_de": "Clean Energy Wire: After a year shaped by a global fossil fuel crisis, geopolitical instability, and intensifying climate change effects, which ...",
+  "published": "2026-12-14T10:28:51+00:00",
+  "first_seen": "2026-12-14T10:49:52+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1350c7e8d965d29a",
+  "stream": "wider",
+  "url": "https://www.globalsouthopportunities.com/2026/12/14/phd-93/",
+  "source": "globalsouthopportunities.com",
+  "title_de": "Apply for this Fully Funded PhD Position in Climate Science at Helmholtz Centre for ...",
+  "snippet_de": "... Germany – 2027. Apply for the UFZ PhD position in Germany researching multi-year droughts and climate change. Three-year contract, TVöD E13 pay ...",
+  "published": "2026-12-14T10:01:32+00:00",
+  "first_seen": "2026-12-14T10:49:52+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "bb67d089594eaf27",
+  "stream": "wider",
+  "url": "https://www.enerdata.net/publications/daily-energy-news/germany-confirms-eight-2-gw-north-sea-offshore-wind-grid-connections.html",
+  "source": "enerdata.net",
+  "title_de": "Germany confirms eight 2 GW North Sea offshore wind grid connections | Enerdata",
+  "snippet_de": "Germany's Federal Network Agency (BNetzA) has confirmed the ... Quantified simulation and analysis of pledges for climate change negotiations.",
+  "published": "2026-12-14T08:51:13+00:00",
+  "first_seen": "2026-12-14T10:49:52+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "4adb7f5b733a2537",
+  "stream": "wider",
+  "url": "https://www.ww-kurier.de/artikel/179520-naturparke-in-rheinland-pfalz-bieten-kita-spiel-und-schulhof-check-zum-bodenschutz-an",
+  "source": "ww-kurier.de",
+  "title_de": "Naturparke in Rheinland-Pfalz bieten Kita-Spiel und Schulhof-Check zum Bodenschutz an",
+  "snippet_de": "... Klimawandel ihre gemeinsame Umwelt verändert. Durch diese Begegnungen wird das abstrakte Thema Klimawandel für Vorschulkinder auf Augenhöhe ...",
+  "published": "2026-12-14T09:16:48+00:00",
+  "first_seen": "2026-12-14T10:49:52+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "af8422e0d54b5455",
+  "stream": "wider",
+  "url": "https://gartenwoche.ch/pflanzen/nutzpflanzen/feigen-im-eigenen-garten-eine-mediterrane-obstart-profitiert-vom-klimawandel",
+  "source": "gartenwoche.ch",
+  "title_de": "Feigen im eigenen Garten – eine mediterrane Obstart profitiert vom Klimawandel",
+  "snippet_de": "Feigen profitieren vom Klimawandel. Welche Sorten eignen sich für Schweizer Gärten? Wissenschaftliche Sortenversuche, Standort, Pflanzung, ...",
+  "published": "2026-12-14T07:50:20+00:00",
+  "first_seen": "2026-12-14T10:49:52+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5c7946f7a91fafc6",
+  "stream": "wider",
+  "url": "https://www.haufe.de/id/norm/esrs-e1-klimawandel-19-HI17340601_p19.html",
+  "source": "haufe.de",
+  "title_de": "ESRS E1 Klimawandel / 19. - Haufe",
+  "snippet_de": "ESRS E1 Klimawandel / 19. · a). die Ergebnisse seiner Analyse der Klimaresilienz in Bezug auf klimabezogene Risiken. · b). die Bereiche, in denen bei ...",
+  "published": "2026-12-14T07:02:37+00:00",
+  "first_seen": "2026-12-14T10:49:52+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "da41fb22b0467764",
+  "stream": "wider",
+  "url": "https://www.tele.at/tv-programm/sendungen/145435/huter-der-natur-afrika",
+  "source": "tele.at",
+  "title_de": "Hüter der Natur - Afrika (Natur und Umwelt): Sonntag, 13.12., 21:45, Phoenix — tele.at",
+  "snippet_de": "Karibu Afrika - Im Kampf gegen den Klimawandel Report · 22:30 Karibu Afrika - Im Kampf gegen den Klimawandel Report · 23:15 phoenix satire ...",
+  "published": "2026-12-13T23:10:22+00:00",
+  "first_seen": "2026-12-14T10:49:52+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "598f75d8d7b0c066",
   "stream": "core",
   "url": "https://oplan.de/tag/osdorf/",
