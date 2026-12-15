@@ -1,5 +1,617 @@
 [
  {
+  "id": "e634500c06ae9568",
+  "stream": "core",
+  "url": "https://www.letemps.ch/de/schweiz/rund-dreissig-tiefgaragen-als-schutz-fur-40-000-menschen-thun-erprobt-losungen-um-seine-bevolkerung-vor-drohnenangriffen-zu-schutzen",
+  "source": "letemps.ch",
+  "title_de": "Rund dreissig Tiefgaragen als Schutz für 40 000 Menschen: Thun erprobt Lösungen, um ...",
+  "snippet_de": "Hier kommt ins Spiel, was das Bundesamt für Bevölkerungsschutz (BABS) «alternative Schutzeinrichtungen» nennt. Lesen Sie auch: Die Schweiz weiss ...",
+  "published": "2026-12-15T15:14:32+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1c7caffdbd947788",
+  "stream": "core",
+  "url": "https://polizei.news/2026/12/15/adventsgesteck-brennt-in-wohnung-bewohner-auf-rauchgasvergiftung-untersucht/",
+  "source": "polizei.news",
+  "title_de": "Adventsgesteck brennt in Wohnung – Bewohner auf Rauchgasvergiftung untersucht",
+  "snippet_de": "Das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe empfiehlt Rauchwarnmelder unter anderem in Schlafräumen, Kinderzimmern, Wohnräumen und ...",
+  "published": "2026-12-15T14:00:38+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "6859666af44726e9",
+  "stream": "wider",
+  "url": "https://lawyer-monthly.com/2026/12/germany-covid-mask-procurement-ruling/",
+  "source": "lawyer-monthly.com",
+  "title_de": "Germany's Top Court Overturns COVID-19 Mask Contract Rulings - Lawyer Monthly",
+  "snippet_de": "Germany's Federal Court of Justice overturns four COVID-19 mask ... pandemic. The court ruled on 15 December 2026 that compliance with the ...",
+  "published": "2026-12-15T14:57:17+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Germany and pandemic (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "070a3d4caa83b694",
+  "stream": "wider",
+  "url": "https://carbon-pulse.com/581787/",
+  "source": "carbon-pulse.com",
+  "title_de": "Germany pledges almost €5 bln to support industrial projects decarbonise - Carbon Pulse",
+  "snippet_de": "Carbon Pulse is a subscription-based service providing unrivalled news and intelligence on carbon pricing and climate change policies. See what we ...",
+  "published": "2026-12-15T16:34:35+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "898dabd6e5e7a3cc",
+  "stream": "wider",
+  "url": "https://www.reuters.com/world/africa/morocco-signs-loans-worth-536-million-with-germanys-kfw-support-economic-climate-2026-12-15/",
+  "source": "reuters.com",
+  "title_de": "Morocco signs loans worth $536 million with Germany's KfW to support economic, climate reforms",
+  "snippet_de": "The Moroccan government has signed four loan agreements ​worth a total of €500 million ($536 ‌million) with Germany's ... Climate Change · Climate ...",
+  "published": "2026-12-15T15:57:32+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "53b79c09db999e66",
+  "stream": "wider",
+  "url": "https://www.latimes.com/world-nation/story/2026-12-15/germanys-far-right-governor-lays-out-plans-on-migrants-media-gender-inclusive-terms",
+  "source": "latimes.com",
+  "title_de": "Germany's far-right governor lays out plans on migrants, media and gender-inclusive terms",
+  "snippet_de": "Climate Change · Water & Drought · Entertainment & Arts · Arts · Books · Stand-Up ... Germany's far-right governor lays out plans on migrants, media ...",
+  "published": "2026-12-15T15:55:47+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "fa00622a3e261fd1",
+  "stream": "wider",
+  "url": "https://www.moroccoworldnews.com/2026/12/351259/germany-mobilizes-537-million-in-loans-to-support-moroccos-economic-climate-and-social-reforms/",
+  "source": "moroccoworldnews.com",
+  "title_de": "Germany Mobilizes $537 Million in Loans to Support Morocco's Economic, Climate, and ...",
+  "snippet_de": "Germany ... A separate €100 million ($108 million) loan will support Morocco's structural reforms to mitigate climate change and adapt to its ...",
+  "published": "2026-12-15T15:53:07+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "32d821ba29970a4b",
+  "stream": "wider",
+  "url": "https://www.cleanenergywire.org/news/largest-hops-producer-germany-shuts-business-blaming-climate-change-losses",
+  "source": "cleanenergywire.org",
+  "title_de": "Largest hops producer in Germany shuts business, blaming climate change losses",
+  "snippet_de": "Germany. Largest hops producer in Germany shuts business, blaming climate change losses. Agriculture Business & Jobs. BR / Clean Energy Wire. The ...",
+  "published": "2026-12-15T15:52:40+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f7ffea178ba7e850",
+  "stream": "wider",
+  "url": "https://frontline.thehindu.com/other/travel/harz-mountains-germany-forests-climate-change/article71767906.ece",
+  "source": "frontline.thehindu.com",
+  "title_de": "The haunting beauty of Germany's dying Harz forests - Frontline",
+  "snippet_de": "The autumn forests of Germany were extraordinary in their loveliness, but the beauty masked a troubling history of exploitation and climate change.",
+  "published": "2026-12-15T08:17:12+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f71e3260116d7c70",
+  "stream": "wider",
+  "url": "https://www.tagblatt.ch/ostschweiz/stgallen/stgallen-draengt-auf-mehr-bundesgeld-gegen-die-hitze-ld.4284671",
+  "source": "tagblatt.ch",
+  "title_de": "St.Gallen drängt auf mehr Bundesgeld gegen die Hitze",
+  "snippet_de": "«Wir müssen handeln»: Wegen Klimawandel fordert Stadt St.Gallen mehr Geld vom Bund ... Der Hitzesommer hat die Folgen des Klimawandels deutlich gemacht.",
+  "published": "2026-12-15T16:04:12+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "816e66f75b4c9fab",
+  "stream": "wider",
+  "url": "https://www.tagesschau.de/video/video-1701610.html",
+  "source": "tagesschau.de",
+  "title_de": "Uni Gießen: Wie verletzte Wildtiere wieder fit gemacht werden | tagesthemen mittendrin",
+  "snippet_de": "Der Klimawandel setzt Wildtieren in Deutschland zu, Menschen dringen immer mehr in ihre Lebensräume ein. Auch deshalb kommt es häufiger vor, ...",
+  "published": "2026-12-15T15:44:05+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "04661ce13c44e7b9",
+  "stream": "wider",
+  "url": "https://www.berliner-zeitung.de/article/golfstrom-bricht-ein-forscher-nennen-drei-laender-in-europa-denen-trotz-klimawandel-echte-kaelte-droht-10705340",
+  "source": "berliner-zeitung.de",
+  "title_de": "Golfstrom bricht ein: Forscher nennen drei Länder in Europa, denen trotz Klimawandel echte ...",
+  "snippet_de": "Für Deutschland bedeutet das allerdings: Der Klimawandel wird hier nicht gebremst. Und für drei Länder am Atlantik sieht die Rechnung ganz anders aus.",
+  "published": "2026-12-15T15:16:54+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "0290a9da1dc5e4da",
+  "stream": "wider",
+  "url": "https://www.instagram.com/p/Dg98e_VCGZA/",
+  "source": "instagram.com",
+  "title_de": "Klimawandel und Geschlechtergerechtigkeit hängen zusammen. Fallen dir weitere ... - Instagram",
+  "snippet_de": "Wer gegen den Klimawandel kämpft, verteidigt auch die Gleichstellung der Geschlechter! MYOP Collective / Agnès Dherbeys #weCARE # ...",
+  "published": "2026-12-15T11:53:05+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "0b7243a465f75931",
+  "stream": "wider",
+  "url": "https://www.vietnam.vn/de/viet-nam-malawi-tien-toi-ky-ket-mou-ve-nong-nghiep-thuy-loi",
+  "source": "vietnam.vn",
+  "title_de": "Vietnam und Malawi streben die Unterzeichnung einer Absichtserklärung (MoU) über ...",
+  "snippet_de": "Es wird erwartet, dass die Zusammenarbeit dazu beitragen wird, die Ernährungssicherheit zu verbessern, die Produktivität zu steigern und mehr ...",
+  "published": "2026-12-15T14:45:24+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Food security (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e1645c6478244269",
+  "stream": "wider",
+  "url": "https://www.tag24.de/sachsen/drei-jahre-nach-pandemie-ende-verbessert-dieses-neue-portal-die-lage-von-ueber-22-000-patienten-in-sachsen-3557733",
+  "source": "tag24.de",
+  "title_de": "Long-Covid und ME/CFS: Drei Jahre nach Pandemie-Ende - Verbessert das \"Fatigue-Portal ...",
+  "snippet_de": "Drei Jahre nach Pandemie-Ende: Verbessert dieses neue Portal die Lage von über 22.000 Patienten in Sachsen? ... Dresden - Seit wenigen Tagen können ...",
+  "published": "2026-12-15T16:42:59+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "ff68c4d54e8e36d3",
+  "stream": "wider",
+  "url": "https://www.nw.de/nachrichten/wirtschaft/24485480_Bundesgerichtshof-urteilt-zu-Maskenstreit-Worum-geht-es.html",
+  "source": "nw.de",
+  "title_de": "Bundesgerichtshof urteilt zu Maskenstreit - Worum geht es? - Neue Westfälische",
+  "snippet_de": "Bei der Beschaffung von Schutzmasken zu Beginn der Corona-Pandemie griff der Staat zu umstrittenen Methoden. Rund 90 Klagen laufen noch dazu...",
+  "published": "2026-12-15T16:39:47+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "353087c198aff4fa",
+  "stream": "wider",
+  "url": "https://www.tagesschau.de/video/video-1701596.html",
+  "source": "tagesschau.de",
+  "title_de": "Bundesgerichtshof urteilt in Corona-Maskenstreit | tagesschau.de",
+  "snippet_de": "Die Bundesregierung kaufte zu Beginn der Corona-Pandemie 2020 im großen Stil Masken, löste einige Verträge jedoch wegen Verspätung oder Mängeln ...",
+  "published": "2026-12-15T16:17:48+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "ed0a8e165e07f916",
+  "stream": "wider",
+  "url": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-schutzmasken-corona-pandemie-bgh-urteile-maskenhaendler-li.3587609",
+  "source": "sueddeutsche.de",
+  "title_de": "Liveblog zur Bundespolitik: Etappensieg für Bund im Streit um Corona-Masken",
+  "snippet_de": "Im Rechtsstreit um die Lieferung von Schutzmasken zu Beginn der Corona-Pandemie hat der Bund einen wichtigen Etappensieg erreicht. Der ...",
+  "published": "2026-12-15T16:09:42+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5a14ee364e7cfb00",
+  "stream": "wider",
+  "url": "https://www.tagesspiegel.de/politik/dpa-bundesgerichtshof-hebt-urteile-auf-16410882.html",
+  "source": "tagesspiegel.de",
+  "title_de": "Erfolg für Bund im Maskenstreit: Bundesgerichtshof hebt Urteile auf - Tagesspiegel",
+  "snippet_de": "Zu Beginn der Corona-Pandemie bot der Bund viel Geld für Masken. Händler beschafften weit mehr als benötigt. Nun hat das Gericht einen potenziell ...",
+  "published": "2026-12-15T16:06:18+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "15e14167fa4779b9",
+  "stream": "wider",
+  "url": "https://www.facebook.com/BR24/posts/am-anfang-der-corona-pandemie-wurden-h%C3%A4nderingend-schutzmasken-gesucht-der-bund/1625445232945644/",
+  "source": "facebook.com",
+  "title_de": "und Händler beschafften weit mehr als gedacht. Zum darauf folgenden Rechtsstreit hat nun der BGH",
+  "snippet_de": "Am Anfang der Corona-Pandemie wurden händeringend Schutzmasken gesucht. Der Bund bot viel Geld – und Händler beschafften weit mehr als gedacht.",
+  "published": "2026-12-15T16:03:03+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "51522a61a636d588",
+  "stream": "wider",
+  "url": "https://www.nzz.ch/wirtschaft/steigende-arbeitslosigkeit-wegen-ki-zuercher-oekonomen-erachten-den-effekt-als-vergleichbar-mit-jenem-in-der-covid-pandemie-ld.10092170",
+  "source": "nzz.ch",
+  "title_de": "Chat-GPT und Arbeitslosigkeit: wie KI die Schweizer Jobwelt verändert - NZZ",
+  "snippet_de": "... Pandemie.» Mit der Einführung von KI-Sprachmodellen sind viele Softwareentwickler plötzlich überflüssig geworden – ihre Arbeitslosigkeit hat sich ...",
+  "published": "2026-12-15T15:58:18+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "496bcb567e96e295",
+  "stream": "wider",
+  "url": "https://www.handelsblatt.com/politik/deutschland/corona-pandemie-bgh-urteil-staerkt-bund-in-maskenstreit-worum-geht-es/100277974.html",
+  "source": "handelsblatt.com",
+  "title_de": "Corona-Pandemie: BGH-Urteil stärkt Bund in Maskenstreit - Worum geht es? - Handelsblatt",
+  "snippet_de": "Bei der Beschaffung von Schutzmasken zu Beginn der Corona-Pandemie griff der Staat zu umstrittenen Methoden. Rund 90 Klagen laufen noch dazu.",
+  "published": "2026-12-15T15:38:13+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5525c418f90f8470",
+  "stream": "wider",
+  "url": "https://www.zeit.de/news/2026-12/15/corona-hilfen-in-niedersachsen-wer-bekommt-noch-geld",
+  "source": "zeit.de",
+  "title_de": "Folgen der Pandemie: Corona-Hilfen in Niedersachsen – Wer bekommt noch Geld?",
+  "snippet_de": "Folgen der Pandemie: Ein Schild hängt am Eingang der NBank.",
+  "published": "2026-12-15T15:34:28+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8b3d8f1a11d9ed41",
+  "stream": "wider",
+  "url": "https://www.pharmazeutische-zeitung.de/bgh-hebt-olg-urteile-auf-172745/",
+  "source": "pharmazeutische-zeitung.de",
+  "title_de": "Maskendeals: BGH hebt OLG-Urteile auf | PZ - Pharmazeutische Zeitung",
+  "snippet_de": "Am Anfang der Corona-Pandemie wurden händeringend Schutzmasken gesucht. Der Bund bot viel Geld – und Händler beschafften weit mehr als geda...",
+  "published": "2026-12-15T15:15:08+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "00150c8b3a780088",
+  "stream": "wider",
+  "url": "https://www.berliner-zeitung.de/article/erfolg-fuer-bund-im-maskenstreit-bgh-hebt-urteile-auf-10704291",
+  "source": "berliner-zeitung.de",
+  "title_de": "BGH entscheidet im Maskenstreit zugunsten der Bundesregierung - Berliner Zeitung",
+  "snippet_de": "Der Bund bot zu Beginn der Pandemie viel Geld für Masken – später trat er von Verträgen zurück. Zum folgenden Rechtsstreit hat nun der BGH ...",
+  "published": "2026-12-15T15:05:37+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "cb64f8fbee08cba8",
+  "stream": "wider",
+  "url": "https://www.lz.de/ueberregional/wirtschaft/24485780_BGH-Urteil-staerkt-Bund-in-Maskenstreit-Worum-geht-es.html",
+  "source": "lz.de",
+  "title_de": "BGH-Urteil stärkt Bund in Maskenstreit - Worum geht es? | Nachrichten aus dem Bereich Wirtschaft",
+  "snippet_de": "Seit Jahren streiten Unternehmen vor Gericht mit dem Bund über die Bezahlung von Schutzmasken, die zu Beginn der Corona-Pandemie bestellt wurden.",
+  "published": "2026-12-15T14:14:24+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "2edc08d0ff9d9e3c",
+  "stream": "wider",
+  "url": "https://www.n-tv.de/ticker/Bundesgerichtshof-entscheidet-ueber-Spahns-Maskenkaeufe-in-Corona-Pandemie-id31646627.html",
+  "source": "n-tv.de",
+  "title_de": "Bundesgerichtshof entscheidet über Spahns Maskenkäufe in Corona-Pandemie - n-tv.de",
+  "snippet_de": "Im jahrelangen Rechtsstreit über die staatlichen Maskenkäufe in der Corona-Pandemie steht am heutigen Dienstag (12.00 Uhr) eine grundlegende ...",
+  "published": "2026-12-15T14:13:10+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "264b82f75c0757b9",
+  "stream": "wider",
+  "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-bghurteil-staerkt-bund-in-maskenstreit-worum-geht-es-_arid,1031879.html",
+  "source": "berchtesgadener-anzeiger.de",
+  "title_de": "BGH-Urteil stärkt Bund in Maskenstreit - Worum geht es? - Berchtesgadener Anzeiger",
+  "snippet_de": "Karlsruhe/Köln (dpa) - Bei der Beschaffung von Schutzmasken zu Beginn der Corona-Pandemie griff der Staat zu umstrittenen Methoden.",
+  "published": "2026-12-15T14:10:26+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "dc8e5c410b1e7381",
+  "stream": "wider",
+  "url": "https://link.springer.com/rwe/10.1007/978-3-658-47239-9_24-1",
+  "source": "link.springer.com",
+  "title_de": "Rezeption und Wirkungen der Social-Media-Kommunikation von Behörden in der Pandemie",
+  "snippet_de": "ein überfälliges Gespräch zu einer Pandemie, die nicht die letzte gewesen sein wird. ... Pandemie. Bundesgesundheitsblatt – Gesundheitsforschung ...",
+  "published": "2026-12-15T14:07:01+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1d439b26516dff8e",
+  "stream": "wider",
+  "url": "https://www.t-online.de/nachrichten/deutschland/gesellschaft/id_101577840/corona-masken-gericht-faellt-urteil-im-milliardenstreit.html",
+  "source": "t-online.de",
+  "title_de": "Etappensieg für Bund: Milliardenstreit um Corona-Masken: BGH fällt Urteil - T-Online",
+  "snippet_de": "Der Rechtsstreit um Maskenlieferungen aus der Frühphase der Pandemie nimmt eine neue Wendung. Der Bundesgerichtshof hebt Entscheidungen des OLG ...",
+  "published": "2026-12-15T13:52:24+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "3041e50edd8c62a6",
+  "stream": "wider",
+  "url": "https://www.wiwo.de/politik/deutschland/corona-masken-etappensieg-fuer-bund-in-streit-ueber-corona-schutzmasken/100277834.html",
+  "source": "wiwo.de",
+  "title_de": "Corona-Masken: Etappensieg für Bund in Streit über Corona-Schutzmasken",
+  "snippet_de": "Zu Beginn der Corona-Pandemie griff das vom damaligen CDU-Gesundheitsminister Jens Spahn geführte Ministerium zu umstrittenen Methoden, ...",
+  "published": "2026-12-15T13:35:16+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "25d66fb9d1c64ed3",
+  "stream": "wider",
+  "url": "https://www.welt.de/politik/deutschland/article6b2125420a225cf940a828ee/bgh-kippt-urteile-im-milliardenstreit-um-corona-masken-bundesregierung-muss-vorerst-nicht-zahlen.html",
+  "source": "welt.de",
+  "title_de": "BGH kippt Urteile im Milliardenstreit um Corona-Masken – Bundesregierung muss vorerst ...",
+  "snippet_de": "Im Rechtsstreit um die Lieferung von Schutzmasken zu Beginn der Corona-Pandemie hat der Bund einen wichtigen Etappensieg erreicht.",
+  "published": "2026-12-15T13:31:31+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "ff29f8c0cbf6fb2d",
+  "stream": "wider",
+  "url": "https://www.zdfheute.de/politik/deutschland/corona-masken-haendler-bund-prozess-bgh-100.html",
+  "source": "zdfheute.de",
+  "title_de": "Corona-Masken: BGH entscheidet über vier Verfahren gegen den Bund - ZDFheute",
+  "snippet_de": "Maskenbeschaffung im großen Stil. Im Frühjahr 2020, in der ersten Phase der Pandemie, waren Schutzmasken gegen das neuartige Coronavirus Mangelware.",
+  "published": "2026-12-15T13:28:03+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "72199fd19b43c63b",
+  "stream": "wider",
+  "url": "https://www.zdfheute.de/politik/deutschland/corona-masken-haendler-bund-urteil-bgh-100.html",
+  "source": "zdfheute.de",
+  "title_de": "Corona-Masken: Erfolg für Bund vor dem Bundesgerichtshof - ZDFheute",
+  "snippet_de": "Seit Jahren schwelt der Rechtsstreit um die Bezahlung von Corona-Schutzmasken während der Pandemie. ... Pandemie beschäftigte den. Jens Spahn ...",
+  "published": "2026-12-15T13:18:19+00:00",
+  "first_seen": "2026-12-15T16:51:42+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "32e22bd46c998f2d",
   "stream": "core",
   "url": "https://www.skverlag.de/zeitschriften/im-einsatz/artikel/16859-hybride-bedrohungen-als-neue-normalitaet-zivile-verteidigung-im-gesundheitswesen",
