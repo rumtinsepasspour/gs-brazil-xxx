@@ -1,5 +1,95 @@
 [
  {
+  "id": "ab47a98c2ca96a48",
+  "stream": "wider",
+  "url": "https://eu.36kr.com/de/p/4114498885375622",
+  "source": "eu.36kr.com",
+  "title_de": "DELTIC AI schließt Finanzierung in Höhe von mehreren zehn Millionen Yuan ab - 36氪",
+  "snippet_de": "... KI-Sicherheit, Training von Modellen für vertikale Bereiche und unternehmensweite technische Entwicklung zusammengebracht, wodurch ein Team ...",
+  "published": "2026-12-16T09:23:12+00:00",
+  "first_seen": "2026-12-16T10:13:34+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "2876237d55c4bbee",
+  "stream": "wider",
+  "url": "https://www.finanzen.net/plus/aktien-unternehmen/brief-an-den-kongress-openai-schlaegt-alarm-droht-ki-aktien-wie-anthropic-und-alphabet-neuer-gegenwind-00-16120043/",
+  "source": "finanzen.net",
+  "title_de": "OpenAI schlägt Alarm: Droht KI-Aktien wie Anthropic und Alphabet neuer Gegenwind?",
+  "snippet_de": "... KI-Sicherheit zu untersuchen. Spezialisierte Trainingsdaten von US-Startups könnten chinesischen Unternehmen dabei helfen, ihre Entwicklung in ...",
+  "published": "2026-12-16T09:09:38+00:00",
+  "first_seen": "2026-12-16T10:13:34+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "d1d6ad7cc88bd87e",
+  "stream": "wider",
+  "url": "https://www.fr.de/politik/bgh-hebt-urteile-im-maskenstreit-gegen-den-bund-auf-zr-94641207.html",
+  "source": "fr.de",
+  "title_de": "BGH hebt Urteile im Maskenstreit gegen den Bund auf - Frankfurter Rundschau",
+  "snippet_de": "Verhandlungsgegenstand sind FFP2-Masken aus der Corona-Pandemie und zahlreiche weitere Verfahren mit Milliardenstreitwert. Richter in Roben sitzen ...",
+  "published": "2026-12-16T07:09:46+00:00",
+  "first_seen": "2026-12-16T10:13:34+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "cf141b5dea0e8afb",
+  "stream": "wider",
+  "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw12-pa-enquete-corona-1151444?fbclid=IwdGRjcAQxItBjbGNrBDEixWV4dG4DYWVtAjExAHNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHsNgVC3GnS0HhJF-6Wr3Y67jh5-7-ebzGJgrhfNE8vUOfqe-vTVE7eU6j7xA_aem_2lHn0yTxUnwPu1fGiUwjxg",
+  "source": "bundestag.de",
+  "title_de": "Leistungsfähigkeit des Gesundheitssystems, Impfstrategie und Forschung - Deutscher Bundestag",
+  "snippet_de": "Die Enquete-Kommission „Aufarbeitung der Corona-Pandemie und Lehren für zukünftige pandemische Ereignisse“ hat sich am Donnerstag, 19.",
+  "published": "2026-12-16T04:18:11+00:00",
+  "first_seen": "2026-12-16T10:13:34+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e82fd138b7ded4cf",
+  "stream": "wider",
+  "url": "https://www.cineplex.de/warburg/film/pandemie-72621000012FWBXJYB",
+  "source": "cineplex.de",
+  "title_de": "Pandemie im Cineplex Warburg",
+  "snippet_de": "Filmplakat zu Pandemie. Pandemie. 2013. 122'. FSK 16. Drama / Action. Keine Spielzeiten. In der koreanischen Stadt Bundang herrscht seit dem Ausbruch ...",
+  "published": "2026-12-15T23:17:00+00:00",
+  "first_seen": "2026-12-16T10:13:34+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "2d893eaef856c48f",
   "stream": "core",
   "url": "https://www.skverlag.de/news/detail/eine-stoerung-kommt-selten-allein",
