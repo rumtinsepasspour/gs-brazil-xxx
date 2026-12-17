@@ -1,5 +1,167 @@
 [
  {
+  "id": "a5d61b4556227cd0",
+  "stream": "core",
+  "url": "https://www.vdi-nachrichten.com/technik/sicherheit-verteidigung/wasserausfall-im-krankenhaus-so-sichern-kliniken-ihre-versorgung/",
+  "source": "vdi-nachrichten.com",
+  "title_de": "Wasserausfall im Krankenhaus: So sichern Kliniken ihre Versorgung - VDI nachrichten",
+  "snippet_de": "Krankenhäuser zählen zur sogenannten kritischen Infrastruktur (Kritis). Mit dem neuen Kritis-Dachgesetz werden vor allem große Häuser verpflichtet, ...",
+  "published": "2026-12-16T21:29:09+00:00",
+  "first_seen": "2026-12-17T03:18:17+00:00",
+  "alerts": [
+   "KRITIS umbrella act"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "bce06fa150a9ef46",
+  "stream": "core",
+  "url": "https://www.energate-messenger.ch/news/269774/bundeskabinett-will-sensible-infrastrukturdaten-schuetzen",
+  "source": "energate-messenger.ch",
+  "title_de": "Bundeskabinett will sensible Infrastrukturdaten schützen - energate messenger Schweiz",
+  "snippet_de": "Das Transparenz-Anpassungsgesetz geht auf das Kritis-Dachgesetz zurück, das eine Strategie zur Resilienz kritischer Infrastrukturen vorsieht. …",
+  "published": "2026-12-16T21:17:48+00:00",
+  "first_seen": "2026-12-17T03:18:17+00:00",
+  "alerts": [
+   "KRITIS umbrella act"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "fe628a9cf3524739",
+  "stream": "core",
+  "url": "https://www.bundesregierung.de/breg-de/aktuelles/kritische-infrastruktur-2466720",
+  "source": "bundesregierung.de",
+  "title_de": "Kabinett: So wird kritische Infrastruktur geschützt | Bundesregierung",
+  "snippet_de": "... KRITIS-Dachgesetz an. Kritische Infrastrukturen sind Einrichtungen mit wichtiger Bedeutung für das staatliche Gemeinwesen, bei deren Ausfall oder ...",
+  "published": "2026-12-16T19:50:46+00:00",
+  "first_seen": "2026-12-17T03:18:17+00:00",
+  "alerts": [
+   "KRITIS umbrella act"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a196030bae2c0f19",
+  "stream": "core",
+  "url": "https://www.skverlag.de/news/detail/wenn-das-selbstverstaendliche-ausfaellt-kritische-infrastrukturen-im-fokus-oa-12712",
+  "source": "skverlag.de",
+  "title_de": "Wenn das Selbstverständliche ausfällt: Kritische Infrastrukturen im Fokus",
+  "snippet_de": "Ein Einzelfall blieb er nicht: Im September wurden am Umspannwerk Preilack nahe Jänschwalde Sprengvorrichtungen entdeckt. Das KRITIS-Dachgesetz ist ...",
+  "published": "2026-12-16T11:52:53+00:00",
+  "first_seen": "2026-12-17T03:18:17+00:00",
+  "alerts": [
+   "KRITIS umbrella act"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "30ee8066f5248d23",
+  "stream": "wider",
+  "url": "https://www.spiegel.de/wirtschaft/klimawandel-peruanische-klaeger-fordern-schutzmassnahmen-von-rwe-vor-gericht-a-18e2f937-9eed-4324-b4dc-b7e811b3e2d5",
+  "source": "spiegel.de",
+  "title_de": "Klimawandel: Peruanische Kläger fordern Schutzmaßnahmen von RWE vor Gericht - DER SPIEGEL",
+  "snippet_de": "Klimawandel: Peruanische Kläger fordern Schutzmaßnahmen von RWE vor Gericht · Landgericht Essen Neue Klage aus Peru gegen RWE – weil der Gletscher ...",
+  "published": "2026-12-17T02:32:02+00:00",
+  "first_seen": "2026-12-17T03:18:17+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "106bd5d9fbd8bb6b",
+  "stream": "wider",
+  "url": "https://evangelische-zeitung.de/studie-hitze-und-niedrigwasser-treten-zunehmend-gleichzeitig-auf/",
+  "source": "evangelische-zeitung.de",
+  "title_de": "Studie: Hitze und Niedrigwasser treten zunehmend gleichzeitig auf - Evangelische Zeitung",
+  "snippet_de": "Der Klimawandel könnte diese Phänomene weiter befördern. Betroffen sei auch die Wirtschaft: Niedrige Pegelstände auf wichtigen Wasserstraßen ...",
+  "published": "2026-12-16T16:51:44+00:00",
+  "first_seen": "2026-12-17T03:18:17+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "bf1da9f5cb13a8b3",
+  "stream": "wider",
+  "url": "https://www.vietnam.vn/de/y-te-the-gioi-dat-nhieu-dau-moc-tich-cuc-trong-nam-2026",
+  "source": "vietnam.vn",
+  "title_de": "Die globale Gesundheit wird im Jahr 2026 viele positive Meilensteine ​​erreichen.",
+  "snippet_de": "Im Weltgesundheitsstatistikbericht 2026 wird darauf hingewiesen, dass sich die durchschnittliche Lebenserwartung weltweit dem Niveau vor der Pandemie ...",
+  "published": "2026-12-17T03:10:36+00:00",
+  "first_seen": "2026-12-17T03:18:17+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "38a7c7755f6e612b",
+  "stream": "wider",
+  "url": "https://www.derwesten.de/verbraucher/klopapier-supermarkt-preise-anstieg-hakle-id302217818.html",
+  "source": "derwesten.de",
+  "title_de": "Wird wieder gebunkert? Beim Klopapier drohen im Supermarkt heftige Preisanstiege",
+  "snippet_de": "Während der Pandemie wurde Klopapier zur Mangelware. Jetzt sollen die Preise für mehrere Produktkategorien stark ansteigen.",
+  "published": "2026-12-16T23:45:59+00:00",
+  "first_seen": "2026-12-17T03:18:17+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "cb38fdd9db274f93",
+  "stream": "wider",
+  "url": "https://www.fnp.de/na-pressemitteilungen/trotz-der-politischen-rahmenbedingungen-wemag-verzeichnet-34-prozent-wachstum-innerhalb-von-sechs-jahren-geschaeftsfuehrer-christopher-schaus-sieht-zr-94641894.html",
+  "source": "fnp.de",
+  "title_de": "Trotz der politischen Rahmenbedingungen / WEMAG verzeichnet 34 Prozent Wachstum ... - FNP",
+  "snippet_de": "... Pandemie, geopolitischen Verwerfungen, Energiekrise, konjunktureller ... Und das in einer Zeit, die von Pandemie, geopolitischen Verwerfungen ...",
+  "published": "2026-12-16T12:36:59+00:00",
+  "first_seen": "2026-12-17T03:18:17+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "00366037d4549114",
   "stream": "core",
   "url": "https://www.stellenanzeigen.de/job/referentin-referent-w-m-d-fuer-den-bereich-zivile-verteidigung-potsdam-jim-457956/",
