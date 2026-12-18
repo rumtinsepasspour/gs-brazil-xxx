@@ -1,5 +1,59 @@
 [
  {
+  "id": "336559b37802da23",
+  "stream": "core",
+  "url": "https://globaloilshock.com/de/stromausfall/",
+  "source": "globaloilshock.com",
+  "title_de": "Stromausfall und Blackout: Zahlen, Vorsorge | GOS - Global Oil Shock",
+  "snippet_de": "Hinweis. Schweiz: Sirenentest, 03.02.2027, jeweils am ersten Mittwoch im Februar; Allgemeiner Alarm um 13:30 Uhr (Bundesamt für Bevölkerungsschutz).",
+  "published": "2026-12-17T23:17:35+00:00",
+  "first_seen": "2026-12-18T02:27:10+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5352de9625a0b805",
+  "stream": "wider",
+  "url": "https://www.facebook.com/washingtonpost/videos/on-the-latest-episode-of-dollars-sense-with-michelle-singletary-climate-economis/1169957162057684/",
+  "source": "facebook.com",
+  "title_de": "On the latest episode of “Dollars & Sense with Michelle Singletary,” climate economist and ...",
+  "snippet_de": "This is a BR24 news interview discussing the economic consequences of climate change in Germany. The segment opens with B-roll footage ...",
+  "published": "2026-12-17T22:36:08+00:00",
+  "first_seen": "2026-12-18T02:27:10+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "823470f4171268d0",
+  "stream": "wider",
+  "url": "https://www.ilsole24ore.com/art/rischio-pandemie-spallanzani-roma-inaugura-super-laboratorio-biosicurezza-AJouGxoC",
+  "source": "ilsole24ore.com",
+  "title_de": "Rischio pandemie, lo Spallanzani di Roma inaugura il super laboratorio di biosicurezza",
+  "snippet_de": "Rischio pandemie, lo Spallanzani di Roma inaugura il super laboratorio di biosicurezza. Taglio del nastro per il primo e unico presidio italiano ...",
+  "published": "2026-12-18T00:37:06+00:00",
+  "first_seen": "2026-12-18T02:27:10+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "a56be3ca2de72bf6",
   "stream": "core",
   "url": "https://wirtschaftsjournal.com/warum-netzbetreiber-kuenftig-weniger-preisgeben-sollen/",
