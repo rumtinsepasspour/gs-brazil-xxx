@@ -1,5 +1,59 @@
 [
  {
+  "id": "4fb697789189d652",
+  "stream": "core",
+  "url": "https://www.florian-zusa.de/meldungen/pakt-fur-den-bevolkerungsschutz-starkes-signal-aber-nur-mit-signifikanter-beteiligung-der-feuerwehren-erfolgversprechend",
+  "source": "florian-zusa.de",
+  "title_de": "Pakt für den Bevölkerungsschutz: Starkes Signal, aber nur mit signifikanter Beteiligung der ...",
+  "snippet_de": "Pakt für den Bevölkerungsschutz: Starkes Signal, aber nur mit signifikanter Beteiligung der Feuerwehren erfolgversprechend. 28.05.2026. Deutscher ...",
+  "published": "2026-12-18T09:23:47+00:00",
+  "first_seen": "2026-12-19T02:17:01+00:00",
+  "alerts": [
+   "Pact for Civil Protection"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c58d91e606e103a1",
+  "stream": "wider",
+  "url": "https://www.wfmz.com/partners/afp/germanys-merz-addresses-critics-with-climate-action-pledge/article_c370db1e-189d-5b95-bc30-68c22b93421d.html",
+  "source": "wfmz.com",
+  "title_de": "Germany's Merz addresses critics with climate action pledge | Afp | wfmz.com",
+  "snippet_de": "German Chancellor Friedrich Merz on Tuesday sought to assuage critics who accuse his government of doing too little against climate change after a ...",
+  "published": "2026-12-18T18:22:17+00:00",
+  "first_seen": "2026-12-19T02:17:01+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "2b54903f5b2e0aa2",
+  "stream": "wider",
+  "url": "https://transition-news.org/neue-doku-deckt-auf-corona-pandemie-ist-die-grosste-wahre-kriminalgeschichte",
+  "source": "transition-news.org",
+  "title_de": "Neue Doku deckt auf: Corona-«Pandemie» ist «die größte wahre Kriminalgeschichte aller Zeiten»",
+  "snippet_de": "Demnächst wird es einen neuen Dokumentarfilm geben, der aufzeigt, dass es bei der globalen Corona-«Pandemie» um die Umsetzung eines (…)",
+  "published": "2026-12-18T23:14:35+00:00",
+  "first_seen": "2026-12-19T02:17:01+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "8af1b7ad938efcb9",
   "stream": "core",
   "url": "https://www.kritis-kompass.de/blog",
