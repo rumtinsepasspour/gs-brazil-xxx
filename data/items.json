@@ -1,5 +1,23 @@
 [
  {
+  "id": "5e55f5a41048a160",
+  "stream": "wider",
+  "url": "https://www.rheinpfalz.de/startseite_artikel,-warum-notaufnahmen-voll-sind-und-was-eine-geb%C3%BChr-%C3%A4ndert-_arid,5959919.html",
+  "source": "rheinpfalz.de",
+  "title_de": "Warum Notaufnahmen voll sind - und was eine Gebühr ändert - Baden-Württemberg - Die Rheinpfalz",
+  "snippet_de": "In der Corona-Pandemie brach die Zahl ein. Projektion: Mehr Fälle bis ... NotaufnahmeBarmerBaden-WürttembergStuttgartCorona-PandemieBad WaldseeWaldsee.",
+  "published": "2026-12-19T15:37:59+00:00",
+  "first_seen": "2026-12-20T01:58:25+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "32b1765fa1ec8390",
   "stream": "core",
   "url": "https://www.erneuerbareenergien.de/energiemarkt/energierecht/drohnen-ueber-umspannwerken-wer-prueft-das-risiko-fuer-die-stromversorgung",
