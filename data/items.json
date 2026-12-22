@@ -1,5 +1,41 @@
 [
  {
+  "id": "82ae52c026aa6c1f",
+  "stream": "wider",
+  "url": "https://ground.news/article/deutsche-telekom-to-bid-for-eu-support-for-bavarian-data-center_21d8c9",
+  "source": "ground.news",
+  "title_de": "Deutsche Telekom to Bid for EU Support for Bavarian Data Center - Ground News",
+  "snippet_de": "Bavaria's AI Giga Factory: Billion Plan with Clump Risk ... Due to Its Debts, Germany Is Facing a “Big Explosion” in Its Economy. Artificial ...",
+  "published": "2026-12-21T22:33:25+00:00",
+  "first_seen": "2026-12-22T03:57:21+00:00",
+  "alerts": [
+   "Germany and AI risk (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "59c6e400279beeb1",
+  "stream": "wider",
+  "url": "https://www.it-boltwise.de/mittelstand-warnt-vor-luecken-in-krisenvorsorge-und-kritischer-infrastruktur.html",
+  "source": "it-boltwise.de",
+  "title_de": "Mittelstand warnt vor Lücken in Krisenvorsorge und kritischer Infrastruktur - it boltwise",
+  "snippet_de": "Bitte vergessen Sie nicht in der eMail die Artikel-Headline zu nennen: \"Mittelstand warnt vor Lücken in Krisenvorsorge und kritischer Infrastruktur\".",
+  "published": "2026-12-21T14:58:57+00:00",
+  "first_seen": "2026-12-22T03:57:21+00:00",
+  "alerts": [
+   "Preparedness (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "abf474470a660510",
   "stream": "core",
   "url": "https://www.vbew.de/seminars/seminar/umsetzung-des-kritis-dachgesetzes-fuer-versorger-schutz-vor-physischen-bedrohungen-und-sabotage-2027-03-09",
