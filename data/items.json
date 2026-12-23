@@ -1,5 +1,293 @@
 [
  {
+  "id": "36e76b7cf36f2704",
+  "stream": "core",
+  "url": "https://oplan.de/tag/exportkontrollen/",
+  "source": "oplan.de",
+  "title_de": "Exportkontrollen-Archiv - Operationsplan Deutschland",
+  "snippet_de": "... , Wirtschaft · Operationsplan Deutschland. Europas Sicherheitslage, verständlich erklärt. Glossar · Kontakt · Impressum · Datenschutz. © 2026 KRITIS & ...",
+  "published": "2026-12-22T23:45:04+00:00",
+  "first_seen": "2026-12-23T03:22:39+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "989877d399cd17e8",
+  "stream": "core",
+  "url": "https://oplan.de/tag/globalisierung/",
+  "source": "oplan.de",
+  "title_de": "Globalisierung-Archiv - Operationsplan Deutschland",
+  "snippet_de": "... , Usbekistan · Operationsplan Deutschland. Europas Sicherheitslage, verständlich erklärt. Glossar · Kontakt · Impressum · Datenschutz. © 2026 KRITIS & ...",
+  "published": "2026-12-22T18:55:22+00:00",
+  "first_seen": "2026-12-23T03:22:39+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "43fecf11a99eaa86",
+  "stream": "core",
+  "url": "https://oplan.de/tag/meldepflichtiges-ereignis/",
+  "source": "oplan.de",
+  "title_de": "Meldepflichtiges Ereignis-Archiv - Operationsplan Deutschland",
+  "snippet_de": "... , Zivilschutz · Operationsplan Deutschland. Europas Sicherheitslage, verständlich erklärt. Glossar · Kontakt · Impressum · Datenschutz. © 2026 KRITIS ...",
+  "published": "2026-12-22T15:29:28+00:00",
+  "first_seen": "2026-12-23T03:22:39+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "480def020daebaff",
+  "stream": "core",
+  "url": "https://www.facebook.com/Nordkurier/posts/-die-afd-und-der-operationsplan-deutschland-f%C3%BCr-die-verteidigung-europas-ist-sac/1785317016938166/",
+  "source": "facebook.com",
+  "title_de": "Die AfD und der Operationsplan Deutschland: Für die Verteidigung Europas ist Sachsen-Anhalt ...",
+  "snippet_de": "Die AfD und der Operationsplan Deutschland: Für die Verteidigung Europas ist Sachsen-Anhalt für die Nato unverzichtbar. Doch wie viel darf die...",
+  "published": "2026-12-22T13:49:29+00:00",
+  "first_seen": "2026-12-23T03:22:39+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "62f67680fbb39855",
+  "stream": "core",
+  "url": "https://oplan.de/tag/frontlinie/",
+  "source": "oplan.de",
+  "title_de": "Frontlinie-Archiv - Operationsplan Deutschland",
+  "snippet_de": "... Operationsplan Deutschland. Europas Sicherheitslage, verständlich erklärt. Glossar · Kontakt · Impressum · Datenschutz. © 2026 KRITIS & cyber.",
+  "published": "2026-12-22T10:41:17+00:00",
+  "first_seen": "2026-12-23T03:22:39+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a52b4bc824bcc71e",
+  "stream": "core",
+  "url": "https://oplan.de/tag/ausschussueberweisungen/",
+  "source": "oplan.de",
+  "title_de": "Ausschussüberweisungen-Archiv - Operationsplan Deutschland",
+  "snippet_de": "... , Recht · Operationsplan Deutschland. Europas Sicherheitslage, verständlich erklärt. Glossar · Kontakt · Impressum · Datenschutz. © 2026 KRITIS & ...",
+  "published": "2026-12-22T05:58:27+00:00",
+  "first_seen": "2026-12-23T03:22:39+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "bf1a3096a9ea14c0",
+  "stream": "core",
+  "url": "https://oplan.de/tag/vorfallbericht/",
+  "source": "oplan.de",
+  "title_de": "Vorfallbericht-Archiv - Operationsplan Deutschland",
+  "snippet_de": "Der… Brandschutz, Energie, Kernkraftsicherheit, Kernkraftwerk, Philippsburg, Sicherheit, Vorfallbericht · Operationsplan Deutschland. Europas ...",
+  "published": "2026-12-22T02:01:16+00:00",
+  "first_seen": "2026-12-23T03:22:39+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "ba3862240fd42659",
+  "stream": "core",
+  "url": "https://oplan.de/tag/asw-west/",
+  "source": "oplan.de",
+  "title_de": "ASW West-Archiv - Operationsplan Deutschland",
+  "snippet_de": "... , Sicherheit · Operationsplan Deutschland. Europas Sicherheitslage, verständlich erklärt. Glossar · Kontakt · Impressum · Datenschutz. © 2026 KRITIS & ...",
+  "published": "2026-12-21T22:18:38+00:00",
+  "first_seen": "2026-12-23T03:22:39+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "b012af748272a23c",
+  "stream": "core",
+  "url": "https://www.main-echo.de/region/kreis-miltenberg/das-nachhaltigeste-gebaeude-im-kreis-miltenberg-thw-unterkunft-entsteht-im-baukastensystem-art-8841155",
+  "source": "main-echo.de",
+  "title_de": "Das nachhaltigste Gebäude im Kreis Miltenberg: THW-Unterkunft entsteht im Baukastensystem",
+  "snippet_de": "Immerhin: Seit 2025 sind durch den \"Pakt für den Bevölkerungsschutz\" alle 200 Bauten vollständig finanziert. Der erste Spatenstich des ...",
+  "published": "2026-12-23T00:00:15+00:00",
+  "first_seen": "2026-12-23T03:22:39+00:00",
+  "alerts": [
+   "Pact for Civil Protection"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "ca2b9590ef16766d",
+  "stream": "wider",
+  "url": "https://cepr.org/voxeu/columns/labour-market-tightness-and-wage-inequality-lessons-germanys-remarkable-reversal",
+  "source": "cepr.org",
+  "title_de": "Labour market tightness and wage inequality: Lessons from Germany's remarkable reversal",
+  "snippet_de": "Germany experienced a sharp rise in wage inequality in the decades ... Climate Change · Competition Policy · COVID-19 · Development & Growth ...",
+  "published": "2026-12-23T01:04:57+00:00",
+  "first_seen": "2026-12-23T03:22:39+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c5282f24d3af9a73",
+  "stream": "wider",
+  "url": "https://www.wochenblatt.net/muehlhausen-ehingen/c-nachrichten/muehlhausen-ehingen-beschliesst-solarpark-welschinger-fussweg_a165896",
+  "source": "wochenblatt.net",
+  "title_de": "Mühlhausen-Ehingen beschließt Solarpark Welschinger Fußweg - Singener Wochenblatt",
+  "snippet_de": "Solarpark Klimawandel. Kommentare. Ältere Kommentare anzeigen. Kommentare sind deaktiviert. Themen der Woche · Solarpark Klimawandel. Meistgelesene ...",
+  "published": "2026-12-22T21:28:06+00:00",
+  "first_seen": "2026-12-23T03:22:39+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "d42bc91fb7a44ce7",
+  "stream": "wider",
+  "url": "https://www.vietnam.vn/de/lhq-tim-cach-dua-phan-bon-qua-eo-bien-hormuz",
+  "source": "vietnam.vn",
+  "title_de": "Die UN versucht, Düngemittel über die Straße von Hormuz zu bringen. - Vietnam.vn",
+  "snippet_de": "Ziel ist es, den Druck auf die landwirtschaftliche Produktion und die globale Ernährungssicherheit zu verringern. Báo Sài Gòn Giải phóng•22/12/2026 ...",
+  "published": "2026-12-23T00:54:11+00:00",
+  "first_seen": "2026-12-23T03:22:39+00:00",
+  "alerts": [
+   "Food security (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "57bb99b449478b4d",
+  "stream": "wider",
+  "url": "https://polymarket.com/de/event/ebola-pandemic-in-2027",
+  "source": "polymarket.com",
+  "title_de": "Ebola-Pandemie im Jahr 2027? Prognosen & Quoten | Polymarket",
+  "snippet_de": "Sieh dir Echtzeit-Quoten fuer \"Ebola-Pandemie im Jahr 2027?\" vom 23. Dezember 2026 an und handle auf dem groessten Prognosemarkt der Welt™",
+  "published": "2026-12-23T00:41:22+00:00",
+  "first_seen": "2026-12-23T03:22:39+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "57055de1cc5dc710",
+  "stream": "wider",
+  "url": "https://www.rd.nl/a/kamelencorona-duikt-op-in-china-moeten-we-nieuwe-pandemie-vrezen",
+  "source": "rd.nl",
+  "title_de": "Kamelencorona duikt op in China: moeten we nieuwe pandemie vrezen?",
+  "snippet_de": "Drie mensen in China zijn besmet geraakt met het MERS-virus, bleek zondag. Een van hen is overleden. Wordt dit het begin van een pandemie, zoals zeven ...",
+  "published": "2026-12-23T00:24:46+00:00",
+  "first_seen": "2026-12-23T03:22:39+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "ffc476897f6e6d07",
+  "stream": "wider",
+  "url": "https://www.headliner.nl/item/kamelencorona-duikt-op-in-china-moeten-we-nieuwe-pandemie-vrezen-refdb-126002",
+  "source": "headliner.nl",
+  "title_de": "Kamelencorona duikt op in China: moeten we nieuwe pandemie vrezen? - Headliner.nl",
+  "snippet_de": "Kamelencorona duikt op in China: moeten we nieuwe pandemie vrezen? dinsdag, 22 december 2026 (20:07) - Reformatorisch Dagblad. In dit artikel: Drie ...",
+  "published": "2026-12-22T23:03:56+00:00",
+  "first_seen": "2026-12-23T03:22:39+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f972bb9ba1d9add5",
+  "stream": "wider",
+  "url": "https://www.nn.de/region/schwabach/neue-regel-fur-aussenbewirtung-auf-schwabachs-konigsplatz-1.15402546",
+  "source": "nn.de",
+  "title_de": "Neue Regel für Außenbewirtung auf Schwabachs Königsplatz - NN.de",
+  "snippet_de": "Schwabach - Seit der Pandemie gibt es große Freischankflächen für die Gastronomiebetriebe rund um den Schwabacher Marktplatz.",
+  "published": "2026-12-22T22:44:59+00:00",
+  "first_seen": "2026-12-23T03:22:39+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "a52bdb0adcaa2f6a",
   "stream": "core",
   "url": "https://de.linkedin.com/pulse/kritis-dachgesetz-der-regulatorische-rahmen-steht-die-jan-hesselbarth-z065e",
