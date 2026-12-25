@@ -1,5 +1,59 @@
 [
  {
+  "id": "c37e4f7a69f240ad",
+  "stream": "wider",
+  "url": "https://uk.news.yahoo.com/why-afd-wants-unravel-covid-160500873.html",
+  "source": "uk.news.yahoo.com",
+  "title_de": "Why the AfD wants to unravel the COVID debate again - Yahoo News UK",
+  "snippet_de": "... Germany (AfD), is determined to launch yet another parliamentary inquiry into the government's handling of the COVID-19 pandemic. It seems ...",
+  "published": "2026-12-24T22:34:28+00:00",
+  "first_seen": "2026-12-25T03:11:48+00:00",
+  "alerts": [
+   "Germany and pandemic (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "fc922546b4121589",
+  "stream": "wider",
+  "url": "https://eu.36kr.com/de/p/4126175661759232",
+  "source": "eu.36kr.com",
+  "title_de": "Von OpenAI bis Anthropic: Führende Anbieter von Großsprachmodellen als zentrales ...",
+  "snippet_de": "Das Risiko großer KI-Modelle ist von einer Vorwarnung zur Realität geworden. Am 13. Dezember 2026 traf sich der australische Premierminister Anthony ...",
+  "published": "2026-12-25T00:46:22+00:00",
+  "first_seen": "2026-12-25T03:11:48+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8de771592986bf7d",
+  "stream": "wider",
+  "url": "https://www.pzc.nl/oscar-garschagen/de-broodrooster-van-clint-eastwood~a4061ccb/",
+  "source": "pzc.nl",
+  "title_de": "De broodrooster van Clint Eastwood | Extra | PZC.nl",
+  "snippet_de": "Wen maar vast aan de volgende pandemie. column oscar garschagen. Wen maar vast aan de volgende pandemie. 1. Wen maar vast aan de volgende pandemie.",
+  "published": "2026-12-25T00:03:16+00:00",
+  "first_seen": "2026-12-25T03:11:48+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "672edbd7fd3c0a5a",
   "stream": "core",
   "url": "https://www.jungewelt.de/artikel/535789.neuer-marinest%C3%BCtzpunkt-an-der-emsm%C3%BCndung.html",
@@ -12906,42 +12960,6 @@
   "first_seen": "2026-12-18T02:27:10+00:00",
   "alerts": [
    "Bundesamt für Bevölkerungsschutz"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "5352de9625a0b805",
-  "stream": "wider",
-  "url": "https://www.facebook.com/washingtonpost/videos/on-the-latest-episode-of-dollars-sense-with-michelle-singletary-climate-economis/1169957162057684/",
-  "source": "facebook.com",
-  "title_de": "On the latest episode of “Dollars & Sense with Michelle Singletary,” climate economist and ...",
-  "snippet_de": "This is a BR24 news interview discussing the economic consequences of climate change in Germany. The segment opens with B-roll footage ...",
-  "published": "2026-12-17T22:36:08+00:00",
-  "first_seen": "2026-12-18T02:27:10+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "823470f4171268d0",
-  "stream": "wider",
-  "url": "https://www.ilsole24ore.com/art/rischio-pandemie-spallanzani-roma-inaugura-super-laboratorio-biosicurezza-AJouGxoC",
-  "source": "ilsole24ore.com",
-  "title_de": "Rischio pandemie, lo Spallanzani di Roma inaugura il super laboratorio di biosicurezza",
-  "snippet_de": "Rischio pandemie, lo Spallanzani di Roma inaugura il super laboratorio di biosicurezza. Taglio del nastro per il primo e unico presidio italiano ...",
-  "published": "2026-12-18T00:37:06+00:00",
-  "first_seen": "2026-12-18T02:27:10+00:00",
-  "alerts": [
-   "Pandemic (German)"
   ],
   "headline_en": null,
   "summary_en": null,
