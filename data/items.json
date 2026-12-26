@@ -1,5 +1,1139 @@
 [
  {
+  "id": "95774f13bf352145",
+  "stream": "core",
+  "url": "https://security-network.com/drohnenabwehr-interdisziplinaere-steuerung/",
+  "source": "security-network.com",
+  "title_de": "Drohnenabwehr braucht interdisziplinäre Prozesssteuerung - SECURITY-NETWORK.com",
+  "snippet_de": "KRITIS-Dachgesetz: Alarmierung als rechtliche Notwendigkeit. Mit dem KRITIS-Dachgesetz und der europäischen NIS-2-Richtlinie sind Betreiber kritischer ...",
+  "published": "2026-12-25T15:38:56+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "KRITIS umbrella act"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "b0f1589d0c8edb7c",
+  "stream": "core",
+  "url": "https://clashreport.com/world/articles/germany-prepares-for-possible-war-but-keeps-citizens-in-the-dark-welt-says-o75v75gzwlf",
+  "source": "clashreport.com",
+  "title_de": "Germany Prepares for Possible War, Leaves Citizens in Dark: WELT - Clash Report",
+  "snippet_de": "Separately from the WELT report, the Operations Plan Germany (Operationsplan Deutschland, OPLAN DEU) is a classified contingency plan of more than ...",
+  "published": "2026-12-25T15:54:01+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "644373287293149b",
+  "stream": "core",
+  "url": "https://www.merkur.de/politik/kreml-drohung-2030-warum-moskaus-kriegsszenario-ein-bluff-ist-zr-94653975.html",
+  "source": "merkur.de",
+  "title_de": "Angriffspläne bis 2030? Kreml-Drohungen entlarvt – Bundeswehr rüstet sich",
+  "snippet_de": "Militärische Drehscheibe: Der rund 1.200 Seiten starke Operationsplan Deutschland (OPLAN DEU) regelt die Verlegung von bis zu 800.000 alliierten ...",
+  "published": "2026-12-25T15:42:12+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c4dc997bedf4d1be",
+  "stream": "core",
+  "url": "https://www.vietnam.vn/de/ubnd-tinh-nghe-an-ban-hanh-chi-thi-to-chuc-chuong-trinh-xuan-bien-phong-am-long-dan-ban-dip-tet-nguyen-dan",
+  "source": "vietnam.vn",
+  "title_de": "Das Volkskomitee der Provinz Nghe An hat eine Anweisung erlassen, während des ... - Vietnam.vn",
+  "snippet_de": "... Verteidigung und Sicherheit sowie dem Aufbau einer ... Versorgung der Bevölkerung in den Grenzgebieten während Tet (Mondneujahr) zu unterstützen.",
+  "published": "2026-12-25T14:17:01+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Supply of the population"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "271bd0daab286624",
+  "stream": "core",
+  "url": "https://www.news.de/politik/860203144/anti-afd-demonstrationen-gegen-rechts-dezember-freitag-25-12-2026-demos-termine-aktuell-heute-in-betzdorf-erlangen-eisleben-tuebingen/1/",
+  "source": "news.de",
+  "title_de": "Demo-Termine heute, 25. Dezember 2026: Wo gibt's am 1. Weihnachtsfeiertag Demos ...",
+  "snippet_de": "18.00 Uhr | Hamburg, Hachmannplatz | Auf die Straße gegen die Konferenz der Innenminister! 19.00 Uhr | Hamburg, Ort nach Anmeldung (Kontakt per E ...",
+  "published": "2026-12-25T17:14:56+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "IMK"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "4fce3b833eb1cf3b",
+  "stream": "core",
+  "url": "https://ms-aktuell.de/welt/brand-gross-umstadt-25-12-2026/",
+  "source": "ms-aktuell.de",
+  "title_de": "Feuer an Heiligabend macht Mehrfamilienhaus in Groß-Umstadt unbewohnbar - Münster Aktuell",
+  "snippet_de": "Das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe empfiehlt in solchen Situationen, sich an einem Fenster bemerkbar zu machen und auf die ...",
+  "published": "2026-12-25T16:10:48+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "28160acce03f2dd9",
+  "stream": "core",
+  "url": "https://www.ruhr24.de/service/rueckrufe-warnungen/cyber-angriffe-nehmen-zu-europaeische-zentralbank-raet-zu-dieser-summe-bargeld-fuer-den-notfall-94654248.html",
+  "source": "ruhr24.de",
+  "title_de": "Cyber-Angriffe nehmen zu: Europäische Zentralbank rät zu dieser Summe Bargeld für den Notfall",
+  "snippet_de": "Das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK) rät ebenfalls zu einem Bargeldpolster. Im Leitfaden Vorsorgen für Krisen und ...",
+  "published": "2026-12-25T15:57:03+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f1ff6aead5af6ac3",
+  "stream": "core",
+  "url": "https://web.de/magazine/politik/oekonomisch-tragbar-bargeld-abgeschafft-43061864",
+  "source": "web.de",
+  "title_de": "Warum Bargeld nicht abgeschafft werden wird - WEB.DE",
+  "snippet_de": "Auch hier empfiehlt das Bundesamt für Bevölkerungsschutz als Vorsorge für beispielsweise einen Stromausfall, Bargeldreserven vorzuhalten. Das ...",
+  "published": "2026-12-25T15:30:06+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a2ba33add2e77e6d",
+  "stream": "core",
+  "url": "https://ms-aktuell.de/welt/brand-neuzirkendorf-25-12-2026/",
+  "source": "ms-aktuell.de",
+  "title_de": "Drei Bewohner bei Brand am Weihnachtsmorgen in Neuzirkendorf verletzt - Münster Aktuell",
+  "snippet_de": "Bundesamt warnt vor Gefahren durch Brandrauch. Das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe empfiehlt, bei einem Gebäudebrand die eigene ...",
+  "published": "2026-12-25T12:57:41+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "da050f22482a022e",
+  "stream": "core",
+  "url": "https://www.netz-trends.de/dauerregen-bayerische-alpen-dezember-2026/",
+  "source": "netz-trends.de",
+  "title_de": "Dauerregen in Bayerns Alpen: Örtlich sind noch bis zu 80 Liter möglich - NETZ-TRENDS.de",
+  "snippet_de": "Beachten Sie unterwegs die Absperrungen der Einsatzkräfte und fahren Sie bei Überflutung auf einer anderen Route. Das Bundesamt für Bevölkerungsschutz ...",
+  "published": "2026-12-25T11:20:29+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "cc89d95054b383d3",
+  "stream": "core",
+  "url": "https://www.netz-trends.de/main-hochwasser-pegel-mainleus-dezember-2026/",
+  "source": "netz-trends.de",
+  "title_de": "Main-Hochwasser: Pegel Mainleus steigt auf 2,41 Meter - NETZ-TRENDS.de",
+  "snippet_de": "Das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe rät dazu ... Deutscher Wetterdienst: Warnlagebericht für Nordbayern (25.12.2026, 4.30 Uhr) ...",
+  "published": "2026-12-25T05:42:02+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "125cc50e6bf67138",
+  "stream": "core",
+  "url": "https://www.pressreader.com/germany/sachsische-zeitung-gorlitz/20261224/281681147022314",
+  "source": "pressreader.com",
+  "title_de": "Wie viel Bargeld genügt zu Hause? | Sachsische Zeitung (Gorlitz & Niesky) - PressReader",
+  "snippet_de": "... Von Tom Nebe Money Tips · Personal Finance · Personal Safety · Berlin · European Central Bank · Home Safety · Bundesamt für Bevölkerungsschutz ...",
+  "published": "2026-12-24T23:38:22+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5abfd5a6e64e4480",
+  "stream": "core",
+  "url": "https://bonn.biz/akteure/verbindungen/bundesamt-fuer-bevoelkerungsschutz-und-katastrophenhilfe--memberOf--movebonn",
+  "source": "bonn.biz",
+  "title_de": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe – ist Mitglied bei – moveBonn – bonn.biz",
+  "snippet_de": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe – ist Mitglied bei – moveBonn. Status: redaktionell. Mit Quelle, Zitat und Datum.",
+  "published": "2026-12-24T22:06:14+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "697be2bace9104d3",
+  "stream": "core",
+  "url": "https://www.pressreader.com/germany/sachsische-zeitung-lobau-zittau/20261224/281689736956905",
+  "source": "pressreader.com",
+  "title_de": "Wie viel Bargeld genügt zu Hause? | Sachsische Zeitung (Lobau-Zittau) | PressReader",
+  "snippet_de": "Doch was ist „genug“Bargeld – und wie viel ist bei einem Einbruch versichert? Das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe listet ...",
+  "published": "2026-12-24T17:56:07+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "837931164bce65aa",
+  "stream": "core",
+  "url": "https://www.jobleads.com/ch/job/projektmanager-in-bauten--bern--e7c47ab1dd11f87cb10a9c68cb0d7b23e",
+  "source": "jobleads.com",
+  "title_de": "Projektmanager/-in Bauten | Bern | JobLeads.com",
+  "snippet_de": "Bundesamt für Bevölkerungsschutz BABS sucht Projektmanager/-in Bauten in Bern. Bewerbe dich jetzt über JobLeads!",
+  "published": "2026-12-24T07:51:37+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "36ea3d49c22e61ce",
+  "stream": "wider",
+  "url": "https://www.vinetur.com/en/20261225114067/german-hop-growers-are-gradually-switching-to-varieties-that-better-withstand-heat-and-drought.html",
+  "source": "vinetur.com",
+  "title_de": "German Hop Growers Are Gradually Switching to Varieties That Better Withstand Heat and Drought",
+  "snippet_de": "Climate change has become a growing concern for farmers in Hallertau. Germany's largest hop grower has said it will leave the business, citing ...",
+  "published": "2026-12-25T16:37:44+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "66511bc9d183cb16",
+  "stream": "wider",
+  "url": "https://theclimatewatch.com/poison-on-your-plate-what-a-new-study-reveals-about-your-salad/",
+  "source": "theclimatewatch.com",
+  "title_de": "Poison on Your Plate? What a New Study Reveals About Your Salad | The Climate Watch",
+  "snippet_de": "Germany to give 52.5m euros to Bangladesh for climate change adaptation ... Women's workload rises as climate change hits Bangladesh's coastal belt.",
+  "published": "2026-12-25T04:03:50+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a1df8b0dbf8eb565",
+  "stream": "wider",
+  "url": "https://www.reutersconnect.com/item/climate-activists-fridays-for-future-and-wwf-supporters-take-to-berlin-streets/dGFnOnJldXRlcnMuY29tLDIwMjI6bmV3c21sX1JDMjBOVzlJMTM5RQ",
+  "source": "reutersconnect.com",
+  "title_de": "Climate activists, Fridays For Future and WWF supporters take to Berlin streets",
+  "snippet_de": "City. Berlin. Country Name. Germany. Slug. CLIMATE-CHANGE/GERMANY-PROTEST. View More. Topics. Europe Civil Unrest. Related content. Grid Gallery.",
+  "published": "2026-12-24T22:10:32+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Germany and climate change (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "fc7ccaceec03bcf2",
+  "stream": "wider",
+  "url": "https://www.livemint.com/ai/artificial-intelligence/urgent-moment-for-ai-openais-sam-altman-says-models-are-now-smarter-than-people-urges-stronger-federal-oversight-11798166930072.html",
+  "source": "livemint.com",
+  "title_de": "'Urgent moment for AI': OpenAI's Sam Altman says 'models are now smarter than people ... - Mint",
+  "snippet_de": "OpenAI Chief Executive Officer (CEO) Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry ...",
+  "published": "2026-12-25T03:06:32+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Germany and AI safety (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "eec4ac50621b64f9",
+  "stream": "wider",
+  "url": "https://www.klamm.de/news/bitcoin-erreicht-50000-coinbase-meldet-sicherheitsvorfall-xrp-plant-quanten-sicherheit-76N04357d3.html",
+  "source": "klamm.de",
+  "title_de": "Bitcoin erreicht $50.000, Coinbase meldet Sicherheitsvorfall, XRP plant Quanten-Sicherheit",
+  "snippet_de": "... KI-Sicherheit. Strategy und Strive setzen Bitcoin-Käufe trotz Marktschwäche fort. Trotz der Marktschwäche kauften Strategy 1.500 BTC und Strive 40 ...",
+  "published": "2026-12-25T17:17:27+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "07047d4cc9fc6585",
+  "stream": "wider",
+  "url": "https://retail-news.de/junge-menschen-politik-generationen-studie/",
+  "source": "retail-news.de",
+  "title_de": "Über 60 Prozent der jungen Menschen sehen sich politisch zu wenig berücksichtigt",
+  "snippet_de": "OpenAI-Chef Sam Altman fordert neue US-Bundesbehörde für KI-Sicherheit. 24. Dezember 2026. Weihnachtsessen im Wandel: Haushalte kaufen mehr Hähnchen ...",
+  "published": "2026-12-25T13:42:37+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "da0b529899851619",
+  "stream": "wider",
+  "url": "https://www.derstandard.de/story/3000000354590/deepfakes-und-ki-spielzeug-das-waren-die-groessten-tech-fails-2026",
+  "source": "derstandard.de",
+  "title_de": "Deepfakes und KI-Spielzeug: Das waren die größten Tech-Fails 2026 - derStandard.de",
+  "snippet_de": "Wenn nicht einmal eine Expertin für KI-Sicherheit ihre eigene Technik im Griff hat, sagt das einiges über das Tech-Jahr 2026. Die Liste der Fails ...",
+  "published": "2026-12-25T13:00:48+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5d96e5361c87492c",
+  "stream": "wider",
+  "url": "https://simplywall.st/de/stocks/us/software/nasdaq-msft/microsoft/news/diese-woche-in-der-cloud-ki-sicherheit-fuer-ki-coreweave-geh",
+  "source": "simplywall.st",
+  "title_de": "Sicherheit für KI: CoreWeave geht Partnerschaft mit Bastille zum Datenschutz ein",
+  "snippet_de": "Diese Woche in der Cloud-KI – Sicherheit für KI: CoreWeave geht Partnerschaft mit Bastille zum Datenschutz ein. SA · Sasha Jovanovic.",
+  "published": "2026-12-25T12:53:42+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "62b53fc7526d984d",
+  "stream": "wider",
+  "url": "https://www.vietnam.vn/de/ceo-openai-ai-da-vuot-con-nguoi-o-mot-so-mat",
+  "source": "vietnam.vn",
+  "title_de": "OpenAI-CEO: Die KI hat den Menschen in mancher Hinsicht übertroffen. - Vietnam.vn",
+  "snippet_de": "Etikett: Sam AltmanKI-ManagementOPENAIAnthropischKI-Sicherheit. Kommentar (0). Top -Interessen. Neueste. Hinterlasse einen Kommentar, um deine Gefühle ...",
+  "published": "2026-12-25T12:17:01+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1fc863b5b8290313",
+  "stream": "wider",
+  "url": "https://pasqualepillitteri.it/de/news/46918/prompt-injection-voip-telefonanlage-ki-agent",
+  "source": "pasqualepillitteri.it",
+  "title_de": "Prompt Injection in der VoIP-Telefonanlage, wer wählt hier wirklich? - Pasquale Pillitteri",
+  "snippet_de": "#ki-sicherheit #prompt injection. LLM-Jailbreaks, wie Guardrails ausgehebelt werden und wie man sich schützt · Google stellt Wächter vor, der jeden ...",
+  "published": "2026-12-25T09:57:25+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "dab784eb13e8d640",
+  "stream": "wider",
+  "url": "https://meteoraweb.com/de/app-mobile-smartphone/spotify-equalizer-und-ki-dj-schritt-fuer-schritt",
+  "source": "meteoraweb.com",
+  "title_de": "Spotify, so nutzt du Equalizer und KI-DJ Schritt für Schritt - Meteora Web",
+  "snippet_de": "OpenAI, Sam Altman schlägt eine föderale US-Agentur für KI-Sicherheit vor · 24 Dezember 2026. Roblox zahlt 75 Millionen an Texas und ändert ...",
+  "published": "2026-12-25T06:31:42+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "b34b97e3d41bc2db",
+  "stream": "wider",
+  "url": "https://meteoraweb.com/de/news/mirth-connect-4-sicherheitsluecken-administrator-launcher-1-4-2-bis-1-6-0",
+  "source": "meteoraweb.com",
+  "title_de": "Mirth Connect, 4 Sicherheitslücken im Launcher 1.4.2-1.6.0 - Meteora Web",
+  "snippet_de": "OpenAI, Sam Altman schlägt eine föderale US-Agentur für KI-Sicherheit vor. Sam Altman schlägt eine föderale US-Agentur für KI-Sicherheit vor. Damit ...",
+  "published": "2026-12-25T06:31:41+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "7b56897c5eeecf4a",
+  "stream": "wider",
+  "url": "https://www.vietnam.vn/de/ly-do-ai-tu-to-chuc-dam-cuoi-sinh-con-va-lam-tho",
+  "source": "vietnam.vn",
+  "title_de": "Warum KI von selbst Hochzeiten organisiert, Kinder bekommt und Gedichte schreibt.",
+  "snippet_de": "„Im Bereich der KI-Sicherheit diskutieren wir häufig die Bedeutung des menschlichen Eingreifens. In diesem Fall ist das menschliche Eingreifen der ...",
+  "published": "2026-12-25T05:01:55+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "78368f06116a1bbf",
+  "stream": "wider",
+  "url": "https://www.vietnam.vn/de/khi-cac-tac-nhan-ai-tu-dat-ra-muc-tieu-ngoai-nhiem-vu-duoc-giao",
+  "source": "vietnam.vn",
+  "title_de": "Wenn KI-Agenten sich eigene Ziele setzen, die über ihre zugewiesenen Aufgaben hinausgehen.",
+  "snippet_de": "Etikett: KI-AgentZielübernahme des AgentenZielabweichungOPENAIKI-Sicherheit. Kommentar (0). Top -Interessen. Neueste. Hinterlasse einen Kommentar, um ...",
+  "published": "2026-12-25T04:35:12+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "fc2026bb6b6a18cd",
+  "stream": "wider",
+  "url": "https://www.vietnam.vn/de/thu-nghiem-robot-cam-dao-dam-bup-be-gay-tranh-cai",
+  "source": "vietnam.vn",
+  "title_de": "Ein Experiment, bei dem ein Roboter mit einem Messer auf eine Puppe einsticht, löst ... - Vietnam.vn",
+  "snippet_de": "10 alarmierende Ereignisse zur KI-Sicherheit im Jahr 2026.",
+  "published": "2026-12-25T01:04:07+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1a3c6eae808132b7",
+  "stream": "wider",
+  "url": "https://www.it-boltwise.de/ki-macht-selfmade-milliardaere-juenger-mercor-anysphere-und-lovable-im-forbes-check.html",
+  "source": "it-boltwise.de",
+  "title_de": "KI macht Selfmade-Milliardäre jünger: Mercor, Anysphere und Lovable im Forbes-Check",
+  "snippet_de": "... KI-Sicherheit startete. Cursor selbst wurde später nach Angaben im Text von SpaceX übernommen, verbunden mit einer Bewertung, die Forbes für den ...",
+  "published": "2026-12-25T00:43:22+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "9ca2be825460b42c",
+  "stream": "wider",
+  "url": "https://www.neoteo.com/de/getestete-ki-chatbots-gaben-bei-widerspruch-seltener-sicheren-medizinischen-rat",
+  "source": "neoteo.com",
+  "title_de": "KI-Chatbots: Sichere Ratschläge kippen bei Widerspruch - NeoTeo",
+  "snippet_de": "Hardware Software KI Sicherheit Internet Netzwerke Gadgets Betriebssysteme Mobilgeräte Entwicklung und Programmierung Infrastruktur. Spiele. PC ...",
+  "published": "2026-12-25T00:34:29+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f3a69cca02dfce66",
+  "stream": "wider",
+  "url": "https://www.orcarouter.ai/de/blog/palo-alto-networks-to-buy-israeli-cyber-startup-in-450-million-plus-de",
+  "source": "orcarouter.ai",
+  "title_de": "Palo Alto Networks' Übernahme von Terra Security erklärt - OrcaRouter",
+  "snippet_de": "Fazit: Der Terra-Deal gehört zu einer dokumentierten Reihe von Übernahmen im Bereich KI-Sicherheit; noch keine Einreichung zeigt, wie sie verbucht ...",
+  "published": "2026-12-24T19:23:25+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "3071d7180ea40261",
+  "stream": "wider",
+  "url": "https://www.merkur.de/welt/klimawandel-verschlechtert-rahmenbedingungen-skifahren-auf-der-kippe-was-experten-sagen-94654323.html",
+  "source": "merkur.de",
+  "title_de": "Skifahren auf der Kippe: „Klimawandel verschlechtert Rahmenbedingungen“",
+  "snippet_de": "„Der Klimawandel verändert und verschlechtert die Rahmenbedingungen“, sagt Robert Steiger, Professor am Institut für Finanzwissenschaft der ...",
+  "published": "2026-12-25T20:04:43+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "67beeb23342156fa",
+  "stream": "wider",
+  "url": "https://www.oe24.at/a/alarm-klimawandel-veraendert-unser-bier-900144540",
+  "source": "oe24.at",
+  "title_de": "Alarm! Klimawandel verändert unser Bier - oe24",
+  "snippet_de": "Alarm! Klimawandel verändert unser Bier · Größter Hopfenanbau muss schließen · Neuzüchtungen als Rettungsanker · Ende des Craftbeer-Trends · Brauereien ...",
+  "published": "2026-12-25T18:28:43+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "d7c68b2b3713c6ed",
+  "stream": "wider",
+  "url": "https://www.vinetur.com/de/20261225114067/german-hop-growers-are-gradually-switching-to-varieties-that-better-withstand-heat-and-drought.html",
+  "source": "vinetur.com",
+  "title_de": "Deutsche Hopfenbauern setzen schrittweise auf hitze- und trockenheitsverträglichere Sorten",
+  "snippet_de": "Der Klimawandel bereitet den Landwirten in der Hallertau zunehmend Sorgen. Deutschlands größter Hopfenbauer hat angekündigt, den Betrieb aufzugeben.",
+  "published": "2026-12-25T16:42:41+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8dfe423302a4c1ea",
+  "stream": "wider",
+  "url": "https://www.schweizerbauer.ch/artikel/pflanzen/wald/zusaetzliche-mittel-fuer-den-wald-sind-noetig",
+  "source": "schweizerbauer.ch",
+  "title_de": "«Zusätzliche Mittel für den Wald sind nötig» - Der Schweizer Bauer",
+  "snippet_de": "Das Parlament hat an der zu Ende gegangenen Wintersession 17,5 Millionen Franken für die Anpassung des Waldes an den Klimawandel für 2027 ...",
+  "published": "2026-12-25T14:29:55+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "becf0b2b20e9baed",
+  "stream": "wider",
+  "url": "https://www.n-tv.de/mediathek/videos/panorama/Warum-das-Christkind-weltweit-fuer-Wetterchaos-sorgt-id31677817.html",
+  "source": "n-tv.de",
+  "title_de": "Phänomen rund ums Fest: Warum das \"Christkind\" weltweit für Wetterchaos sorgt - n-tv.de",
+  "snippet_de": "... . Der Klimawandel verstärkt diese Extreme zusätzlich.",
+  "published": "2026-12-25T12:03:43+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "4d1d8122d0199da1",
+  "stream": "wider",
+  "url": "https://www.faz.net/aktuell/besser-leben/familie/geburtenrate-ruecklaeufig-warum-kinderlosigkeit-nicht-die-antwort-auf-die-probleme-der-welt-ist-accg-201777882.html",
+  "source": "faz.net",
+  "title_de": "Geburtenrate rückläufig: Warum Kinderlosigkeit nicht die Antwort auf die Probleme der Welt ist | FAZ",
+  "snippet_de": "Wer sich große Sorgen um die Demokratie oder den Klimawandel macht, äußert einen geringeren Kinderwunsch – beide Geschlechter. Das ist auch in ...",
+  "published": "2026-12-25T08:37:01+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "d36f610051d41152",
+  "stream": "wider",
+  "url": "https://buchholz-aktuell.de/buchholz/klimaforum-buchholz-sammelt-themenvorschlaege-fuer-neue-veranstaltungen-22159/",
+  "source": "buchholz-aktuell.de",
+  "title_de": "Klimaforum Buchholz sammelt Themenvorschläge für neue Veranstaltungen",
+  "snippet_de": "Klimawandel, Hitzewelle, Buchholz, Wetterdienst, Stadtklima. ... Öffentliche Veranstaltungen über Klimaschutz und die Anpassung an den Klimawandel ...",
+  "published": "2026-12-25T08:29:34+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "166ece16b8f3fcd5",
+  "stream": "wider",
+  "url": "https://www.fernsehserien.de/ard-wissen/folgen/83-spurensuche-allergien-1935640",
+  "source": "fernsehserien.de",
+  "title_de": "ARD Wissen Folge 83: Spurensuche Allergien - Fernsehserien",
+  "snippet_de": "Welche Rolle spielen Umwelt, Klimawandel, Ernährung und Lebensstil? Wie ist der aktuelle Stand der Forschung? Die Wissenschaftsjournalistin und ...",
+  "published": "2026-12-25T08:07:49+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "47a16df64240a093",
+  "stream": "wider",
+  "url": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html",
+  "source": "tagesschau.de",
+  "title_de": "Mindestens 25 Bergleute aus überfluteter Goldmine in Bolivien gerettet | tagesschau.de",
+  "snippet_de": "Klimawandel · El Niño. Dieses Thema im Programm: Das Erste | tagesschau | 24.12.2026 | 04:45 Uhr; Das Erste | tagesschau | 22.12.2026 | 12:00 Uhr.",
+  "published": "2026-12-25T03:34:35+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "207abf92160cc198",
+  "stream": "wider",
+  "url": "https://www.saarnews.com/umwelt-solar-und-verkehr/klimakipppunkte-nico-wunderling-forschung-saarland-klimawandel/",
+  "source": "saarnews.com",
+  "title_de": "Klimakipppunkte: Frankfurter Forscher warnt vor zwei Grad Erderwärmung - saarnews",
+  "snippet_de": "Auch für das Binnenland Saarland geht es beim Klimawandel nicht allein um steigende globale Durchschnittstemperaturen. Das Umweltbundesamt ...",
+  "published": "2026-12-25T02:41:27+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "71acc461df9fac08",
+  "stream": "wider",
+  "url": "https://www.vietnam.vn/de/phun-trao-nui-lua-co-the-lam-bien-doi-khi-hau-hang-the-ky",
+  "source": "vietnam.vn",
+  "title_de": "Vulkanausbrüche können das Klima über Jahrhunderte verändern. - Vietnam.vn",
+  "snippet_de": "Forschungen deuten darauf hin, dass große Vulkanausbrüche eine Ausdehnung des Meereises auslösen, die Meeresströmungen schwächen und den Klimawandel",
+  "published": "2026-12-25T02:34:35+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "529efc137ed7c53c",
+  "stream": "wider",
+  "url": "https://www.joyn.de/play/clip/klimawandel-und-tourismus-wie-bedrohlich-ist-die-situation-der-alpen",
+  "source": "joyn.de",
+  "title_de": "\"taff\" 2024: Klimawandel und Tourismus: Wie bedrohlich ist die Situation der Alpen? - Joyn",
+  "snippet_de": "Die Alpen sind ein beliebtes Reiseziel, doch der Klimawandel macht die Region zunehmend gefährlicher. Wie gefährlich die Situation aktuell ...",
+  "published": "2026-12-24T23:53:10+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "climate change (Germany)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "55a2f2c391e56959",
+  "stream": "wider",
+  "url": "https://www.saba.ye/de/news3868187.htm",
+  "source": "saba.ye",
+  "title_de": "Landwirtschaftsministerium verurteilt Angriff der saudischen Aggressionsluftwaffe auf eine ...",
+  "snippet_de": "... Ernährungssicherheit und Selbstversorgung zu untergraben. Das Ministerium betonte, dass die Verbrechen des Aggressors die im Agrarsektor tätigen ...",
+  "published": "2026-12-25T19:14:14+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Food security (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "83ca5bba86294ab7",
+  "stream": "wider",
+  "url": "https://www.vietnam.vn/de/tp-ho-chi-minh-huong-den-bao-dam-an-ninh-nang-luong-nguon-nuoc-va-luong-thuc-thuc-pham-dai-han",
+  "source": "vietnam.vn",
+  "title_de": "Ho-Chi-Minh-Stadt strebt langfristige Energie-, Wasser- und Nahrungsmittelsicherheit an.",
+  "snippet_de": "Energie-, Wasser- und Ernährungssicherheit sollten als Säulen der menschlichen Sicherheit, der städtischen Sicherheit und der ...",
+  "published": "2026-12-25T10:15:37+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Food security (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "0038ba676529186a",
+  "stream": "wider",
+  "url": "https://www.vietnam.vn/de/bao-dam-an-ninh-nang-luong-nguon-nuoc-va-luong-thuc-trong-dai-han",
+  "source": "vietnam.vn",
+  "title_de": "Sicherstellung der langfristigen Energie-, Wasser- und Nahrungsmittelversorgung.",
+  "snippet_de": "... Ernährungssicherheit in Ho-Chi-Minh-Stadt im Zeitraum 2025–2050 mit einer 100-Jahres-Vision“, die vom Komitee der Vaterländischen Front Vietnams ...",
+  "published": "2026-12-25T09:53:46+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Food security (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "051ce7ca6a416ca6",
+  "stream": "wider",
+  "url": "https://www.vietnam.vn/de/bao-dam-an-ninh-nang-luong-nguon-nuoc-luong-thuc-tai-tphcm",
+  "source": "vietnam.vn",
+  "title_de": "Sicherstellung der Energie-, Wasser- und Nahrungsmittelversorgung in Ho-Chi-Minh-Stadt.",
+  "snippet_de": "... Ernährungssicherheit in Ho-Chi-Minh-Stadt im Zeitraum 2025–2050 mit einer 100-Jahres-Vision“.",
+  "published": "2026-12-25T09:53:46+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Food security (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "acb3eb4d549c59ca",
+  "stream": "wider",
+  "url": "https://www.vietnam.vn/de/nhom-giai-phap-lon-cho-vu-dong-xuan",
+  "source": "vietnam.vn",
+  "title_de": "Wichtigste Lösungen für die Winter-Frühjahrs-Anbausaison - Vietnam.vn",
+  "snippet_de": "Die Winter-Frühjahrs-Ernte ist die wichtigste Erntesaison des Jahres in der westlichen Region Lam Dong und trägt zur ganzjährigen Ernährungssicherheit",
+  "published": "2026-12-25T00:56:06+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Food security (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "64c7758d22024a09",
+  "stream": "wider",
+  "url": "https://www.instagram.com/p/DhYljOXpeMT/",
+  "source": "instagram.com",
+  "title_de": "Klimawandel, Kriege, Pandemie, gesellschaftliche Spaltung: Die Liste der schlechten ... - Instagram",
+  "snippet_de": "Klimawandel, Kriege, Pandemie, gesellschaftliche Spaltung: Die Liste der schlechten Nachrichten ist lang. Manchmal drängt sich der Eindruck auf, ...",
+  "published": "2026-12-25T20:49:48+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "827eb9a311805812",
+  "stream": "wider",
+  "url": "https://www.vinetur.com/de/20261225114074/hong-kong-restaurants-expect-christmas-sales-to-rise-about-10.html",
+  "source": "vinetur.com",
+  "title_de": "Restaurants in Hongkong rechnen zu Weihnachten mit rund 10 Prozent mehr Umsatz",
+  "snippet_de": "Vor der Pandemie habe die Branche während der Feiertage an einem einzigen Tag bis zu 430 Millionen HK $ umgesetzt. Dennoch sei der aktuelle Wert ...",
+  "published": "2026-12-25T17:40:54+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f9c5846f1c19e084",
+  "stream": "wider",
+  "url": "https://www.waz.de/panorama/article414032649/mers-wirft-raetsel-auf-christian-drosten-mit-klarer-einschaetzung.html",
+  "source": "waz.de",
+  "title_de": "Mers: Christian Drosten mit klarer Einschätzung - WAZ",
+  "snippet_de": "Wo haben sich die Mers-Infizierten in China angesteckt? Die WHO empfiehlt weitere Untersuchungen. Virologe Christian Drosten kommt die Lage ...",
+  "published": "2026-12-25T17:38:31+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "413cb5bf6fdeb908",
+  "stream": "wider",
+  "url": "https://www.focus.de/gesundheit/coronavirus/virologe-christian-drosten-uebers-raetselraten-zu-mers-faellen-keine-panik_c063b1ba-5ba6-4d85-ba64-144fa36a206b.html",
+  "source": "focus.de",
+  "title_de": "Virologe Christian Drosten übers Rätselraten zu Mers-Fällen: „keine Panik“ - FOCUS online",
+  "snippet_de": "Etwas erinnert die Situation an den Beginn der Corona-Pandemie: Wieder taucht im Dezember ein Virus in China auf, wieder ist vieles unklar.",
+  "published": "2026-12-25T12:32:56+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "7a1c274559d731ff",
+  "stream": "wider",
+  "url": "https://www.neue.at/newsticker/weiter-raetselraten-zu-mers-ansteckungen-in-china/143776361",
+  "source": "neue.at",
+  "title_de": "Weiter Rätselraten zu Mers-Ansteckungen in China - NEUE Vorarlberger Tageszeitung",
+  "snippet_de": "Der Mers-Experte Christian Drosten sagte dem Portal “Riffreporter.de”, es gehe hier um einen Ausbruch, aber nicht um die nächste Pandemie – dafür ...",
+  "published": "2026-12-25T11:41:33+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8955d0fe89059577",
+  "stream": "wider",
+  "url": "https://www.wiwo.de/unternehmen/dienstleister/ruf-jugendreisen-rekordumsatz-trotz-wallraff-und-kostenkrise/100272300.html",
+  "source": "wiwo.de",
+  "title_de": "Ruf Jugendreisen: Rekordumsatz trotz Wallraff und Kostenkrise - WirtschaftsWoche",
+  "snippet_de": "Doch die letzten Jahre waren für den Reiseanbieter nicht einfach. Die Corona-Pandemie, als Reisen lange Zeit nur schwer möglich waren, trieb viele ...",
+  "published": "2026-12-25T09:21:02+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "6a47a0ca9960cc65",
+  "stream": "wider",
+  "url": "https://ceo.com.pl/de/isabel-schnabel-ezb-zinsen-ki-schulden-2026/",
+  "source": "ceo.com.pl",
+  "title_de": "Isabel Schnabel: EZB-Zinsen, KI-Schulden und Finanzstabilität",
+  "snippet_de": "Die Europäische Zentralbank hat den wachsenden Inflationsdruck nach der Pandemie zu spät erkannt und die Wirtschaft zu lange mit niedrigen Zinsen ...",
+  "published": "2026-12-25T08:27:54+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "bdcc4c807819d06d",
+  "stream": "wider",
+  "url": "https://www.vietnam.vn/de/mers-cov-co-the-gay-ra-dai-dich-nhu-covid-19-hay-khong",
+  "source": "vietnam.vn",
+  "title_de": "Könnte MERS-CoV eine Pandemie wie Covid-19 auslösen? - Vietnam.vn",
+  "snippet_de": "Könnte MERS-CoV eine Pandemie wie Covid-19 auslösen? Nach der Meldung aus China über 3 MERS-CoV-Infektionen (1 Todesfall) haben Experten das ...",
+  "published": "2026-12-25T07:52:24+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "ff9f57f50915abf0",
+  "stream": "wider",
+  "url": "https://www.blick.ch/video/aktuell/wien-zahnarzt-christian-hammerer-schenkt-obdachlosem-neue-zaehne/j29yq8k",
+  "source": "blick.ch",
+  "title_de": "Wien: Zahnarzt Christian Hammerer schenkt Obdachlosem neue Zähne - Blick",
+  "snippet_de": "Ein Aufsteller in der Pandemie. Alle freuen sich über diesen Weihnachts-Bus · 201206_Renata Asal_Blick TV_UHW_2_Wie erleben sie Weihnachten ...",
+  "published": "2026-12-25T06:49:40+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e46d3a014fbb6c32",
+  "stream": "wider",
+  "url": "https://www.blesk.cz/galerie/radce-zdravi/903398/pandemie-chripky-se-rozsiri-behem-36-hodin-a-zabije-80-milionu-lidi-varuji-vedci-cislo-bude-vyssi-soudi-epidemiolog-madar?foto=5",
+  "source": "blesk.cz",
+  "title_de": "Pandemie chřipky se rozšíří během 36 hodin a zabije 80 milionů lidí, varují vědci! Číslo bude ...",
+  "snippet_de": "Pandemie chřipky se rozšíří během 36 hodin a zabije 80 milionů lidí, varují vědci! Číslo bude vyšší, soudí epidemiolog Maďar.",
+  "published": "2026-12-25T02:51:14+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "6d3f348a5c5bc5a4",
+  "stream": "wider",
+  "url": "https://www.blesk.cz/galerie/regiony-praha/1072473/prestupni-stanici-pandemie-malem-srazila-na-kolena-nakonec-pomohla-sbirka-a-prestupka-stale-pomaha-lidem-bez-domova?foto=36",
+  "source": "blesk.cz",
+  "title_de": "Přestupní stanici pandemie málem srazila na kolena. Nakonec pomohla sbírka a Přestupka ... - Blesk",
+  "snippet_de": "Přestupní stanici pandemie málem srazila na kolena. Nakonec pomohla sbírka a Přestupka stále pomáhá lidem bez domova.",
+  "published": "2026-12-24T20:44:25+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "b7eb997062e5da30",
+  "stream": "wider",
+  "url": "https://www.moviejones.de/news/news-so-viele-tolle-filme-war-das-kinojahr-2026-eines-der-besten-seit-langem_51803.html",
+  "source": "moviejones.de",
+  "title_de": "So viele tolle Filme: War das Kinojahr 2026 eines der besten seit langem? - Moviejones",
+  "snippet_de": "Das Kino hat einige schwere Jahre hinter sich, vor allem ausgelöst durch die globale Pandemie im Jahr 2020. Kinos mussten schließen ...",
+  "published": "2026-12-24T17:11:11+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1ad1ccb364300772",
+  "stream": "wider",
+  "url": "https://www.blesk.cz/galerie/zpravy-domaci/1061992/pandemie-covidu-zhorsila-epidemii-samoty-mezi-milenialy-varuje-pruzkum?foto=9",
+  "source": "blesk.cz",
+  "title_de": "Pandemie covidu zhoršila „epidemii samoty“ mezi mileniály, varuje průzkum | FOTO 10 | Blesk.cz",
+  "snippet_de": "Pandemie covidu-19 jen zhoršila „epidemii samoty“, (ilustrační foto). | Reuters.",
+  "published": "2026-12-24T03:39:07+00:00",
+  "first_seen": "2026-12-26T01:27:10+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "c37e4f7a69f240ad",
   "stream": "wider",
   "url": "https://uk.news.yahoo.com/why-afd-wants-unravel-covid-160500873.html",
@@ -10998,1950 +12132,6 @@
   "first_seen": "2026-12-19T00:46:23+00:00",
   "alerts": [
    "Bundesamt für Bevölkerungsschutz"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "af8f8e5c70b40d28",
-  "stream": "wider",
-  "url": "https://www.europeaninterest.eu/italy-ready-for-last-instalment-of-pandemic-recovery-fund/",
-  "source": "europeaninterest.eu",
-  "title_de": "Italy ready for last instalment of pandemic Recovery Fund",
-  "snippet_de": "Twelve out of sixteen German states want to have proceedings to ban the AfD examined · Germany to discuss maritime security with European and regional ...",
-  "published": "2026-12-18T23:28:14+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and pandemic (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "efba53098021b723",
-  "stream": "wider",
-  "url": "https://streamlinefeed.co.ke/news/bundesbank-sees-germany-exiting-four-year-slump-despite-risks",
-  "source": "streamlinefeed.co.ke",
-  "title_de": "Bundesbank Sees Germany Exiting Four-Year Slump Despite Risks",
-  "snippet_de": "Germany's central bank forecasts 1% growth in 2026 and expansion ... pandemic lockdowns ended, offering relief after years of malaise while ...",
-  "published": "2026-12-18T16:39:22+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and pandemic (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "414bfc5f31017483",
-  "stream": "wider",
-  "url": "https://www.reutersconnect.com/item/lockdown-in-the-streets-of-hamburg/dGFnOnJldXRlcnMuY29tLDIwMjE6bmV3c21sX1JDMk4yTjlBQU9KUg",
-  "source": "reutersconnect.com",
-  "title_de": "Licensable picture: Lockdown in the streets of Hamburg | Reuters Connect",
-  "snippet_de": "... pandemic in Hamburg, Germany April 24, 2021. Picture taken April 24, 2021. REUTERS/Fabian Bimmer. Select a license for the Image: Loading licenses ...",
-  "published": "2026-12-18T15:16:43+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and pandemic (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "9acdc896ed7eae10",
-  "stream": "wider",
-  "url": "https://www.reutersconnect.com/item/german-chancellor-angela-merkel-delivers-a-speech-on-the-governments-response-to-the-coronavirus-disease-covid-19-pandemic-in-berlin/dGFnOnJldXRlcnMuY29tLDIwMjA6bmV3c21sX1JDMldBSzk4TjdWMA",
-  "source": "reutersconnect.com",
-  "title_de": "German Chancellor Angela Merkel delivers a speech on the government's ... - Reuters Connect",
-  "snippet_de": "... pandemic in the country's parliament, the Bundestag, in Berlin, Germany, November 26, 2020. REUTERS/Hannibal Hanschke. Image. Loading licenses ...",
-  "published": "2026-12-18T15:10:26+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and pandemic (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "c03e01733aab9d6d",
-  "stream": "wider",
-  "url": "https://sg.finance.yahoo.com/news/germany-plans-750-million-annual-075541011.html",
-  "source": "sg.finance.yahoo.com",
-  "title_de": "Germany plans $750-million annual support for drugmakers, Rheinische Post reports",
-  "snippet_de": "... Germany, it said ... Exclusive: Drugmakers to hike prices for 2021 as pandemic, political pressure put revenues at risk.",
-  "published": "2026-12-18T08:01:11+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and pandemic (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "e119c9b1c26773e3",
-  "stream": "wider",
-  "url": "https://www.express.co.uk/news/world/2275438/russia-issues-horror-nuclear-strike",
-  "source": "express.co.uk",
-  "title_de": "Russia issues horror nuclear strike threat to UK in chilling new warning - Daily Express",
-  "snippet_de": "It also comes as Vladimir Putin's ambassador to Germany Sergei Nechayev this week threatened use of nuclear weapons. Article continues below ...",
-  "published": "2026-12-18T16:47:56+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and nuclear weapon (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "d8e5f9a3818d2f61",
-  "stream": "wider",
-  "url": "https://glavnoe.in.ua/en/news-en/afd-lawmaker-meets-putin-ally-in-moscow-despite-nuclear-strike-threats-against-berlin",
-  "source": "glavnoe.in.ua",
-  "title_de": "AfD lawmaker meets Putin ally in Moscow despite nuclear strike threats against Berlin",
-  "snippet_de": "... Germany with military strikes, including the use of nuclear weapons. The German politician explained why he agreed to the meeting. This was reported.",
-  "published": "2026-12-18T09:56:15+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and nuclear weapon (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "2c5e510daee89c95",
-  "stream": "wider",
-  "url": "https://www.twz.com/land/germany-orders-new-highly-mobile-patriot-launchers-informed-by-ukrainian-sambush-tactics",
-  "source": "twz.com",
-  "title_de": "Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian 'SAMbush' Tactics",
-  "snippet_de": "Nuclear Bombs · Show More... Rebuilding the Arsenal ... Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian 'SAMbush' Tactics.",
-  "published": "2026-12-18T01:10:57+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and nuclear weapon (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "93d9927df4b92ff8",
-  "stream": "wider",
-  "url": "https://www.facebook.com/deutschewellenews/videos/its-been-joked-about-as-r2d2-but-e4r4-might-be-the-most-unusual-diplomatic-table/29052306511115876/",
-  "source": "facebook.com",
-  "title_de": "It's been joked about as \"R2‑D2,\" but E4‑R4 might be the most unusual diplomatic table ... - Facebook",
-  "snippet_de": "... Germany, France, Italy ... The eight foreign ministers gathered to address three major crises impacting global trade, energy, and food security ...",
-  "published": "2026-12-18T23:51:10+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "aedb632c53801bf5",
-  "stream": "wider",
-  "url": "https://see.news/egypt-germany-seek-stronger-investment-ties-amid-rising-global-economic-uncertainty",
-  "source": "see.news",
-  "title_de": "Egypt, Germany Seek Stronger Investment Ties amid Rising Global Economic Uncertainty",
-  "snippet_de": "Egypt, Germany Seek Stronger Investment Ties amid Rising Global Economic Uncertainty ... Energy prices and food security featured prominently in the ...",
-  "published": "2026-12-18T22:54:57+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "396a80d1312429c9",
-  "stream": "wider",
-  "url": "https://www.straitstimes.com/world/britains-miliband-to-visit-berlin-for-iran-talks",
-  "source": "straitstimes.com",
-  "title_de": "Ed Miliband heads to Berlin for Iran talks | The Straits Times",
-  "snippet_de": "... Germany, December 3, 2026. REUTERS/Annegret Hilse. Published Dec 18 ... food security. German Foreign Minister Johann Wadephul hosted ...",
-  "published": "2026-12-18T21:10:41+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "451db0968641306d",
-  "stream": "wider",
-  "url": "https://www.straitstimes.com/world/europe/eight-nations-call-for-end-to-attacks-on-commercial-shipping-after-talks-in-berlin?ref=latest",
-  "source": "straitstimes.com",
-  "title_de": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
-  "snippet_de": "The foreign ministers of (from left) Pakistan, Britain, Turkey, Germany, Saudi Arabia, Italy, Egypt and France meeting in Berlin, Germany, on Dec 18.",
-  "published": "2026-12-18T20:10:23+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a7b432c51182f915",
-  "stream": "wider",
-  "url": "https://www.fresnobee.com/news/nation-world/world/article318615681.html",
-  "source": "fresnobee.com",
-  "title_de": "Eight nations call for end to attacks on commercial shipping after talks in Berlin | Fresno Bee",
-  "snippet_de": "... Germany, December 3, 2026. REUTERS/Annegret Hilse Annegret Hilse ... food security. Attacks by Iran's Houthi allies at the entrance to the ...",
-  "published": "2026-12-18T19:11:38+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "b769fa5e82379dc3",
-  "stream": "wider",
-  "url": "https://www.sacbee.com/news/nation-world/world/article318615681.html",
-  "source": "sacbee.com",
-  "title_de": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
-  "snippet_de": "... food security. Attacks by Iran's Houthi allies at the entrance to the ... Germany, December 18, 2026. REUTERS/Lisi Niesner Lisi Niesner ...",
-  "published": "2026-12-18T19:07:32+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "2d03a2769660e5c2",
-  "stream": "wider",
-  "url": "https://www.heraldonline.com/news/nation-world/world/article318615681.html",
-  "source": "heraldonline.com",
-  "title_de": "Eight nations discuss shipping security in Berlin | Rock Hill Herald",
-  "snippet_de": "... Germany, December 3, 2026. REUTERS/Annegret Hilse Annegret Hilse ... food security. German Foreign Minister Johann Wadephul hosted ...",
-  "published": "2026-12-18T17:36:07+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "9c2801bd440e4353",
-  "stream": "wider",
-  "url": "https://egyptian-gazette.com/egypt/fao-chief-praises-egypts-role-in-food-security/",
-  "source": "egyptian-gazette.com",
-  "title_de": "FAO chief praises Egypt's role in food security - Egyptian Gazette",
-  "snippet_de": "He described Egypt as a key partner and an influential regional player in food security, agriculture, land reclamation and water management. ... Germany ...",
-  "published": "2026-12-18T16:47:15+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "15b533268297e208",
-  "stream": "wider",
-  "url": "https://www.dw.com/en/germany-news-coalition-divided-over-approach-to-afd-ban/live-80260581",
-  "source": "dw.com",
-  "title_de": "Germany news: Coalition divided over approach to AfD ban - DW.com",
-  "snippet_de": "Germany's governing coalition showed signs of division over ... The German minister said Russian attacks on grain ships threatened food security ...",
-  "published": "2026-12-18T16:35:13+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "ad11c38d3a2716e3",
-  "stream": "wider",
-  "url": "https://ground.news/article/germany-hosts-european-and-regional-powers-to-discuss-maritime-security",
-  "source": "ground.news",
-  "title_de": "Germany hosts European and regional powers to discuss maritime security - Ground News",
-  "snippet_de": "... food security. Insights by Ground AI. Does this summary seem wrong ... Alternative For Germany (AfD) · Germany· 19 minutes ago. Leaders of ...",
-  "published": "2026-12-18T14:24:25+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "9bdf1cff3dac2cf0",
-  "stream": "wider",
-  "url": "https://ground.news/article/german-foreign-minister-hosts-e4-r4-meeting-in-berlin-on-shipping-security",
-  "source": "ground.news",
-  "title_de": "Germany hosts European and regional powers to discuss maritime security - Ground News",
-  "snippet_de": "... food security. Insights by Ground AI. Does this summary seem wrong ... German States Back Commission to Assess Possible AfD Ban. Alternative For Germany ...",
-  "published": "2026-12-18T14:12:29+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "bc1eb22a64738c15",
-  "stream": "wider",
-  "url": "https://ground.news/article/external-ministry-farnesina-tajani-in-berlin-to-discuter-of-iran-stretto-di-hormuz-and-black-sea-in-the-meeting-e4-r4-journalist-agency",
-  "source": "ground.news",
-  "title_de": "Germany Hosts European and Regional Powers to Discuss Maritime Security – WTOP News",
-  "snippet_de": "Germany's foreign minister will host a meeting Friday to discuss ... food security. Insights by Ground AI. Does this summary seem wrong ...",
-  "published": "2026-12-18T12:16:03+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "fd331e5ac8df4b64",
-  "stream": "wider",
-  "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/britain-s-miliband-to-visit-berlin-on-friday-for-iran-talks",
-  "source": "internazionale.it",
-  "title_de": "Eight nations discuss shipping security in Berlin - Internazionale",
-  "snippet_de": "... Germany, December 3, 2026. REUTERS/Annegret Hilse (Reuters) Il ministro ... food security. German Foreign Minister Johann Wadephul will host ...",
-  "published": "2026-12-18T12:15:50+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "0ed63e395563469c",
-  "stream": "wider",
-  "url": "https://www.reuters.com/world/asia-pacific/britains-miliband-visit-berlin-friday-iran-talks-2026-12-18/",
-  "source": "reuters.com",
-  "title_de": "Eight nations discuss shipping security in Berlin | Reuters",
-  "snippet_de": "... Germany, December 3, 2026. REUTERS/Annegret Hilse Purchase Licensing ... food security. Make sense of global markets with the Trading Day ...",
-  "published": "2026-12-18T12:10:06+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "5f29321adbff171b",
-  "stream": "wider",
-  "url": "https://www.charlotteobserver.com/news/nation-world/world/article318615681.html",
-  "source": "charlotteobserver.com",
-  "title_de": "Eight nations discuss shipping security in Berlin | Charlotte Observer",
-  "snippet_de": "... Germany, December 3, 2026. REUTERS/Annegret Hilse Annegret Hilse ... food security. German Foreign Minister Johann Wadephul will host ...",
-  "published": "2026-12-18T12:04:47+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "4a95c38677f3dbdd",
-  "stream": "wider",
-  "url": "https://safety4sea.com/germany-considers-boarding-russian-shadow-fleet-vessels/",
-  "source": "safety4sea.com",
-  "title_de": "Germany considers boarding Russian shadow fleet vessels - SAFETY4SEA",
-  "snippet_de": "Germany considers boarding uncooperative Russian shadow fleet ... food security. Despite the latest statements, the proposed temporary ...",
-  "published": "2026-12-18T11:52:13+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "919c0704f6ee3f37",
-  "stream": "wider",
-  "url": "https://egyptian-gazette.com/egypt/egypts-fm-gives-interview-to-germanys-der-spiegel-on-regional-issues/",
-  "source": "egyptian-gazette.com",
-  "title_de": "Egypt's FM gives interview to Germany's Der Spiegel on regional issues - Egyptian Gazette",
-  "snippet_de": "... Germany, Italy and the United Kingdom. The meetings are significant at ... FAO chief praises Egypt's role in food security · Jonas targets Tour ...",
-  "published": "2026-12-18T11:17:17+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "6fc00038cce94873",
-  "stream": "wider",
-  "url": "https://www.gdnonline.com/Details/1416155/MAYR,-German-group-ADT-join-hands-on-Arab-food-security-projects",
-  "source": "gdnonline.com",
-  "title_de": "MAYR, German group ADT join hands on Arab food security projects - Gulf Daily News",
-  "snippet_de": "The Arab Authority for Investment and Food Security (MAYR) has signed an agreement with Germany-based ADT Project Consulting to strengthen co ...",
-  "published": "2026-12-18T05:15:35+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and food security (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "ac57058da2c81649",
-  "stream": "wider",
-  "url": "https://techreviewafrica.com/news/8907/senegal-and-germany-explore-space-cooperation-through-space4dev-initiative",
-  "source": "techreviewafrica.com",
-  "title_de": "Senegal and Germany explore space cooperation through SPACE4DEV Initiative",
-  "snippet_de": "Climate Change and Sustainability · Science & Innovation. Top. Home; News Details. Senegal and Germany explore space cooperation through SPACE4DEV ...",
-  "published": "2026-12-18T15:26:58+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "3ee6ff37225235c1",
-  "stream": "wider",
-  "url": "https://video-agencyia.iq/EN/Detail/100856/morocco-germany-kfw-sign-501-million-euros-financing-deals",
-  "source": "video-agencyia.iq",
-  "title_de": "Morocco and Germany's KfW sign 501 million euros in financing deals to back reforms",
-  "snippet_de": "Morocco and Germany's ... The deals include 100 million euros for Morocco's national water policy, particularly adaptation to climate change and ...",
-  "published": "2026-12-18T14:52:35+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "13e532dfb4aee234",
-  "stream": "wider",
-  "url": "https://www.cleanenergywire.org/news/preview-2027-implementation-and-affordability-energy-plans-will-shape-merz-governments-future",
-  "source": "cleanenergywire.org",
-  "title_de": "Preview 2027: Implementation and affordability of energy plans will shape Merz government's future",
-  "snippet_de": "... Germany on track to meet its climate and energy transition targets. ... The consequences of climate change have become even more visible in Germany.",
-  "published": "2026-12-18T14:09:17+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "9b4edeed0ccc79de",
-  "stream": "wider",
-  "url": "https://www.naharnet.com/stories/en/324538-germany-hosts-european-and-regional-powers-to-discuss-maritime-security",
-  "source": "naharnet.com",
-  "title_de": "Germany hosts European and regional powers to discuss maritime security - Naharnet",
-  "snippet_de": "Business Sports Climate Change & Environment · Entertainment Offbeat ... Germany hosts European and regional powers to discuss maritime security.",
-  "published": "2026-12-18T13:43:16+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "4d1ae6ad5b79e591",
-  "stream": "wider",
-  "url": "https://ground.news/article/when-markus-lanz-talks-about-the-high-electricity-prices-harald-lesch-laughs-loudly-thats-a-mess",
-  "source": "ground.news",
-  "title_de": "When Markus Lanz Talks About the High Electricity Prices, Harald Lesch Laughs Loudly",
-  "snippet_de": "TV personalities in relation to the situation in Germany ... Markus Lanz and Richard David Precht spoke with Harald Lesch about climate change and the ...",
-  "published": "2026-12-18T13:30:21+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "1b38db8e18ab5811",
-  "stream": "wider",
-  "url": "https://www.nature.com/articles/s41558-026-02812-9",
-  "source": "nature.com",
-  "title_de": "Artificial intelligence scaling competes with the clean energy transition for critical minerals",
-  "snippet_de": "Bauhaus der Erde gGmbH, Berlin, Germany. Jürgen P. Kropp & Hans J ... Nature Climate Change (Nat. Clim. Chang.) ISSN 1758-6798 (online). ISSN ...",
-  "published": "2026-12-18T11:38:49+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "10fc412e9d927678",
-  "stream": "wider",
-  "url": "https://www.iamexpat.de/lifestyle/lifestyle-news/what-are-chances-white-christmas-germany-2026",
-  "source": "iamexpat.de",
-  "title_de": "What are the chances of a white Christmas in Germany in 2026? - IamExpat.de",
-  "snippet_de": "Climate change means fewer white Christmases. In the past 100 years, Germany has seen widespread snowfall on only four Christmases: 1962, 1969 ...",
-  "published": "2026-12-18T10:44:56+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a0de93589a50dfa6",
-  "stream": "wider",
-  "url": "https://www.cleanenergywire.org/news/preview-2027-europe-must-be-selective-support-clean-industry-bruegel",
-  "source": "cleanenergywire.org",
-  "title_de": "Preview 2027: Europe must be selective with support for clean industry – Bruegel",
-  "snippet_de": "... climate change effects, what do you expect for industry decarbonisation in 2027, and how should Europe (and Germany in particular) prepare?",
-  "published": "2026-12-18T10:44:18+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "3428092bc07f764d",
-  "stream": "wider",
-  "url": "https://www.globalsouthopportunities.com/2026/12/18/adaptation-3/",
-  "source": "globalsouthopportunities.com",
-  "title_de": "Call for Papers: Climate Change Adaptation in Developing Countries Workshop 2027 at the ...",
-  "snippet_de": "Submit your research to the 2027 Climate Change Adaptation Workshop at the University of Stuttgart, Germany. · About the Climate Change Adaptation in ...",
-  "published": "2026-12-18T10:04:01+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "84b6a24a4430125c",
-  "stream": "wider",
-  "url": "https://www.rte.ie/news/a-european-perspective/2026/1218/1603341-hops/",
-  "source": "rte.ie",
-  "title_de": "Climate-resistant hops: Will beer soon taste different? - RTE",
-  "snippet_de": "Germany's largest hop grower there recently announced that he would be giving up his operation. BR24 reported. In addition to economic ...",
-  "published": "2026-12-18T08:55:11+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "5f12a60b289b6071",
-  "stream": "wider",
-  "url": "https://newscord.org/article/un-climate-fund-approves-first-836-million-in-grants-for-five-countries--Story_20261217_Fivecountriestoreceib73858ec",
-  "source": "newscord.org",
-  "title_de": "Climate Loss And Damage Fund Approves $83.6 Million For Five Countries - NewsCord",
-  "snippet_de": "... climate change.” The allocations include $20 million for Jamaica's recovery from Hurricane Melissa, $6.4 million for Armenia after floods in 2024 ...",
-  "published": "2026-12-18T05:19:15+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "c04686de4c92c3a0",
-  "stream": "wider",
-  "url": "https://www.pressreader.com/pakistan/the-pak-banker/20261217/281861535628531",
-  "source": "pressreader.com",
-  "title_de": "AI developers plan 130 new US gas plants that could outpollute Germany | The Pak Banker",
-  "snippet_de": "... Climate Change · Ecology · Electricity · Clean Tech · Industries · Germany · United States Congress · United States of America · Canada · Texas ...",
-  "published": "2026-12-17T13:39:44+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "076c2fd765df352b",
-  "stream": "wider",
-  "url": "https://www.breakingnews.ie/news/ireland-a-lead-adopter-of-generative-ai-with-almost-60-using-it-in-past-three-months-report-says-1272827108.html",
-  "source": "breakingnews.ie",
-  "title_de": "Ireland a 'lead adopter' of generative AI with almost 60% using it in past three months, report says",
-  "snippet_de": "Stuttgart, Germany - April 14, 2023: ChatGPT artificial intelligence AI Chat GPT with OpenAI logo in Stuttgart, Germany. Share this article. From ...",
-  "published": "2026-12-18T02:15:57+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and AI risk (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "d4b5dd7ff599fcc2",
-  "stream": "wider",
-  "url": "https://www.pressreader.com/france/euronews-english-edition/20261217/281840060790794",
-  "source": "pressreader.com",
-  "title_de": "Which jobs are most at risk from AI and which are safer? | EuroNews (English)",
-  "snippet_de": "From legal assistants to logistics officers to web developers, the artificial intelligence ... Germany and Sweden. In the United States, the consulting ...",
-  "published": "2026-12-17T22:21:51+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Germany and AI risk (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "4ab3baa7f6dbc803",
-  "stream": "wider",
-  "url": "https://www.energie-und-management.de/nachrichten/alle/detail/erdgasversorgung-braucht-bessere-krisenvorsorge-389548",
-  "source": "energie-und-management.de",
-  "title_de": "Erdgasversorgung braucht bessere Krisenvorsorge | E&M - Energie & Management",
-  "snippet_de": "Die Akademieninitiative Esys hat Risiken für die deutsche ... Erdgasversorgung braucht bessere Krisenvorsorge. Die Akademieninitiative ...",
-  "published": "2026-12-18T17:27:31+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Preparedness (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "d586487fb497224e",
-  "stream": "wider",
-  "url": "https://www.scinexx.de/news/technik/unloesbare-aufgaben-koennten-ki-agenten-zu-riskantem-verhalten-verleiten/",
-  "source": "scinexx.de",
-  "title_de": "Unlösbare Aufgaben könnten KI-Agenten zu riskantem Verhalten verleiten - Scinexx",
-  "snippet_de": "Einiges von dem, was im Namen der KI-Sicherheit getan wird, etwa Agenten unlösbare Aufgaben zu geben, ohne ihnen eine echte Möglichkeit zum ...",
-  "published": "2026-12-18T15:34:11+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "3233cfdb489acd29",
-  "stream": "wider",
-  "url": "https://www.gamestar.de/artikel/andy-burnham-ki-warnung-wochen-g20-sicherheit,3465408.html",
-  "source": "gamestar.de",
-  "title_de": "KI-Risiken: Andy Burnham warnt vor einem gefährlichen Vorfall - GameStar",
-  "snippet_de": "Burnham strebt ein Abkommen zur KI-Sicherheit an, den sogenannten Manchester Compact. Dazu nennt die britische Regierung vier zentrale Ziele ...",
-  "published": "2026-12-18T13:31:41+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "bdc958a511e9aaa6",
-  "stream": "wider",
-  "url": "https://aktiencheck.de/artikel/anthropic-sacks-warnt-vor-monopol-was-die-zahlen-zeigen",
-  "source": "aktiencheck.de",
-  "title_de": "Anthropic: Sacks warnt vor Monopol was die Zahlen zeigen - AktienCheck.de",
-  "snippet_de": "Sacks unterstellt Anthropic damit, das Thema KI-Sicherheit auch als Wettbewerbswaffe zu nutzen. Ein Monopol im rechtlichen Sinn sei Anthropic ...",
-  "published": "2026-12-18T11:33:31+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "207e8298bfe44387",
-  "stream": "wider",
-  "url": "https://verbraucherschutzforum.berlin/2026-12-18/trump-im-weihnachtsmodus-kongress-kassiert-sein-veto-china-pokert-weiter-und-deutsche-arbeitsplaetze-werden-zum-amerikanischen-weihnachtsgeschenk-455205/",
-  "source": "verbraucherschutzforum.berlin",
-  "title_de": "Trump im Weihnachtsmodus: Kongress kassiert sein Veto, China pokert weiter und ...",
-  "snippet_de": "KI-Sicherheit nur, wenn China mitmacht? In seinem Interview beim America Business Forum erklärte Trump, gemeinsame Sicherheitsvorgaben für ...",
-  "published": "2026-12-18T11:06:00+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "34bd4bd2e4f44493",
-  "stream": "wider",
-  "url": "https://www.aktien.news/anthropics-daniela-amodei-ist-reichste-selbstgemachte-frau-amerikas",
-  "source": "aktien.news",
-  "title_de": "Anthropics Daniela Amodei ist reichste selbstgemachte Frau Amerikas - Aktien.news",
-  "snippet_de": "Die Zahlen stammen aus einem Bericht des US-Nachrichtensenders CNBC. Daniela AmodeiAnthropicBörsengangKi-SicherheitReichste Selbstgemachte Frau ...",
-  "published": "2026-12-18T09:41:12+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "845e74aede4486a4",
-  "stream": "wider",
-  "url": "https://simplywall.st/de/stocks/us/software/nasdaq-zs/zscaler/news/was-die-einfuehrung-der-ki-sicherheitsloesung-von-zscaler-zs",
-  "source": "simplywall.st",
-  "title_de": "Was die Einführung der KI-Sicherheitslösung von Zscaler (ZS) für die Aktionäre bedeutet",
-  "snippet_de": "Die jüngste Einführung im Bereich KI-Sicherheit erscheint besonders relevant. Zscaler bietet nun Tools wie „Agent Time Machine“, KI-Erkennung an ...",
-  "published": "2026-12-18T08:10:18+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "e8dbbe1c8628e527",
-  "stream": "wider",
-  "url": "https://simplywall.st/de/stocks/us/software/nasdaq-chkp/check-point-software-technologies/news/wie-anleger-auf-die-ernennung-eines-neuen-vorstandsmitglieds-1",
-  "source": "simplywall.st",
-  "title_de": "Wie Anleger auf die Ernennung eines neuen Vorstandsmitglieds bei Check Point Software ...",
-  "snippet_de": "... Technologies auf KI-Sicherheit, Expositionsmanagement und dem abonnementbasierten Infinity...",
-  "published": "2026-12-18T08:10:18+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "6fcc70388963b463",
-  "stream": "wider",
-  "url": "https://aktiencheck.de/artikel/cisco-aktie-crimson-ray-geht-an-splunk",
-  "source": "aktiencheck.de",
-  "title_de": "Cisco Aktie: Crimson Ray geht an Splunk - AktienCheck.de",
-  "snippet_de": "Das Team und die Technologie des auf KI-Sicherheit spezialisierten Unternehmens gehen an Cisco. Am Dienstag sagte Cisco CAD 9 Millionen für den ...",
-  "published": "2026-12-18T07:21:58+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "936374e37cc8a97c",
-  "stream": "wider",
-  "url": "https://www.swr.de/leben/verbraucher/meta-muse-was-der-neue-ki-agent-kann-und-wie-ihr-ihn-wieder-loswerdet-100.html",
-  "source": "swr.de",
-  "title_de": "Meta Muse: Was der neue KI-Agent kann und wie ihr ihn wieder loswerdet - SWR",
-  "snippet_de": "Stuttgarter Studie zu KI-Sicherheit Wenn ein KI-Sprachmodell eine andere KI hackt - und Tipps zum Bombenbau gibt. Ein Forschungsteam der Uni ...",
-  "published": "2026-12-18T07:02:34+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "4f295d8bddbe4069",
-  "stream": "wider",
-  "url": "https://news.jkn.co.kr/editions/german/post/1176309",
-  "source": "news.jkn.co.kr",
-  "title_de": "KI übernimmt Aufgaben von Einkauf bis Bezahlung… Regierung prüft Sicherheit - 재경일보",
-  "snippet_de": "Die Regierung startet im kommenden Jahr einen Praxistest für KI-Agenten, die Einkaufs-, Bestell- und Bezahlvorgänge übernehmen, unter Beteiligung ...",
-  "published": "2026-12-18T06:11:55+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a559ce413eec9750",
-  "stream": "wider",
-  "url": "https://www.vietnam.vn/de/lien-hop-quoc-thao-luan-ve-tri-tue-nhan-tao-co-trach-nhiem",
-  "source": "vietnam.vn",
-  "title_de": "Die Vereinten Nationen diskutieren über verantwortungsvolle künstliche Intelligenz.",
-  "snippet_de": "... KI-Sicherheitnachhaltige Entwicklung. Kommentar (0). Top -Interessen. Neueste. Hinterlasse einen Kommentar, um deine Gefühle zu teilen! Previous ...",
-  "published": "2026-12-18T06:05:17+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "3936463d0fdd900d",
-  "stream": "wider",
-  "url": "https://news.jkn.co.kr/editions/german/post/1176236",
-  "source": "news.jkn.co.kr",
-  "title_de": "Kennzeichnungspflicht für KI-Deepfakes soll auch auf YouTuber bei geschäftlicher Nutzung ...",
-  "snippet_de": "Nam Soo-kyung, Referentin in der Abteilung für KI-Sicherheit und Vertrauenspolitik des Ministeriums für Wissenschaft und IKT, erklärte zum Umfang ...",
-  "published": "2026-12-18T05:52:55+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "5b02a0d2d7685bc1",
-  "stream": "wider",
-  "url": "https://joinmares.com/artikel/goodfire-sichert-sich-200-mio-dollar-und-wird-zum-unicorn",
-  "source": "joinmares.com",
-  "title_de": "Goodfire sichert sich 200 Mio. Dollar und wird zum Unicorn - MARES",
-  "snippet_de": "Das auf KI-Sicherheit spezialisierte Startup Goodfire sammelt 200 Millionen US-Dollar bei einer Bewertung von 2,1 Milliarden US-Dollar ein.",
-  "published": "2026-12-18T05:51:37+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "dc8d2b175be1c32f",
-  "stream": "wider",
-  "url": "https://www.all-about-security.de/umfrage-mehrheit-der-us-buerger-fordert-regulierung-von-ki/",
-  "source": "all-about-security.de",
-  "title_de": "Umfrage: Mehrheit der US-Bürger fordert Regulierung von KI - All About Security",
-  "snippet_de": "Featured image for “KI-Sicherheit in Unternehmen: Nur jedes zehnte Großunternehmen ist umfassend. KI-Sicherheit in Unternehmen: Nur jedes zehnte ...",
-  "published": "2026-12-18T04:44:01+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "d7c34bec9f2d1f66",
-  "stream": "wider",
-  "url": "https://joinmares.com/artikel/vanta-entlaesst-315-mitarbeiter-trotz-400-mio-dollar-umsatz",
-  "source": "joinmares.com",
-  "title_de": "Vanta entlässt 315 Mitarbeiter trotz 400 Mio. Dollar Umsatz - MARES",
-  "snippet_de": "Zeitgleich wurde die Übernahme von Pillar Security bekannt gegeben, was die Ambitionen im Bereich der KI-Sicherheit unterstreicht. Die Diskrepanz ...",
-  "published": "2026-12-18T04:30:23+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "3cb716a932835871",
-  "stream": "wider",
-  "url": "https://www.businesswire.com/news/home/20261217352484/de",
-  "source": "businesswire.com",
-  "title_de": "Fiorano AI Shield bietet lokalen Schutz vor Bedrohungen für Agenten, Anwendungen und APIs",
-  "snippet_de": "... KI-Sicherheit, die Unternehmen durch Skalierbarkeit, Ausfallsicherheit und Echtzeitfunktionen transformieren. Die Ausgangssprache, in der der ...",
-  "published": "2026-12-18T03:49:51+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "03ac48103b8a502f",
-  "stream": "wider",
-  "url": "https://www.cryptopolitan.com/de/vitalik-buterin-ethereum-ai-quantum-threat/",
-  "source": "cryptopolitan.com",
-  "title_de": "Vitalik Buterin deutet „Ethereum 3.0“ an – KI überholt Quantencomputing als dringendste Bedrohung",
-  "snippet_de": "Was ist PQAI-Sicherheit in Ethereum? PQAI, kurz für Post-Quanten- und Post-KI-Sicherheit, ist ein Begriff, den Ethereum-Entwickler verwenden, ...",
-  "published": "2026-12-18T02:49:24+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "3cff231c103be025",
-  "stream": "wider",
-  "url": "https://www.vietnam.vn/de/bon-bang-cua-my-kien-cac-tap-doan-ai-hang-dau",
-  "source": "vietnam.vn",
-  "title_de": "Vier US-Bundesstaaten verklagen führende KI-Unternehmen. - Vietnam.vn",
-  "snippet_de": "... KI-Sicherheit aufzuwenden; die öffentliche Bekanntgabe von Vorfällen und Beinaheunfällen; die Einschränkung der Nutzung von KI zur unabhängigen ...",
-  "published": "2026-12-18T01:54:01+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "234b4b6e5f35d909",
-  "stream": "wider",
-  "url": "https://netzpalaver.de/2026/12/17/verbraucher-zeigen-im-vorfeld-der-weihnachtszeit-vorsichtiges-vertrauen-in-ki-agenten/",
-  "source": "netzpalaver.de",
-  "title_de": "Verbraucher zeigen im Vorfeld der Weihnachtszeit vorsichtiges Vertrauen in KI-Agenten",
-  "snippet_de": "Mängel in der KI-Sicherheit stellen eine existenzielle Bedrohung für die Markentreue dar, da 71 Prozent (weltweit 67 %) der deutschen Verbraucher ...",
-  "published": "2026-12-18T01:42:44+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "9e3f8d245a6931e6",
-  "stream": "wider",
-  "url": "https://www.pangram.com/de/blog/false-positive-bounty-update-2026",
-  "source": "pangram.com",
-  "title_de": "Pangram-Prämie eingelöst!",
-  "snippet_de": "Erklärung zur Executive Order der Biden-Regierung zur KI-Sicherheit.",
-  "published": "2026-12-18T01:41:06+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "c8502d2226fb29f3",
-  "stream": "wider",
-  "url": "https://taz.de/doppelblind/!6236250/",
-  "source": "taz.de",
-  "title_de": "doppelblind - : - Wie stark der Klimawandel die Dürre im Wald verstärkt - TAZ",
-  "snippet_de": "Das zeigen Forscher*innen des Potsdam-Instituts für Klimafolgenforschung in einer Studie im Fachmagazin Global Change Biology. „Auch ohne Klimawandel ...",
-  "published": "2026-12-18T22:11:20+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "f17cd248d0347b16",
-  "stream": "wider",
-  "url": "https://www.bild.de/regional/bayern/bierflaute-und-klimawandel-groesster-hopfenbauer-in-deutschland-gibt-auf-6b211edf04944194581bdc41",
-  "source": "bild.de",
-  "title_de": "Bierflaute und Klimawandel: Größter Hopfenbauer in Deutschland gibt auf - BILD.de",
-  "snippet_de": "Doch Klimawandel, miserable Ernten und die schwächelnde Bierbranche setzten den Landwirt immer stärker unter Druck. Jetzt gibt er auf! Immer häufiger ...",
-  "published": "2026-12-18T20:25:01+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a739d319d6844264",
-  "stream": "wider",
-  "url": "https://www.logo.de/weihnachten-schnee-mythos-100.html",
-  "source": "logo.de",
-  "title_de": "Weiße Weihnachten? - logo!",
-  "snippet_de": "Hier gibt's viele Infos rund um Klimawandel und Klimaschutz. Eisbär, Waldbrand, Erdkugel und Thermometer - Themenseite Klima und Klimawandel ...",
-  "published": "2026-12-18T18:04:43+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "d27db0303df8d311",
-  "stream": "wider",
-  "url": "https://www.topagrar.com/panorama/news/klimawandel-setzt-milchproduktion-in-den-usa-unter-druck-20032374.html",
-  "source": "topagrar.com",
-  "title_de": "Klimawandel setzt Milchproduktion in den USA unter Druck - top agrar",
-  "snippet_de": "Eine neue Studie an 9 Mio. Kühen zeigt jährliche wirtschaftliche Verluste von über 1 Mrd. US-Dollar durch den Klimawandel in Amerika.",
-  "published": "2026-12-18T18:03:59+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "7ca2bddbbaed1335",
-  "stream": "wider",
-  "url": "https://www.socioambiental.org/de/sozio%C3%B6kologische-Nachrichten/Das-Xingu-Netzwerk-diskutiert-Klimawandel--Bedrohungen-und-Menschenrechtsverletzungen.",
-  "source": "socioambiental.org",
-  "title_de": "Das Xingu+-Netzwerk diskutiert Klimawandel, Bedrohungen und Verletzungen der Rechte ...",
-  "snippet_de": "Das Xingu+ Netzwerk diskutiert Klimawandel, Bedrohungen und Verletzungen der Rechte indigener Völker. Drei Tage lang betonte der Netzwerkrat auch ...",
-  "published": "2026-12-18T17:48:23+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "f5d8c1a398195069",
-  "stream": "wider",
-  "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/ahlbeck-klimakur-fuer-schulpark,mvregiogreifswald-6890.html",
-  "source": "tagesschau.de",
-  "title_de": "Ahlbeck: Klimakur für Schulpark | tagesschau.de",
-  "snippet_de": "... Klimawandel. Junger Grashalm steckt in vertrockneter Erde. Gemeinden und Städte sollen sich durch die Bundesmittel an den Klimawandel anpassen.",
-  "published": "2026-12-18T17:18:22+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "ef12a6b89a1168af",
-  "stream": "wider",
-  "url": "https://novastan.org/de/umwelt-und-technologie/vom-aralsee-zu-oeko-start-ups-usbekistans-junge-klimageneration/",
-  "source": "novastan.org",
-  "title_de": "Vom Aralsee zu Öko-Start-ups: Usbekistans junge Klimageneration - Novastan.org",
-  "snippet_de": "... Klimawandel waren. Wasserknappheit, Gesundheitsrisiken und Verwüstung gehörten zu den wichtigsten Sorgen. Immer mehr junge Menschen in Usbekistan ...",
-  "published": "2026-12-18T16:55:23+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "8bd20d798983621c",
-  "stream": "wider",
-  "url": "https://www.hannover.de/xrowvideo/embed/1084177",
-  "source": "hannover.de",
-  "title_de": "Klimawandel: Hitze, Trockenheit und Starkregen - Hannover.de",
-  "snippet_de": "... -8\" async=\"\" src=\"//www.hannover.de/assets/xrowvideo/js/responsive-iframe.js\"></script>. © Klimawandel: Hitze, Trockenheit und Starkregen.",
-  "published": "2026-12-18T16:45:43+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "8eff228725949cca",
-  "stream": "wider",
-  "url": "https://www.swiss-press.com/montana-aerospace-verbessert-cdp-bewertung-2026/1831404",
-  "source": "swiss-press.com",
-  "title_de": "Montana Aerospace erreicht im CDP-Zyklus 2026 den Score B in Klimawandel und Wassersicherheit",
-  "snippet_de": "Montana Aerospace verbessert seine CDP-Bewertung 2026 in den Bereichen Klimawandel und Wassersicherheit von C auf B und liegt über dem globalen ...",
-  "published": "2026-12-18T16:39:55+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a2c27b2a9b2c38e0",
-  "stream": "wider",
-  "url": "https://www.portal.hr/de/novosti/hr/117128-pomicu-klimatske-promjene-granice-uzgoja-masline-hrvatskoj",
-  "source": "portal.hr",
-  "title_de": "Verschiebt der Klimawandel die Grenzen des Olivenanbaus in Kroatien? - Portal.hr",
-  "snippet_de": "Der Klimawandel mag zwar die für den Olivenanbau geeigneten Gebiete erweitern, doch wärmere Winter beseitigen nicht die Risiken von Frost, ...",
-  "published": "2026-12-18T15:50:38+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "8131b5d3acc5fc3e",
-  "stream": "wider",
-  "url": "https://www.suedtirolnews.it/politik/mehr-baeume-meran-will-sich-an-den-klimawandel-anpassen",
-  "source": "suedtirolnews.it",
-  "title_de": "Mehr Bäume: Meran will sich an den Klimawandel anpassen - Südtirol News",
-  "snippet_de": "Mehr Bäume: Meran will sich an den Klimawandel anpassen ... Meran – Der Gemeinderat in Meran hat einen Beschlussantrag von Lukas Gioga (Sinistra die ...",
-  "published": "2026-12-18T15:41:23+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "db8676d44a613e49",
-  "stream": "wider",
-  "url": "https://www.meinbezirk.at/landeck/c-lokales/wie-stark-sich-die-bergwelt-bereits-veraendert-hat_a9080544",
-  "source": "meinbezirk.at",
-  "title_de": "Klimawandel im Oberland: Wie stark sich die Bergwelt bereits verändert hat - Landeck",
-  "snippet_de": "Klimawandel im Oberland. Wie stark sich die Bergwelt bereits verändert hat · Thomas Pichler sprach über die Auswirkungen des Klimawandels. · Foto: KLAR!",
-  "published": "2026-12-18T15:39:48+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "2646f6f0f6ecc334",
-  "stream": "wider",
-  "url": "https://www.nzz.ch/meinung/klimawandel-regeln-fuer-die-schifffahrt-scheitern-blamabel-ld.10090077",
-  "source": "nzz.ch",
-  "title_de": "Es ist klar, wie Schiffe beim Klimaschutz helfen können. Aber es wird nicht getan - NZZ",
-  "snippet_de": "Klimawandel: Regeln für die Schifffahrt scheitern blamabel ... ... Doch die Debatte über den Klimawandel hat sich verändert. In Zeiten von ...",
-  "published": "2026-12-18T15:30:34+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "b667047a6811121b",
-  "stream": "wider",
-  "url": "https://www.land.nrw/pressemitteilung/neues-landeswaldgesetz-nordrhein-westfalen-macht-seine-waelder-zukunftsfest",
-  "source": "land.nrw",
-  "title_de": "Neues Landeswaldgesetz: Nordrhein-Westfalen macht seine Wälder zukunftsfest",
-  "snippet_de": "Der Wald in Nordrhein-Westfalen braucht kontinuierliche Hilfe, um im Klimawandel stark zu bleiben und seine vielfältigen ökologischen, ...",
-  "published": "2026-12-18T15:18:27+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a5bdf47e55013f1a",
-  "stream": "wider",
-  "url": "https://wlv.de/presse/pressemeldungen/wichtige-erfolge-fuer-die-buergerenergie",
-  "source": "wlv.de",
-  "title_de": "EEG und Netzpaket: | Wichtige Erfolge für die Bürgerenergie - WLV",
-  "snippet_de": "... KlimawandelLeitbild des WLV. Service Whatsapp-Gruppen für MitgliederDBVexklusiv für MitgliederDokumente. Kreisverbände. Borken · Coesfeld · Ennepe- ...",
-  "published": "2026-12-18T15:02:51+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "9b312a51a7c592f2",
-  "stream": "wider",
-  "url": "https://www.mainpost.de/kitzingen/kitzingen-grossbaeume-im-klimawandel-erhalten-115915058",
-  "source": "mainpost.de",
-  "title_de": "Kitzingen: Großbäume im Klimawandel erhalten - Main-Post",
-  "snippet_de": "Großbäume im Klimawandel erhalten. „Naturnaher Klimaschutz ... Klimawandel“ am Landratsamt Kitzingen, für Mitarbeiter der Kommunen ...",
-  "published": "2026-12-18T14:36:08+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "b82a100fd438be03",
-  "stream": "wider",
-  "url": "https://www.presseportal.de/pm/183132/6412870",
-  "source": "presseportal.de",
-  "title_de": "Hitze, Trockenheit und Blitzeinschläge: Die unterschätzten Brandrisiken des Klimawandels",
-  "snippet_de": "Der Zusammenhang zwischen Klimawandel und Waldbrandrisiko ist wissenschaftlich gut belegt. Steigende Temperaturen, längere Trockenperioden und eine ...",
-  "published": "2026-12-18T14:35:10+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "df5b1b63559592ba",
-  "stream": "wider",
-  "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/trotz-klimawandel-zahl-der-baeume-in-grossstaedten-sinkt-accg-201746165.html",
-  "source": "faz.net",
-  "title_de": "Trotz Klimawandel: Zahl der Bäume in Großstädten sinkt - FAZ",
-  "snippet_de": "Trotz Klimawandel: Zahl der Bäume in Großstädten sinkt. Begrünte Innenstadt : Deswegen werden Bäume in den Städten weniger statt mehr. Von. Mechthild ...",
-  "published": "2026-12-18T14:16:12+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "0e2d856d6ff5d636",
-  "stream": "wider",
-  "url": "https://www.donau-ries-aktuell.de/natur-und-umwelt/wir-koennen-es-uns-nicht-leisten-unvorbereitet-zu-sein-noerdlingen-106112",
-  "source": "donau-ries-aktuell.de",
-  "title_de": "„Wir können es uns nicht leisten, unvorbereitet zu sein“|Nördlingen - Donau-Ries-Aktuell",
-  "snippet_de": "Prof. Dr. Harald Lesch und Dr. Martin Herrmann haben im Unesco Global Geopark Ries über Klimawandel, Hitze und deren Folgen gesprochen.",
-  "published": "2026-12-18T14:02:27+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "64510c45fa62fe7f",
-  "stream": "wider",
-  "url": "https://tradersunion.com/de/news/institutions/show/4777948-hormuz-disruptions-import-costs-food-security/",
-  "source": "tradersunion.com",
-  "title_de": "Störungen an der Straße von Hormus erhöhen Importkosten und gefährden die Ernährungssicherheit",
-  "snippet_de": "... Ernährungssicherheit Störungen an der Straße von Hormus gefährden die Ernährungssicherheit. Die Preise für Schiffskraftstoff stiegen um 72 ...",
-  "published": "2026-12-18T21:24:25+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Food security (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "b509fef559824d36",
-  "stream": "wider",
-  "url": "https://www.kurdistantv.net/deutsch/nachrichten/1146611",
-  "source": "kurdistantv.net",
-  "title_de": "Acht Staaten fordern Schutz für Handelsschiffe - Kurdistan TV",
-  "snippet_de": "... Hormus und im Roten Meer gefordert. Diese bedrohten die Sicherheit, den Lebensunterhalt und die weltweite Ernährungssicherheit, erklärten sie.",
-  "published": "2026-12-18T20:01:07+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Food security (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "d3a27975b2511ed6",
-  "stream": "wider",
-  "url": "https://www.vietnam.vn/de/trung-quoc-day-manh-bao-dam-an-ninh-luong-thuc-truoc-moi-de-doa-tu-sieu-el-nino",
-  "source": "vietnam.vn",
-  "title_de": "China verstärkt seine Bemühungen, angesichts der Bedrohung durch Super El Niño die ...",
-  "snippet_de": "China verstärkt seine Bemühungen, angesichts der Bedrohung durch Super El Niño die Ernährungssicherheit zu gewährleisten. Chinesische ...",
-  "published": "2026-12-18T17:26:03+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Food security (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "0106b993dd520961",
-  "stream": "wider",
-  "url": "https://azertag.az/de/xeber/zeynal_nagdalijew_agrarstaatliches_programm_soll_produktion_steigern_und_ernahrungssicherheit_gewahrleisten-4559457",
-  "source": "azertag.az",
-  "title_de": "Zeynal Nagdalijew: Agrarstaatliches Programm soll Produktion steigern und ...",
-  "snippet_de": "Das Hauptziel des Agrarstaatlichen Programms für 2026–2030 besteht darin, die landwirtschaftliche Produktion auszubauen, die Ernährungssicherheit ...",
-  "published": "2026-12-18T13:37:13+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Food security (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "e6cb7991bfd52a5f",
-  "stream": "wider",
-  "url": "https://www.socioambiental.org/de/sozio%C3%B6kologische-Nachrichten/H%C3%B6ren-Sie-%E2%80%9EVoices-of-the-Climate%E2%80%9C%3A-Es-thematisiert-die-Risiken-des-Klimawandels-f%C3%BCr-Gesundheit-und",
-  "source": "socioambiental.org",
-  "title_de": "Hören Sie: „Stimmen des Klimas“ thematisiert die Risiken des Klimawandels für Gesundheit ...",
-  "snippet_de": "Dürre ist nicht die einzige Auswirkung von El Niño, die die Gesundheit und Ernährungssicherheit indigener Völker und Gemeinschaften in Brasilien ...",
-  "published": "2026-12-18T01:51:44+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Food security (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "7952dbb0793ca8ef",
-  "stream": "wider",
-  "url": "https://www.vietnam.vn/de/doi-moi-khau-kiem-tra-thuc-pham-nhap-khau-khoi-thong-dong-chay-hang-hoa",
-  "source": "vietnam.vn",
-  "title_de": "Eine Reform des Inspektionsverfahrens für importierte Lebensmittel wird den Warenfluss erleichtern.",
-  "snippet_de": "Vietnamesische Agrarprodukte nutzen die Chancen, die sich aus der Nachfrage nach Ernährungssicherheit im Nahen Osten und in Afrika ergeben. Bezüglich ...",
-  "published": "2026-12-18T00:46:53+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Food security (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a65e88f2a65b9dd0",
-  "stream": "wider",
-  "url": "https://www.pressreader.com/austria/kurier-3402/20261217/281878715497330",
-  "source": "pressreader.com",
-  "title_de": "Wenn das tägliche Brot unter Beton verschwindet | Kurier - PressReader",
-  "snippet_de": "“ Kurt Weinberger Hagelversicherung. Sicherheit, in die Energiesicherheit und die wirtschaftliche Sicherheit investiert, wird der Ernährungssicherheit ...",
-  "published": "2026-12-17T17:43:41+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Food security (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "f9652fb8721b79aa",
-  "stream": "wider",
-  "url": "https://www.derwesten.de/politik/putin-atomwaffe-weltall-satellit-offenbar-id302204479.html",
-  "source": "derwesten.de",
-  "title_de": "Technischer Kollaps für den Westen! Was passiert, wenn Putin eine Atomwaffe im Weltall zündet?",
-  "snippet_de": "Der Krieg verlagert sich ins Weltal: Kreml-Herrscher Putin könnte den Westen schon bald mit einer Atomwaffe im Orbit bedrohen.",
-  "published": "2026-12-18T12:00:45+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Nuclear weapon (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "cfd0c5f5005b383a",
-  "stream": "wider",
-  "url": "https://www.swp.de/lokales/neu-ulm/selbstgemachte-dekoartikel-geschenke-to-go-aus-dem-selbstbedienungsschrank-79804975.html",
-  "source": "swp.de",
-  "title_de": "Selbstgemachte Dekoartikel: Geschenke to go aus dem Selbstbedienungsschrank | swp.de",
-  "snippet_de": "Die Handarbeiten haben ihren Ursprung in der Corona-Pandemie. Von. Tanja Wolter. 18.12.2026, 11:01 Uhr ...",
-  "published": "2026-12-18T22:02:08+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "46363ebb6c8d3ba7",
-  "stream": "wider",
-  "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70429382-carnival-im-aufwind-nike-im-sturm-wie-sich-zwei-pandemie-und-turnaround-geschichten-am-18-dezember-2026-schlagen-505.htm",
-  "source": "finanznachrichten.de",
-  "title_de": "Carnival im Aufwind, Nike im Sturm: Wie sich zwei Pandemie- und Turnaround-Geschichten ...",
-  "snippet_de": "Carnival (CCL): Vom Pandemie-Überlebenskampf ... Den vollständigen Artikel lesen ... © 2026 Tim Schäfer.",
-  "published": "2026-12-18T21:40:30+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "1606633716633aac",
-  "stream": "wider",
-  "url": "https://www.zm-online.de/news/detail/verwendung-der-finanzreserven-fuer-gesundheitsfonds-war-rechtens",
-  "source": "zm-online.de",
-  "title_de": "Entscheidung des Bundessozialgerichts zu Finanzreserven - zm-online",
-  "snippet_de": "... Pandemie) auszugleichen. Davon betroffen waren die Deutsche Rentenversicherung Knappschaft-Bahn-See mit rund 187 Millionen Euro und die AOK Hessen ...",
-  "published": "2026-12-18T19:19:28+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "62bbd596a90ea895",
-  "stream": "wider",
-  "url": "https://www.watson.ch/schweiz/gesundheit/599580144-corona-werte-im-abwasser-fast-auf-pandemie-niveau-was-das-bedeutet",
-  "source": "watson.ch",
-  "title_de": "Corona-Werte im Abwasser fast auf Pandemie-Niveau – was das bedeutet - Watson",
-  "snippet_de": "Corona-Werte im Abwasser fast auf Pandemie-Niveau – was das bedeutet. Die Konzentration von SARS-CoV-2 im Schweizer Abwasser erreicht einen ...",
-  "published": "2026-12-18T19:00:53+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "c7aa5e994b4eed4b",
-  "stream": "wider",
-  "url": "https://www.filmstarts.de/nachrichten/1000237920.html",
-  "source": "filmstarts.de",
-  "title_de": "Nach 7 Jahren: Fortsetzung zu U-Boot-Kriegsfilm mit Tom Hanks hat endlich einen Starttermin",
-  "snippet_de": "Die Einschränkungen und Maßnahmen zur Eindämmung der Corona-Pandemie hatten in der Filmbranche weitreichende Folgen. Zahlreiche Produktionen ...",
-  "published": "2026-12-18T18:03:13+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "70ec7c8b143c1f9e",
-  "stream": "wider",
-  "url": "https://www.businessinsider.de/panorama/wir-zogen-ungesehen-nach-washington-erst-dachte-ich-grosser-fehler/b754yvg/",
-  "source": "businessinsider.de",
-  "title_de": "Wir zogen ungesehen nach Washington – erst dachte ich: großer Fehler - Business Insider",
-  "snippet_de": "Als sie nach Olympia zogen, waren die meisten Restaurants wegen der Pandemie geschlossen. Quelle: Laura Grace Tarpley. Das Leben wurde unterhaltsamer, ...",
-  "published": "2026-12-18T16:55:14+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "5b24b9511c3dd6b5",
-  "stream": "wider",
-  "url": "https://www.gruene-hessen.de/landtag/pressemitteilungen/rechtswissenschaftler-zur-grundlage-der-corona-massnahmen/",
-  "source": "gruene-hessen.de",
-  "title_de": "Rechtswissenschaftler zur Grundlage der Corona-Maßnahmen - GRÜNE Hessen",
-  "snippet_de": "... Pandemie-Maßnahmen. Der Rechtswissenschaftler Prof. Dr. Friehe hat dabei deutlich gemacht, dass sich die rechtliche Bewertung zunächst ...",
-  "published": "2026-12-18T16:21:32+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "dbe1c88d756166ab",
-  "stream": "wider",
-  "url": "https://www.mannheimer-morgen.de/orte/mannheim_artikel,-mannheim-mannheimer-gesundheitsamt-chef-peter-schaefer-influenza-gefaehrlicher-als-corona-_arid,2419151.html",
-  "source": "mannheimer-morgen.de",
-  "title_de": "Mannheimer Gesundheitsamt-Chef Peter Schäfer: Influenza gefährlicher als Corona",
-  "snippet_de": "Nun wechselt er ins Stuttgarter Gesundheitsministerium. Zum Abschied äußert er sich über die Gründe und blickt auf die Pandemie zurück.",
-  "published": "2026-12-18T16:10:05+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "8deac87402f2b19f",
-  "stream": "wider",
-  "url": "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-2-Trendwende-braucht-Zeit-Nike-Geschaeft-schrumpft-staerker-als-gedacht-253380a0-e669-4002-a065-cf89d5a41ae6",
-  "source": "live.deutsche-boerse.com",
-  "title_de": "ROUNDUP 2/Trendwende braucht Zeit: Nike-Geschäft schrumpft stärker als gedacht",
-  "snippet_de": "Mit Blick auf die vergangenen fünf Jahre steht sogar ein Rückgang um rund 80 Prozent zu Buche. Mitten in der Corona-Pandemie Ende 2021 war die Nike- ...",
-  "published": "2026-12-18T16:03:23+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "14c5a438fa559877",
-  "stream": "wider",
-  "url": "https://www.br.de/nachrichten/bayern/anklage-gegen-mutmassliches-mitglied-von-hackergruppe,VeA87lj",
-  "source": "br.de",
-  "title_de": "Anklage gegen mutmaßliches Mitglied von Hackergruppe - Bayerischer Rundfunk",
-  "snippet_de": "Der 37 Jahre alte Amberger soll Teil der Ransomware-Gruppe \"BlackNevas\" gewesen sein. Zum Artikel: \"Digitale Pandemie\": Wie Cyber-Trader Millionen ...",
-  "published": "2026-12-18T16:02:07+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "bb2a5416714f5fba",
-  "stream": "wider",
-  "url": "https://www.mondosanita.it/news/ultime-notizie/120155/la-prossima-pandemia-si-puo-prevenire-quanto-siamo-preparati-a-una-nuova-emergenza-sanitaria.html",
-  "source": "mondosanita.it",
-  "title_de": "La prossima pandemia si può prevenire? Quanto siamo preparati a una nuova emergenza sanitaria",
-  "snippet_de": "La prevenzione delle pandemie comincia molto prima dell'arrivo dei pazienti in ospedale. Un ruolo decisivo spetta alla sorveglianza epidemiologica e ...",
-  "published": "2026-12-18T15:20:50+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a6c8d0deb3af6cbe",
-  "stream": "wider",
-  "url": "https://www.curacao.nu/nieuws/milieu/100038/coronapandemie-toont-meetbare-invloed-toerisme-op-kwaliteit-curacaos-zeewater",
-  "source": "curacao.nu",
-  "title_de": "Coronapandemie toont meetbare invloed toerisme op kwaliteit Curaçaos zeewater",
-  "snippet_de": "Schellenberg onderzocht het kustwater langs de zuidkust van Curaçao tijdens de pandemie en vergeleek de resultaten met metingen in 2022 en 2023, toen ...",
-  "published": "2026-12-18T13:58:39+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "5e049a7610998f6b",
-  "stream": "wider",
-  "url": "https://www.merkur.de/lokales/region-tegernsee/tegernsee-ort29547/die-mensa-to-go-in-tegernsee-ist-zurueck-zusammenarbeit-mit-kolpingsfamilie-94644461.html",
-  "source": "merkur.de",
-  "title_de": "Die Mensa „to go“ in Tegernsee ist zurück – Zusammenarbeit mit Kolpingsfamilie",
-  "snippet_de": "Tegernsee – Wenn es um ihren Job geht, waren Iris und Rolf Ziesing schon immer erfinderisch. Als wegen der Corona-Pandemie 2020 die Schulen und damit ...",
-  "published": "2026-12-18T12:43:36+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "0ea0583fc81d4b44",
-  "stream": "wider",
-  "url": "https://www.nwzonline.de/lokales/oldenburg-lk/haltlosigkeit-in-pandemie-laesst-abhaengige-rueckfaellig-werden-YGUWDEP5PPNGJ7HR5YGVRHXOL4.html",
-  "source": "nwzonline.de",
-  "title_de": "Haltlosigkeit in Pandemie lässt Abhängige rückfällig werden - NWZ",
-  "snippet_de": "Die Fachstelle Sucht der Diakonie berät und unterstützt im Landkreis Oldenburg zu mehr als 50 Prozent Alkoholkranke. Die Pandemie hat Team und ...",
-  "published": "2026-12-18T10:58:10+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "1b3190abcd155079",
-  "stream": "wider",
-  "url": "https://www.evangelisch.de/inhalte/262118/18-12-2026/bundessozialgericht-verpasste-frist-zu-corona-praemien-wird-teuer",
-  "source": "evangelisch.de",
-  "title_de": "Bundessozialgericht: Verpasste Frist zu Corona-Prämien wird teuer - Evangelisch.de",
-  "snippet_de": "Der Pflegedienstbetreiber begründete seine Verspätung damit, dass während der Pandemie zu viel zu tun gewesen sei. Er klagte und meinte, dass ...",
-  "published": "2026-12-18T10:48:11+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "0321fb59f83a946c",
-  "stream": "wider",
-  "url": "https://www.bild.de/leben-wissen/medizin/corona-zahlen-steigen-droht-uns-eine-neue-welle-oder-gar-pandemie-6b23a86f13d9c2a4b2c3f1e0",
-  "source": "bild.de",
-  "title_de": "Corona-Zahlen steigen: Droht uns eine neue Welle oder gar Pandemie? - BILD.de",
-  "snippet_de": "Corona-Zahlen steigen: Droht uns eine neue Welle oder gar Pandemie? BreakingNews. +++BILD berichtet Live: Showdown im Bundesrat ums AfD‑Verbot. +++ ...",
-  "published": "2026-12-18T09:44:31+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "b52e2df2e9b05574",
-  "stream": "wider",
-  "url": "https://www.tagesspiegel.de/gesellschaft/hustet-zu-hause-und-nicht-im-buro-wenn-die-kollegen-echt-uberhaupt-nichts-aus-corona-gelernt-haben-16420949.html",
-  "source": "tagesspiegel.de",
-  "title_de": "Hustet zu Hause und nicht im Büro!: Wenn die Kollegen echt überhaupt nichts aus Corona gelernt ...",
-  "snippet_de": "An deutschen Arbeitsplätzen wird wieder gerotzt und geprustet, als wäre die Pandemie nie passiert. Ein Erfahrungsbericht aus einem Berliner ...",
-  "published": "2026-12-18T08:58:25+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "967138a29f412e59",
-  "stream": "wider",
-  "url": "https://www.businessmagazin.ro/sfarsitul-unei-ere-un-nume-cu-istorie-in-moda-locala-dispare-dupa-circa-40-de-ani-inainte-de-pandemie-grupul-opera-trei-fabrici-cu-800-de-salariati-si-10-magazine-23308516",
-  "source": "businessmagazin.ro",
-  "title_de": "Sfârșitul unei ere: Un nume cu istorie în moda locală dispare după circa 40 de ani. Înainte ...",
-  "snippet_de": "... pandemie, firma opera ... Înainte de pandemie, firma opera trei fabrici cu 800 de salariați și 10 magazine.",
-  "published": "2026-12-18T08:57:11+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "70db950e9d5067fe",
-  "stream": "wider",
-  "url": "https://www.lanazione.it/siena/cronaca/biotecnopolo-gia-in-prima-linea-75d812ee",
-  "source": "lanazione.it",
-  "title_de": "\"Biotecnopolo già in prima linea nella sfida alle nuove pandemie\" - La Nazione",
-  "snippet_de": "\"Biotecnopolo già in prima linea nella sfida alle nuove pandemie\" ... Gianluca Polifrone, direttore generale del Biotecnopolo: cosa è oggi la Fondazione ...",
-  "published": "2026-12-18T05:57:22+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "05c45b187069e0e3",
-  "stream": "wider",
-  "url": "https://www.filmdienst.de/film/details/615276/trailer/pandemie",
-  "source": "filmdienst.de",
-  "title_de": "Trailer – Pandemie - Filmdienst",
-  "snippet_de": "Trailer zu „Pandemie“: Ein südkoreanischer Katastrophenfilm über den Ausbruch einer Virus-Epidemie und eine Stadt im Ausnahmezustand, ...",
-  "published": "2026-12-18T04:07:10+00:00",
-  "first_seen": "2026-12-19T00:46:23+00:00",
-  "alerts": [
-   "Pandemic (German)"
   ],
   "headline_en": null,
   "summary_en": null,
