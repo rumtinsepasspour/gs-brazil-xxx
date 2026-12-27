@@ -1,5 +1,23 @@
 [
  {
+  "id": "c1c1ae57430821ca",
+  "stream": "wider",
+  "url": "https://www.blick.ch/video/aktuell/usa-amazon-kurier-ricky-gahlan-rettet-tatum-mit-luege-weihnachten/z82jnxf",
+  "source": "blick.ch",
+  "title_de": "USA: Amazon-Kurier Ricky Gahlan rettet Tatum mit Lüge Weihnachten - Blick",
+  "snippet_de": "Wer hat wohl mehr Angst? Mutter macht gruselige Entdeckung im Christbaum · Teaser Bus Deko.png. 1:32. Ein Aufsteller in der Pandemie. Alle freuen sich ...",
+  "published": "2026-12-26T21:04:45+00:00",
+  "first_seen": "2026-12-27T02:39:31+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "a0f57dff6122db28",
   "stream": "core",
   "url": "https://geiger-rechtsanwalt.de/compliance/kritis-klauseln-dienstleister/",
@@ -10812,24 +10830,6 @@
   "snippet_de": "Pandemie. GZ Plus Icon ... Eine Mitarbeiterin des Gesundheitswesen nimmt zur Bekämpfung der Corona-Pandemie einen Nasen-Abstrich eines Mannes.",
   "published": "2026-12-19T18:21:07+00:00",
   "first_seen": "2026-12-21T00:33:34+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "5e55f5a41048a160",
-  "stream": "wider",
-  "url": "https://www.rheinpfalz.de/startseite_artikel,-warum-notaufnahmen-voll-sind-und-was-eine-geb%C3%BChr-%C3%A4ndert-_arid,5959919.html",
-  "source": "rheinpfalz.de",
-  "title_de": "Warum Notaufnahmen voll sind - und was eine Gebühr ändert - Baden-Württemberg - Die Rheinpfalz",
-  "snippet_de": "In der Corona-Pandemie brach die Zahl ein. Projektion: Mehr Fälle bis ... NotaufnahmeBarmerBaden-WürttembergStuttgartCorona-PandemieBad WaldseeWaldsee.",
-  "published": "2026-12-19T15:37:59+00:00",
-  "first_seen": "2026-12-20T01:58:25+00:00",
   "alerts": [
    "Pandemic (German)"
   ],
