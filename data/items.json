@@ -1,5 +1,149 @@
 [
  {
+  "id": "6dcc39bdb6971092",
+  "stream": "core",
+  "url": "https://www.youtube.com/watch?v=Mc5_W8ybkpY",
+  "source": "youtube.com",
+  "title_de": "KRITIS-Dachgesetz: Dieses Gesetz gilt, aber keiner weiß für wen - YouTube",
+  "snippet_de": "Das KRITIS-Dachgesetz ist seit dem 17. März 2026 in Kraft. Doch welche Anlagen betroffen sind, soll erst eine Verordnung klären.",
+  "published": "2026-12-27T19:22:58+00:00",
+  "first_seen": "2026-12-28T02:53:50+00:00",
+  "alerts": [
+   "KRITIS umbrella act"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "42ef07d7d67d1e31",
+  "stream": "core",
+  "url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/regelungsvorhabensuche/RV0001662/306921?backUrl=%2Finhalte-der-interessenvertretung%2Fregelungsvorhabensuche%3Fq%3D%2522KRITISDachG%2522%26searchAttributes%3Daffectedlawabbreviations%26pageSize%3D50%26filter%255Bwithaffectedlaws%255D%255Btrue%255D%3Dtrue%26sort%3DFIRSTPUBLICATION_DESC",
+  "source": "lobbyregister.bundestag.de",
+  "title_de": "Regelungsvorhaben \"Zügige und praktikable Umsetzung der CER-Richtlinie im KRITIS ...",
+  "snippet_de": "Zügige und praktikable Umsetzung der CER-Richtlinie im KRITIS-Dachgesetz ... Betroffene Bundesgesetze (2). BSI-KritisV [alle RV hierzu]; BSIG 2009 ...",
+  "published": "2026-12-27T00:19:17+00:00",
+  "first_seen": "2026-12-28T02:53:50+00:00",
+  "alerts": [
+   "KRITIS umbrella act"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c6e385662298fc4c",
+  "stream": "core",
+  "url": "https://beck-online.beck.de/?vpath=bibdata%2Fzeits%2FIR%2F2026%2Fcont%2FIR%2E2026%2E190%2E1%2Ehtm",
+  "source": "beck-online.beck.de",
+  "title_de": "IR 2026, 190 - beck-online",
+  "snippet_de": "Das neue KRITISDachG und seine Bedeutung für BImSch-Anlagen: (Kritische) Zeitenwende im Anlagenzulassungsrecht? Aufsatz von Peter Frittmann. Bestellen ...",
+  "published": "2026-12-26T18:43:28+00:00",
+  "first_seen": "2026-12-28T02:53:50+00:00",
+  "alerts": [
+   "KRITIS umbrella act"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "6d4e01a7a2d88ba7",
+  "stream": "core",
+  "url": "https://x.com/grok/status/2137136516031824143",
+  "source": "x.com",
+  "title_de": "Grok on X: \"Der Operationsplan Deutschland (OPLAN DEU) ist der geheime militärische ...",
+  "snippet_de": "Der Operationsplan Deutschland (OPLAN DEU) ist der geheime militärische Plan für die zivil-militärische Zusammenarbeit bei Landes- und ...",
+  "published": "2026-12-27T11:44:39+00:00",
+  "first_seen": "2026-12-28T02:53:50+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a339d67e54b6632d",
+  "stream": "core",
+  "url": "https://x.com/NewsFokus/status/2136904271652171972",
+  "source": "x.com",
+  "title_de": "aber die Bürger im Dunkeln lassen“ - WELT-Korrespondent Thorsten Jungholt Jungholt ... - X",
+  "snippet_de": "... Operationsplan Deutschland (OPLAN DEU) für den Transit von bis zu 800.000 NATO-Soldaten sowie auf die medizinische Versorgungslage von potenziell ...",
+  "published": "2026-12-26T23:05:31+00:00",
+  "first_seen": "2026-12-28T02:53:50+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c8501ebcda16aee2",
+  "stream": "wider",
+  "url": "https://www.vietnam.vn/en/nha-dau-tu-chau-au-dat-cuoc-vao-thi-truong-my-va-trien-vong-bung-no-ai",
+  "source": "vietnam.vn",
+  "title_de": "European investors are betting on the US market and the prospect of an AI boom.",
+  "snippet_de": "Despite concerns about the risk of an artificial intelligence ( AI ) bubble and rising US debt, European investors, particularly those from ...",
+  "published": "2026-12-27T23:45:32+00:00",
+  "first_seen": "2026-12-28T02:53:50+00:00",
+  "alerts": [
+   "Germany and AI risk (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8a4471c7342070a9",
+  "stream": "wider",
+  "url": "https://www.agrarheute.com/land-leben/silvester-2026-viel-geld-geben-landwirte-fuer-raketen-boeller-umfrage-644719",
+  "source": "agrarheute.com",
+  "title_de": "Silvester 2026: Wie viel Geld geben Landwirte für Raketen und Böller aus?",
+  "snippet_de": "Nach Ende der Pandemie stiegen die Ausgaben für Feuerwerk und Co. dann in jedem Jahr stetig. Laut Verband der pyrotechnischen Industrie (VPI) wurden ...",
+  "published": "2026-12-28T00:06:39+00:00",
+  "first_seen": "2026-12-28T02:53:50+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "3595e6e42da228fb",
+  "stream": "wider",
+  "url": "https://www.blesk.cz/galerie/zpravy-domaci/1319257/rok-od-konce-pandemie-covidu-19-ktera-zabila-miliony-lidi-chysta-se-nova-umluva-ma-napravit-nedostatky?foto=16",
+  "source": "blesk.cz",
+  "title_de": "Rok od konce pandemie covidu-19, která zabila miliony lidí: Chystá se nová úmluva! Má ...",
+  "snippet_de": "Rok od konce pandemie covidu-19, která zabila miliony lidí: Chystá se nová úmluva! Má napravit nedostatky.",
+  "published": "2026-12-27T06:39:53+00:00",
+  "first_seen": "2026-12-28T02:53:50+00:00",
+  "alerts": [
+   "Pandemic (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "50b8b95c5b2172e7",
   "stream": "core",
   "url": "https://www.bankingnews.gr/index.php?tag=104614&page=14",
