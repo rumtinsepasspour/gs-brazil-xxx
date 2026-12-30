@@ -1,5 +1,23 @@
 [
  {
+  "id": "58e2443184b8d284",
+  "stream": "wider",
+  "url": "https://goldesel.de/aktien/news/alphabet-c-aktie-google-schrankt-gemini-bei-kryptografie-ein",
+  "source": "goldesel.de",
+  "title_de": "Alphabet C Aktie: Google schränkt Gemini bei Kryptografie ein - Goldesel.de",
+  "snippet_de": "Meldung KI-Sicherheit. Alphabet C Aktie: Google schränkt Gemini bei Kryptografie ein. Goldesel Research Team 28.12.2026 um 13 ...",
+  "published": "2026-12-29T00:44:57+00:00",
+  "first_seen": "2026-12-30T03:33:41+00:00",
+  "alerts": [
+   "AI safety (German)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "544f42be62f75ef0",
   "stream": "core",
   "url": "https://www.tele.at/tv-programm/sendungen/235939/blackout-wie-sicher-ist-unser-stromnetz",
@@ -10726,132 +10744,6 @@
   "first_seen": "2026-12-23T03:22:39+00:00",
   "alerts": [
    "Pact for Civil Protection"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "ca2b9590ef16766d",
-  "stream": "wider",
-  "url": "https://cepr.org/voxeu/columns/labour-market-tightness-and-wage-inequality-lessons-germanys-remarkable-reversal",
-  "source": "cepr.org",
-  "title_de": "Labour market tightness and wage inequality: Lessons from Germany's remarkable reversal",
-  "snippet_de": "Germany experienced a sharp rise in wage inequality in the decades ... Climate Change · Competition Policy · COVID-19 · Development & Growth ...",
-  "published": "2026-12-23T01:04:57+00:00",
-  "first_seen": "2026-12-23T03:22:39+00:00",
-  "alerts": [
-   "Germany and climate change (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "c5282f24d3af9a73",
-  "stream": "wider",
-  "url": "https://www.wochenblatt.net/muehlhausen-ehingen/c-nachrichten/muehlhausen-ehingen-beschliesst-solarpark-welschinger-fussweg_a165896",
-  "source": "wochenblatt.net",
-  "title_de": "Mühlhausen-Ehingen beschließt Solarpark Welschinger Fußweg - Singener Wochenblatt",
-  "snippet_de": "Solarpark Klimawandel. Kommentare. Ältere Kommentare anzeigen. Kommentare sind deaktiviert. Themen der Woche · Solarpark Klimawandel. Meistgelesene ...",
-  "published": "2026-12-22T21:28:06+00:00",
-  "first_seen": "2026-12-23T03:22:39+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "d42bc91fb7a44ce7",
-  "stream": "wider",
-  "url": "https://www.vietnam.vn/de/lhq-tim-cach-dua-phan-bon-qua-eo-bien-hormuz",
-  "source": "vietnam.vn",
-  "title_de": "Die UN versucht, Düngemittel über die Straße von Hormuz zu bringen. - Vietnam.vn",
-  "snippet_de": "Ziel ist es, den Druck auf die landwirtschaftliche Produktion und die globale Ernährungssicherheit zu verringern. Báo Sài Gòn Giải phóng•22/12/2026 ...",
-  "published": "2026-12-23T00:54:11+00:00",
-  "first_seen": "2026-12-23T03:22:39+00:00",
-  "alerts": [
-   "Food security (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "57bb99b449478b4d",
-  "stream": "wider",
-  "url": "https://polymarket.com/de/event/ebola-pandemic-in-2027",
-  "source": "polymarket.com",
-  "title_de": "Ebola-Pandemie im Jahr 2027? Prognosen & Quoten | Polymarket",
-  "snippet_de": "Sieh dir Echtzeit-Quoten fuer \"Ebola-Pandemie im Jahr 2027?\" vom 23. Dezember 2026 an und handle auf dem groessten Prognosemarkt der Welt™",
-  "published": "2026-12-23T00:41:22+00:00",
-  "first_seen": "2026-12-23T03:22:39+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "57055de1cc5dc710",
-  "stream": "wider",
-  "url": "https://www.rd.nl/a/kamelencorona-duikt-op-in-china-moeten-we-nieuwe-pandemie-vrezen",
-  "source": "rd.nl",
-  "title_de": "Kamelencorona duikt op in China: moeten we nieuwe pandemie vrezen?",
-  "snippet_de": "Drie mensen in China zijn besmet geraakt met het MERS-virus, bleek zondag. Een van hen is overleden. Wordt dit het begin van een pandemie, zoals zeven ...",
-  "published": "2026-12-23T00:24:46+00:00",
-  "first_seen": "2026-12-23T03:22:39+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "ffc476897f6e6d07",
-  "stream": "wider",
-  "url": "https://www.headliner.nl/item/kamelencorona-duikt-op-in-china-moeten-we-nieuwe-pandemie-vrezen-refdb-126002",
-  "source": "headliner.nl",
-  "title_de": "Kamelencorona duikt op in China: moeten we nieuwe pandemie vrezen? - Headliner.nl",
-  "snippet_de": "Kamelencorona duikt op in China: moeten we nieuwe pandemie vrezen? dinsdag, 22 december 2026 (20:07) - Reformatorisch Dagblad. In dit artikel: Drie ...",
-  "published": "2026-12-22T23:03:56+00:00",
-  "first_seen": "2026-12-23T03:22:39+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "f972bb9ba1d9add5",
-  "stream": "wider",
-  "url": "https://www.nn.de/region/schwabach/neue-regel-fur-aussenbewirtung-auf-schwabachs-konigsplatz-1.15402546",
-  "source": "nn.de",
-  "title_de": "Neue Regel für Außenbewirtung auf Schwabachs Königsplatz - NN.de",
-  "snippet_de": "Schwabach - Seit der Pandemie gibt es große Freischankflächen für die Gastronomiebetriebe rund um den Schwabacher Marktplatz.",
-  "published": "2026-12-22T22:44:59+00:00",
-  "first_seen": "2026-12-23T03:22:39+00:00",
-  "alerts": [
-   "Pandemic (German)"
   ],
   "headline_en": null,
   "summary_en": null,
