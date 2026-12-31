@@ -1,5 +1,365 @@
 [
  {
+  "id": "16df1c7d70444d58",
+  "stream": "core",
+  "url": "https://www.krone.at/4429768",
+  "source": "krone.at",
+  "title_de": "Sorge wegen Kreml-Nähe - Militär-Geheimplan vor AfD in Sicherheit gebracht | krone.at",
+  "snippet_de": "Das SPD-geführte deutsche Verteidigungsministerium hat den als geheim eingestuften „Operationsplan Deutschland“ noch vor der Regierungsübernahme .",
+  "published": "2026-12-31T03:10:03+00:00",
+  "first_seen": "2026-12-31T03:43:42+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1fa4be4eff1658dc",
+  "stream": "core",
+  "url": "https://wydarzenia.interia.pl/zagranica/news-tajny-plan-na-wypadek-wojny-media-ukrywaja-go-przed-afd,nId,23594642",
+  "source": "wydarzenia.interia.pl",
+  "title_de": "\"Tajny plan na wypadek wojny\". Media: Ukrywają go przed AfD - Interia Wydarzenia",
+  "snippet_de": "Służby kontrwywiadu wojskowego (MAD) zabezpieczyły dokument OPLAN Deutschland, zawierający wrażliwe dane o ochronie infrastruktury krytycznej i ...",
+  "published": "2026-12-31T03:08:49+00:00",
+  "first_seen": "2026-12-31T03:43:42+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c8ac5a84cbedb2b3",
+  "stream": "core",
+  "url": "https://kurier.at/politik/ausland/geheimer-militaerplan-aus-magdeburg-zurueckgeholt-afd/403216357",
+  "source": "kurier.at",
+  "title_de": "Geheimer Militärplan vor AfD-Regierungsantritt in Sachsen-Anhalt zurückgeholt | Kurier",
+  "snippet_de": "Das deutsche Verteidigungsministerium ließ den „Operationsplan Deutschland“ noch vor der AfD-Regierungsübernahme in Sachsen-Anhalt in Sicherheit ...",
+  "published": "2026-12-31T02:10:55+00:00",
+  "first_seen": "2026-12-31T03:43:42+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "72dce64abf5a49f4",
+  "stream": "core",
+  "url": "https://www.derwesten.de/politik/pistorius-siegmund-operationsplan-sachsen-anhalt-id302226795.html",
+  "source": "derwesten.de",
+  "title_de": "Bevor Siegmund an die Macht kam: Pistorius ließ geheimen Militärplan aus Magdeburg wegschaffen",
+  "snippet_de": "Bereits im November ließ das Ressort von Boris Pistorius den als streng geheim eingestuften „Operationsplan Deutschland“ aus dem Bundesland ...",
+  "published": "2026-12-31T02:10:22+00:00",
+  "first_seen": "2026-12-31T03:43:42+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e41f7b8d9c9d8903",
+  "stream": "core",
+  "url": "https://www.dirilispostasi.com/oplan-deutschland-saksonya-anhalttan-neden-geri-cekildi",
+  "source": "dirilispostasi.com",
+  "title_de": "OPLAN Deutschland Saksonya-Anhalt'tan neden geri çekildi? - Diriliş Postası",
+  "snippet_de": "OPLAN Deutschland'ın Saksonya-Anhalt bölümü, AfD'li hükümet göreve başlamadan Kasım'da Magdeburg'dan alındı; Spiegel'e göre Pistorius sızıntı ...",
+  "published": "2026-12-31T00:57:18+00:00",
+  "first_seen": "2026-12-31T03:43:42+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a11bef4686902100",
+  "stream": "core",
+  "url": "https://www.rmf24.pl/fakty/swiat/news-tajny-plan-ws-wojny-zniknal-z-magdeburga-czego-obawial-sie-n,nIdn,1032306",
+  "source": "rmf24.pl",
+  "title_de": "Tajny plan ws. wojny zniknął z Magdeburga. Czego obawiał się niemiecki minister?",
+  "snippet_de": "Chodzi o niejawny „Plan Operacyjny Niemcy” (OPLAN Deutschland). Jak ustalił „Der Spiegel”, materiały zostały dyskretnie zabrane z Magdeburga przez ...",
+  "published": "2026-12-31T00:27:39+00:00",
+  "first_seen": "2026-12-31T03:43:42+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f29fcf356eeb85c1",
+  "stream": "core",
+  "url": "https://www.br.de/nachrichten/meldung/verteidigungsministerium-soll-geheimen-militaerplan-in-magdeburg-entfernt-haben%2C30083a0d5",
+  "source": "br.de",
+  "title_de": "Verteidigungsministerium soll geheimen Militärplan in Magdeburg entfernt haben | BR24",
+  "snippet_de": "Berlin: Das Verteidigungsministerium hat den sogenannten Operationsplan Deutschland offenbar vor AfD-Zugriff schützen lassen. Der .",
+  "published": "2026-12-31T00:19:12+00:00",
+  "first_seen": "2026-12-31T03:43:42+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e4df081d4723a8c5",
+  "stream": "core",
+  "url": "https://www.mmnews.de/aktuelle-presse/261768-pistorius-holt-geheimen-militaerplan-aus-sachsen-anhalt-zurueck",
+  "source": "mmnews.de",
+  "title_de": "Pistorius holt geheimen Militärplan aus Sachsen-Anhalt zurück - MMnews",
+  "snippet_de": "Das Ressort von Verteidigungsminister Boris Pistorius (SPD) hat den als geheim eingestuften \"Operationsplan Deutschland ... OPLAN Deutschland\" bekannt ...",
+  "published": "2026-12-31T00:08:41+00:00",
+  "first_seen": "2026-12-31T03:43:42+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "44a3e53b6b3da848",
+  "stream": "core",
+  "url": "https://lenta.ru/news/2026/12/30/spiegel-rasskazal-o-reshenii-pistoriusa-skryt-sekretnyy-voennyy-plan/",
+  "source": "lenta.ru",
+  "title_de": "Spiegel рассказал о решении министра обороны ФРГ скрыть секретный военный план",
+  "snippet_de": "Министр обороны ФРГ Борис Писториус инициировал изъятие секретного «Оперативного плана Германии» (OPLAN Deutschland) из Магдебурга — на фоне ...",
+  "published": "2026-12-31T00:07:57+00:00",
+  "first_seen": "2026-12-31T03:43:42+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "3d0ec538cee7b022",
+  "stream": "core",
+  "url": "https://www.dw.com/ru/iz-saksoniianhalt-vyvezli-sekretnyj-plan-bundesvera-na-slucaj-vojny/a-80323511",
+  "source": "dw.com",
+  "title_de": "Из Саксонии-Анхальт вывезли секретный план бундесвера на случай войны",
+  "snippet_de": "Об этом в среду, 30 декабря, сообщил журнал Der Spiegel . По данным издания, речь идет о документе Operationsplan Deutschland (\"Оперативный план ...",
+  "published": "2026-12-30T23:38:06+00:00",
+  "first_seen": "2026-12-31T03:43:42+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "051845b6e5efaabb",
+  "stream": "core",
+  "url": "https://unternehmen-heute.de/news.php?newsid=6721902",
+  "source": "unternehmen-heute.de",
+  "title_de": "Brennpunkte - Pistorius holt geheimen Militärplan aus Sachsen-Anhalt zurück",
+  "snippet_de": "Magdeburg - Das Ressort von Verteidigungsminister Boris Pistorius (SPD) hat den als geheim eingestuften Operationsplan Deutschland offenbar noch ...",
+  "published": "2026-12-30T23:16:30+00:00",
+  "first_seen": "2026-12-31T03:43:42+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "6c26e82f8bba7098",
+  "stream": "core",
+  "url": "https://www.aa.com.tr/en/europe/germany-moved-secret-defense-plan-before-far-right-afd-took-power-in-saxony-report/4176259",
+  "source": "aa.com.tr",
+  "title_de": "Germany moved secret defense plan before far-right AfD took power in Saxony: Report",
+  "snippet_de": "1000-page-plus document, known as OPLAN Deutschland, sets out core measures for national, NATO defense in crisis or war | Anadolu.",
+  "published": "2026-12-30T21:47:47+00:00",
+  "first_seen": "2026-12-31T03:43:42+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "7dd313481e443404",
+  "stream": "core",
+  "url": "https://ua.news/en/dovkolo-svitu/u-nimechchini-ubezpechili-plan-oboroni-pered-prikhodom-ultrapravoyi-adn-do-vladi-anadolu-agency",
+  "source": "ua.news",
+  "title_de": "Germany secured defense plan before far-right AfD came to power — Anadolu Agency",
+  "snippet_de": "In November, German Defense Minister Boris Pistorius ordered the secret OPLAN Deutschland plan in Magdeburg to be secured before the far-right ...",
+  "published": "2026-12-30T20:54:33+00:00",
+  "first_seen": "2026-12-31T03:43:42+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "ad0ed09935cea7bf",
+  "stream": "core",
+  "url": "https://newsflash24.de/allgemein/bericht-pistorius-liess-geheimplan-aus-sachsen-anhalt-abholen/?utm_source=newsflash24&utm_campaign=headline",
+  "source": "newsflash24.de",
+  "title_de": "Bericht: Pistorius ließ Geheimplan aus Sachsen-Anhalt abholen - Newsflash24",
+  "snippet_de": "Aus Sorge vor der AfD soll das Verteidigungsministerium den geheimen „Operationsplan Deutschland“ aus Magdeburg abgezogen haben.",
+  "published": "2026-12-30T20:13:21+00:00",
+  "first_seen": "2026-12-31T03:43:42+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "abde1bda0e6d91aa",
+  "stream": "core",
+  "url": "https://nv.ua/world/countries/sekretnyy-plan-oborony-germanii-pistorius-prikazal-vyvezti-dokumenty-iz-saksonii-pishut-smi-50672175.html",
+  "source": "nv.ua",
+  "title_de": "Опасался утечки в Россию из-за АдГ. В Германии по указанию Писториуса из Саксонии ...",
+  "snippet_de": "OPLAN Deutschland разрабатывался в течение последних четырёх лет под руководством генерала Бундесвера Андре Бодемана, пишет издание. «Этот план на ...",
+  "published": "2026-12-30T18:49:55+00:00",
+  "first_seen": "2026-12-31T03:43:42+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "b6fe8c5edb6fcda3",
+  "stream": "core",
+  "url": "https://dosyahaber.com/post/bundeswehr-geheimplan-vor-afd-zugriff-in-magdeburg-gesichert-17537384632048",
+  "source": "dosyahaber.com",
+  "title_de": "Bundeswehr-Geheimplan vor AfD-Zugriff in Magdeburg gesichert - Dosya Haber",
+  "snippet_de": "... Operationsplan Deutschland' (OPLAN Deutschland) noch vor der AfD-Regierungsübernahme in Sachsen-Anhalt in Sicherheit bringen lassen. Wie der ...",
+  "published": "2026-12-30T18:02:51+00:00",
+  "first_seen": "2026-12-31T03:43:42+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "7e7b964cbf98e6d9",
+  "stream": "core",
+  "url": "https://www.tagesspiegel.de/politik/gewaltschutz-handwerk-wirtschaft--und-der-thunfisch-das-sind-die-elf-politischen-erfolge-des-jahres-16446172.html",
+  "source": "tagesspiegel.de",
+  "title_de": "Gewaltschutz, Handwerk, Wirtschaft – und der Thunfisch: Das sind die elf politischen Erfolge ...",
+  "snippet_de": "Mit dem im Mai beschlossenen „Pakt für den Bevölkerungsschutz“ sollen bis 2029 zehn Milliarden Euro in Schutzräume, Technisches Hilfswerk ...",
+  "published": "2026-12-30T23:32:38+00:00",
+  "first_seen": "2026-12-31T03:43:42+00:00",
+  "alerts": [
+   "Pact for Civil Protection"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "4cd36b4d1351393e",
+  "stream": "core",
+  "url": "https://www.presseportal.de/pm/151901/6418373",
+  "source": "presseportal.de",
+  "title_de": "Chefarzt Dr. Micha Bahr verlässt das Klinikum Ingolstadt - Presseportal",
+  "snippet_de": "Die Kinder- und Jugendchirurgie wird künftig als Sektion innerhalb der Klinik für Allgemein- und Viszeralchirurgie unter der Leitung von Chefarzt Prof ...",
+  "published": "2026-12-30T23:09:41+00:00",
+  "first_seen": "2026-12-31T03:43:42+00:00",
+  "alerts": [
+   "Pact for Civil Protection"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "35e9d475375d5d3c",
+  "stream": "core",
+  "url": "https://www.volkshochschule.de/kursfinder.php?id=vhs-bergkamen-wenn-der-alltag-unterbrochen-wird-vorsorgen-fuer-krisen-und-katastrophen-empfehlungen-vom-bundesamt-fuer-bevoelkerungsschutz-und-katastrophenhilfe~V05014271-1023&sortierung=beginnDatum&kursart=vorOrtAngebot%2ConlineAngebot%2ChybridesAngebot&vhs=Volkshochschule+der+Stadt+Bergkamen%3A%3AV05014&kategorien=&belegungsstatus=freiePlaetze",
+  "source": "volkshochschule.de",
+  "title_de": "vhs Kursfinder | Wenn der Alltag unterbrochen wird: Vorsorgen für Krisen und Katastrophen",
+  "snippet_de": "... Bundesamt für Bevölkerungsschutz und Katastrophenhilfe. Ab 11. Januar ... Das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK) ...",
+  "published": "2026-12-30T09:25:30+00:00",
+  "first_seen": "2026-12-31T03:43:42+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "778477919576927e",
+  "stream": "wider",
+  "url": "https://www.reutersconnect.com/item/covid-19-pandemic-in-cologne/dGFnOnJldXRlcnMuY29tLDIwMjE6bmV3c21sX1JDMlI1UjlHOU5UOQ?lastViewed=dGFnOnJldXRlcnMuY29tLDIwMjA6bmV3c21sX1JDMkpNRjlEVFhPRw&position=2",
+  "source": "reutersconnect.com",
+  "title_de": "Licensable picture: COVID-19 pandemic in Cologne | Reuters Connect",
+  "snippet_de": "People carry bags on Hohe Strasse shopping street as the spread of the coronavirus disease (COVID-19) continues in Cologne, Germany, December 1, ...",
+  "published": "2026-12-30T16:03:35+00:00",
+  "first_seen": "2026-12-31T03:43:42+00:00",
+  "alerts": [
+   "Germany and pandemic (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "d1575bb66cb8f9c0",
   "stream": "core",
   "url": "https://www.complycheck.de/wissen/ist-kommune-oder-oeffentliche-verwaltung-von-nis2-betroffen",
@@ -10941,42 +11301,6 @@
   "first_seen": "2026-12-25T01:29:56+00:00",
   "alerts": [
    "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "906aa19be43c4660",
-  "stream": "wider",
-  "url": "https://www.badische-zeitung.de/zu-gewinnen-vier-jahreszeiten-im-klimawandel-mit-harald-lesch",
-  "source": "badische-zeitung.de",
-  "title_de": "Zu gewinnen: \"Vier Jahreszeiten\" im Klimawandel mit Harald Lesch - Badische Zeitung",
-  "snippet_de": "Zu gewinnen: \"Vier Jahreszeiten\" im Klimawandel mit Harald Lesch ... Was unternehmen acht klassische Musikerinnen und Musiker des Merlin Ensembles Wien ...",
-  "published": "2026-12-24T00:17:32+00:00",
-  "first_seen": "2026-12-24T03:24:06+00:00",
-  "alerts": [
-   "climate change (Germany)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "91ffb52d9369f3a9",
-  "stream": "wider",
-  "url": "https://www.noen.at/melk/klimawandel-im-fokus-hluw-yspertal-zeigt-wie-regenwasser-gespeichert-werden-kann-a8614365",
-  "source": "noen.at",
-  "title_de": "HLUW Yspertal zeigt, wie Regenwasser gespeichert werden kann - NÖN.at",
-  "snippet_de": "Klimawandel · Umweltschutz · Wasserwirtschaft · Draingarden · Martin Kohlmaier · Speichersubstrate · blau-grüne Infrastruktur · Umweltbildung · Tag ...",
-  "published": "2026-12-23T18:04:01+00:00",
-  "first_seen": "2026-12-24T03:24:06+00:00",
-  "alerts": [
-   "climate change (Germany)"
   ],
   "headline_en": null,
   "summary_en": null,
