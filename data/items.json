@@ -1,5 +1,41 @@
 [
  {
+  "id": "0f882eff4d2f224a",
+  "stream": "wider",
+  "url": "https://militaryspot.com/news/military-police-hone-emergency-response-tactics-in-germany/",
+  "source": "militaryspot.com",
+  "title_de": "Military Police Hone Emergency Response Tactics in Germany - MilitarySpot",
+  "snippet_de": "... Germany. Post navigation. Previous Previous post: Lt. Gen. Mark Pye Confirmed as Air Force Nuclear Weapons Center Commander. Search. Search … Latest ...",
+  "published": "2027-01-01T03:09:50+00:00",
+  "first_seen": "2027-01-01T03:50:34+00:00",
+  "alerts": [
+   "Germany and nuclear weapon (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "21535f748f708600",
+  "stream": "wider",
+  "url": "https://thedefensepost.com/2026/12/31/nato-nuclear-sharing-allies-fly-the-jets-but-only-a-us-president-can-release-the-bombs/",
+  "source": "thedefensepost.com",
+  "title_de": "NATO Nuclear Sharing: Allies Fly the Jets, but Only a US President Can Release the Bombs",
+  "snippet_de": "Independent researchers estimate that about 100 are stored in Belgium, Germany, Italy, the Netherlands, and Turkey, and there are signs that the ...",
+  "published": "2027-01-01T02:40:43+00:00",
+  "first_seen": "2027-01-01T03:50:34+00:00",
+  "alerts": [
+   "Germany and nuclear weapon (ML)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "b01399eb8419c3a5",
   "stream": "core",
   "url": "https://www.haufe.de/id/kommentar/jansen-sgb-iv-79a-finanzierung-von-massnahmen-der-digi-2-rechtspraxis-HI17375650.html",
@@ -12127,60 +12163,6 @@
   "snippet_de": "Pandemie covidu-19 jen zhoršila „epidemii samoty“, (ilustrační foto). | Reuters.",
   "published": "2026-12-24T03:39:07+00:00",
   "first_seen": "2026-12-26T01:27:10+00:00",
-  "alerts": [
-   "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "c37e4f7a69f240ad",
-  "stream": "wider",
-  "url": "https://uk.news.yahoo.com/why-afd-wants-unravel-covid-160500873.html",
-  "source": "uk.news.yahoo.com",
-  "title_de": "Why the AfD wants to unravel the COVID debate again - Yahoo News UK",
-  "snippet_de": "... Germany (AfD), is determined to launch yet another parliamentary inquiry into the government's handling of the COVID-19 pandemic. It seems ...",
-  "published": "2026-12-24T22:34:28+00:00",
-  "first_seen": "2026-12-25T03:11:48+00:00",
-  "alerts": [
-   "Germany and pandemic (ML)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "fc922546b4121589",
-  "stream": "wider",
-  "url": "https://eu.36kr.com/de/p/4126175661759232",
-  "source": "eu.36kr.com",
-  "title_de": "Von OpenAI bis Anthropic: Führende Anbieter von Großsprachmodellen als zentrales ...",
-  "snippet_de": "Das Risiko großer KI-Modelle ist von einer Vorwarnung zur Realität geworden. Am 13. Dezember 2026 traf sich der australische Premierminister Anthony ...",
-  "published": "2026-12-25T00:46:22+00:00",
-  "first_seen": "2026-12-25T03:11:48+00:00",
-  "alerts": [
-   "AI safety (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "8de771592986bf7d",
-  "stream": "wider",
-  "url": "https://www.pzc.nl/oscar-garschagen/de-broodrooster-van-clint-eastwood~a4061ccb/",
-  "source": "pzc.nl",
-  "title_de": "De broodrooster van Clint Eastwood | Extra | PZC.nl",
-  "snippet_de": "Wen maar vast aan de volgende pandemie. column oscar garschagen. Wen maar vast aan de volgende pandemie. 1. Wen maar vast aan de volgende pandemie.",
-  "published": "2026-12-25T00:03:16+00:00",
-  "first_seen": "2026-12-25T03:11:48+00:00",
   "alerts": [
    "Pandemic (German)"
   ],
