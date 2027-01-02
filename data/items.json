@@ -1,5 +1,23 @@
 [
  {
+  "id": "bc80e7f7dcf1fb24",
+  "stream": "core",
+  "url": "https://kaemmereipost.de/ausgaben/zivilschutz-2027-zufluchtsraeume-bevoelkerungsschutz-kosten-kommunen/",
+  "source": "kaemmereipost.de",
+  "title_de": "Was Zufluchtsräume, Sirenen und der Pakt für den Bevölkerungsschutz die Kommunen kosten",
+  "snippet_de": "Zivilschutz 2027: Was Zufluchtsräume, Sirenen und der Pakt für den Bevölkerungsschutz die Kommunen kosten. 10 Mrd. € bis 2029, aber kein ...",
+  "published": "2027-01-01T06:57:38+00:00",
+  "first_seen": "2027-01-02T03:31:30+00:00",
+  "alerts": [
+   "Pact for Civil Protection"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "861a377921537468",
   "stream": "core",
   "url": "https://www.clarin.com/mundo/alemania-esconde-secretos-militares-temor-ultraderecha-llegue-poder-filtre-informacion-rusia_0_aiGFuFgkM4.html",
@@ -12904,24 +12922,6 @@
   "first_seen": "2026-12-27T00:58:08+00:00",
   "alerts": [
    "Pandemic (German)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "6a643ecad6fce8eb",
-  "stream": "wider",
-  "url": "https://www.arte.tv/de/videos/130066-014-F/360-reportage/",
-  "source": "arte.tv",
-  "title_de": "360° Reportage - Finnland: Junge Samen zwischen zwei Welten - Die ganze Doku | ARTE",
-  "snippet_de": "... Klimawandel, gesellschaftliche Veränderungen und schwindende Weideflächen ... Die Sámi sind das einzige offiziell anerkannte indigene Volk Europas, doch ...",
-  "published": "2026-12-26T01:07:37+00:00",
-  "first_seen": "2026-12-26T03:06:05+00:00",
-  "alerts": [
-   "climate change (Germany)"
   ],
   "headline_en": null,
   "summary_en": null,
